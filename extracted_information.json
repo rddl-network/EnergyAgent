@@ -1,0 +1,5792 @@
+{
+  "total_blocks": 29,
+  "analyzed_blocks": [
+    {
+      "block_id": 1,
+      "type": "single_frame",
+      "size": 0,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [],
+      "timestamps": [],
+      "ascii_strings": [],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 2,
+      "type": "single_frame",
+      "size": 0,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [],
+      "timestamps": [],
+      "ascii_strings": [],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 3,
+      "type": "multi_frame",
+      "size": 191,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "date-time",
+          "tag": "0x0C",
+          "position": 6,
+          "length": 33,
+          "raw_value": "2e91c3398b791a0b6ca546c8c02456d5341a2d2ba01419902f1ba226aee5653266",
+          "parsed_value": "DateTime: 2e91c3398b791a0b6ca546c8c02456d5341a2d2ba01419902f1ba226aee5653266"
+        },
+        {
+          "type": "date-time",
+          "tag": "0x0C",
+          "position": 41,
+          "length": 54,
+          "raw_value": "91ab285dd86e4e5c2029be96ebd3528b5211679393b259973b72ca033e2a011adae4b24ff054652a1253a072edb54d794099068017d3",
+          "parsed_value": "DateTime: 91ab285dd86e4e5c2029be96ebd3528b5211679393b259973b72ca033e2a011adae4b24ff054652a1253a072edb54d794099068017d3"
+        },
+        {
+          "type": "bit-string",
+          "tag": "0x02",
+          "position": 105,
+          "length": 74,
+          "raw_value": "f64f0cb77ad5a94d2a459acd235d97884820eb6c766d25a9768ee4e46c4531e8044cae554c96d21d177511ba6db4fbe5107f926d2fb69977ab2a66b85e7161a9192fae650ba9bdba0b05",
+          "parsed_value": "f64f0cb77ad5a94d2a459acd235d97884820eb6c766d25a9768ee4e46c4531e8044cae554c96d21d177511ba6db4fbe5107f926d2fb69977ab2a66b85e7161a9192fae650ba9bdba0b05"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 1,
+          "value": 13333.301,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "46505534"
+        },
+        {
+          "position": 7,
+          "value": -290.36,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "212e91c3"
+        },
+        {
+          "position": 10,
+          "value": -185.545,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c3398b79"
+        },
+        {
+          "position": 15,
+          "value": 21174.021,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "0b6ca546"
+        },
+        {
+          "position": 16,
+          "value": -203413.688,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "6ca546c8"
+        },
+        {
+          "position": 17,
+          "value": -6.259,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "a546c8c0"
+        },
+        {
+          "position": 18,
+          "value": 25696.07,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "46c8c024"
+        },
+        {
+          "position": 19,
+          "value": -393506.688,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c8c02456"
+        },
+        {
+          "position": 20,
+          "value": -2.568,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c02456d5"
+        },
+        {
+          "position": 50,
+          "value": -0.165,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "5c2029be"
+        },
+        {
+          "position": 53,
+          "value": -0.295,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "be96ebd3"
+        },
+        {
+          "position": 64,
+          "value": 0.005,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "b259973b"
+        },
+        {
+          "position": 67,
+          "value": 0.004,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b72ca03"
+        },
+        {
+          "position": 68,
+          "value": 0.129,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "72ca033e"
+        },
+        {
+          "position": 71,
+          "value": 0.166,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3e2a011a"
+        },
+        {
+          "position": 88,
+          "value": 3.895,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "b54d7940"
+        },
+        {
+          "position": 91,
+          "value": 4.782,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "40990680"
+        },
+        {
+          "position": 100,
+          "value": 0.09,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "908ab73d"
+        },
+        {
+          "position": 103,
+          "value": 0.053,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3d5a024a"
+        },
+        {
+          "position": 113,
+          "value": 2724.854,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "a94d2a45"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 16: 2027-10-05 23:14:48",
+        "Timestamp at 38: 2023-10-20 13:35:40",
+        "Timestamp at 40: 2024-04-02 18:47:13",
+        "Timestamp at 48: 2028-08-23 09:39:12",
+        "Timestamp at 61: 2025-01-24 14:20:50",
+        "Timestamp at 81: 2023-10-14 06:00:19",
+        "Timestamp at 98: 2022-12-29 14:05:14",
+        "Timestamp at 126: 2027-08-31 10:21:57",
+        "Timestamp at 128: 2028-01-11 07:25:58",
+        "Timestamp at 135: 2027-07-25 02:08:08",
+        "Timestamp at 151: 2028-04-29 01:31:49",
+        "Timestamp at 158: 2028-01-18 22:24:41",
+        "Timestamp at 165: 2024-08-11 08:47:13",
+        "Timestamp at 167: 2020-03-18 00:47:53",
+        "Timestamp at 169: 2021-12-02 20:06:23",
+        "Timestamp at 174: 2023-09-21 04:26:05"
+      ],
+      "ascii_strings": [
+        "String at 1: 'FPU4&'",
+        "String at 48: 'nN\\ )'",
+        "String at 126: 'lvm%'"
+      ],
+      "numeric_patterns": [
+        "BCD at 1: 46505534",
+        "BCD at 2: 50553426",
+        "BCD at 59: 52116793",
+        "BCD at 60: 11679393",
+        "BCD at 90: 79409906",
+        "BCD at 91: 40990680",
+        "BCD at 92: 99068017",
+        "BCD at 121: 97884820"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 4,
+      "type": "multi_frame",
+      "size": 78,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "enum",
+          "tag": "0x15",
+          "position": 44,
+          "length": 18,
+          "raw_value": "778a5a0f582c50fb8923af1d73b8f7851068",
+          "parsed_value": "778a5a0f582c50fb8923af1d73b8f7851068"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 6,
+          "value": 5149.542,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "57eca045"
+        },
+        {
+          "position": 9,
+          "value": 3249.165,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "454b12a2"
+        },
+        {
+          "position": 17,
+          "value": 0.46,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "9065eb3e"
+        },
+        {
+          "position": 20,
+          "value": 0.417,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3ed5978d"
+        },
+        {
+          "position": 22,
+          "value": 1396.425,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "978dae44"
+        },
+        {
+          "position": 25,
+          "value": 643.285,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4420d242"
+        },
+        {
+          "position": 25,
+          "value": 105.063,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4420d242"
+        },
+        {
+          "position": 27,
+          "value": -0.017,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "d2428ebc"
+        },
+        {
+          "position": 28,
+          "value": 71.368,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "428ebc9a"
+        },
+        {
+          "position": 30,
+          "value": -0.019,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bc9afbb1"
+        },
+        {
+          "position": 36,
+          "value": 3690.346,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "8aa56645"
+        },
+        {
+          "position": 39,
+          "value": 3906.642,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45742a44"
+        },
+        {
+          "position": 39,
+          "value": 681.817,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45742a44"
+        },
+        {
+          "position": 42,
+          "value": 728.329,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "44361512"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 16: 2020-10-21 18:46:35",
+        "Timestamp at 18: 2024-03-08 17:37:41",
+        "Timestamp at 38: 2024-05-16 04:49:14",
+        "Timestamp at 63: 2025-05-03 06:30:04",
+        "Timestamp at 68: 2022-09-15 18:22:11"
+      ],
+      "ascii_strings": [
+        "String at 38: 'fEt*D6'",
+        "String at 67: '(c#Q3'"
+      ],
+      "numeric_patterns": [
+        "BCD at 42: 44361512",
+        "BCD at 43: 36151277",
+        "BCD at 61: 85106815",
+        "BCD at 67: 28632351",
+        "BCD at 68: 63235133"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 5,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 12,
+          "value": -31.06,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "747af8c1"
+        },
+        {
+          "position": 15,
+          "value": -13.389,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c1563856"
+        },
+        {
+          "position": 17,
+          "value": 0.947,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3856723f"
+        },
+        {
+          "position": 20,
+          "value": 0.941,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3f70e5c8"
+        },
+        {
+          "position": 20,
+          "value": -469889.969,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "3f70e5c8"
+        },
+        {
+          "position": 21,
+          "value": 0.006,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "70e5c83b"
+        },
+        {
+          "position": 23,
+          "value": -192072.766,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c83b9231"
+        },
+        {
+          "position": 24,
+          "value": 0.004,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b92312c"
+        },
+        {
+          "position": 25,
+          "value": -172.194,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "92312cc3"
+        },
+        {
+          "position": 28,
+          "value": -129.881,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c301e170"
+        },
+        {
+          "position": 45,
+          "value": 0.01,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "ef1f2b3c"
+        },
+        {
+          "position": 48,
+          "value": 0.021,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3cab9071"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 2: 2021-11-20 21:01:26",
+        "Timestamp at 8: 2029-06-20 22:40:43",
+        "Timestamp at 31: 2029-07-28 04:54:37"
+      ],
+      "ascii_strings": [
+        "String at 16: 'V8Vr?p'"
+      ],
+      "numeric_patterns": [
+        "BCD at 2: 61995416",
+        "BCD at 3: 99541620",
+        "BCD at 16: 56385672"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 6,
+      "type": "control_frame",
+      "size": 14,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 1,
+          "value": 3.615,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "885b6740"
+        },
+        {
+          "position": 4,
+          "value": 7.737,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "40f7955c"
+        },
+        {
+          "position": 6,
+          "value": -125625.164,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "955cf5c7"
+        },
+        {
+          "position": 9,
+          "value": -71327.102,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c78b4f8d"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 3: 2024-11-22 22:28:53"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 7,
+      "type": "multi_frame",
+      "size": 112,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "enum",
+          "tag": "0x15",
+          "position": 48,
+          "length": 53,
+          "raw_value": "a01b4a20f9241296526dc148a8dd50dad44d806a34c6306222b56d92b75119429f4f84c32948e7b543a5c5dc677a810f6ca45db273",
+          "parsed_value": "a01b4a20f9241296526dc148a8dd50dad44d806a34c6306222b56d92b75119429f4f84c32948e7b543a5c5dc677a810f6ca45db273"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 11,
+          "value": 83.926,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "2cdaa742"
+        },
+        {
+          "position": 14,
+          "value": 92.171,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "42b8578b"
+        },
+        {
+          "position": 23,
+          "value": 0.223,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "a3b5643e"
+        },
+        {
+          "position": 26,
+          "value": 0.246,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3e7be85e"
+        },
+        {
+          "position": 30,
+          "value": 0.008,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "36b1083c"
+        },
+        {
+          "position": 33,
+          "value": 0.013,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3c597ae5"
+        },
+        {
+          "position": 57,
+          "value": -14.833,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "96526dc1"
+        },
+        {
+          "position": 58,
+          "value": 396138.562,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "526dc148"
+        },
+        {
+          "position": 60,
+          "value": -12.541,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c148a8dd"
+        },
+        {
+          "position": 61,
+          "value": 345834.5,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48a8dd50"
+        },
+        {
+          "position": 68,
+          "value": -11546.625,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "806a34c6"
+        },
+        {
+          "position": 71,
+          "value": -11288.533,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c6306222"
+        },
+        {
+          "position": 78,
+          "value": 38.33,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "b7511942"
+        },
+        {
+          "position": 81,
+          "value": 79.655,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "429f4f84"
+        },
+        {
+          "position": 82,
+          "value": -264.622,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "9f4f84c3"
+        },
+        {
+          "position": 84,
+          "value": 173838.062,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "84c32948"
+        },
+        {
+          "position": 85,
+          "value": -169.285,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c32948e7"
+        },
+        {
+          "position": 87,
+          "value": 474538.094,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48e7b543"
+        },
+        {
+          "position": 87,
+          "value": 363.807,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "48e7b543"
+        },
+        {
+          "position": 89,
+          "value": -5288.463,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "b543a5c5"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 4: 2027-03-11 03:45:39",
+        "Timestamp at 20: 2021-01-11 15:03:15",
+        "Timestamp at 25: 2023-04-18 13:15:52",
+        "Timestamp at 29: 2020-02-02 12:22:48",
+        "Timestamp at 59: 2028-05-08 09:26:32",
+        "Timestamp at 69: 2026-06-19 06:31:44",
+        "Timestamp at 73: 2022-03-05 01:57:17",
+        "Timestamp at 76: 2028-04-03 01:42:09",
+        "Timestamp at 94: 2025-01-05 13:54:39",
+        "Timestamp at 98: 2027-10-05 06:40:18",
+        "Timestamp at 107: 2025-05-01 20:27:47"
+      ],
+      "ascii_strings": [
+        "String at 42: 'r*3W'"
+      ],
+      "numeric_patterns": [
+        "BCD at 0: 85733599",
+        "BCD at 55: 24129652"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 8,
+      "type": "multi_frame",
+      "size": 339,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "utf8-string",
+          "tag": "0x0A",
+          "position": 13,
+          "length": 121,
+          "raw_value": "cd541d2bc6cb6b05a29a002a4eeeaef21ff53d1a48112655e1aca75deeb9a9edee4b2d53af2b5daebd1f52a4d1f73e37a9ea09872b140136104147da8c8d508a2ad631443ecd74496cb60dcdbf1a0f8abd12b5cbabc4540a64170dfa6d56ab76e9502108e789f0b6749516e25f58b525c7bd170ad6bf1721b2",
+          "parsed_value": "T\u001d+k\u0005\u0000*N\u001f=\u001aH\u0011&U\u1b27]\uee69K-S+]\u001fR>7\t+\u0014\u00016\u0010AG\u068cP*1D>tIl\r\u037f\u001a\u000f\u0012\u02ebT\nd\u0017\rmVvP!\bt\u0016_X%\u01fd\u0017\n\u05bf\u0017!"
+        },
+        {
+          "type": "array",
+          "tag": "0x13",
+          "position": 176,
+          "length": 12,
+          "raw_value": "45f97c8f69d0a91388281785",
+          "parsed_value": "45f97c8f69d0a91388281785"
+        },
+        {
+          "type": "bit-string",
+          "tag": "0x02",
+          "position": 202,
+          "length": 106,
+          "raw_value": "c6fe57b50e524a99d629841b56693b4cf4dd826131d82e942c526f1c56116ea2459ad12815efa5d55ca584bc3a45591d15eb9657e5fdedc458b9ea1929b76d848d4e5d3f500c2b032ff9916a222c8a1dc5cf5f70db274a3b91cb684c63b12757100c8b64b91641544599",
+          "parsed_value": "c6fe57b50e524a99d629841b56693b4cf4dd826131d82e942c526f1c56116ea2459ad12815efa5d55ca584bc3a45591d15eb9657e5fdedc458b9ea1929b76d848d4e5d3f500c2b032ff9916a222c8a1dc5cf5f70db274a3b91cb684c63b12757100c8b64b91641544599"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 2,
+          "value": -16.95,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c1879a4c"
+        },
+        {
+          "position": 16,
+          "value": -10951.332,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "541d2bc6"
+        },
+        {
+          "position": 19,
+          "value": -26037.51,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c6cb6b05"
+        },
+        {
+          "position": 30,
+          "value": 0.12,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "f21ff53d"
+        },
+        {
+          "position": 32,
+          "value": 157943.828,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "f53d1a48"
+        },
+        {
+          "position": 33,
+          "value": 0.038,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3d1a4811"
+        },
+        {
+          "position": 35,
+          "value": 148633.328,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48112655"
+        },
+        {
+          "position": 52,
+          "value": -0.085,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "2b5daebd"
+        },
+        {
+          "position": 55,
+          "value": -0.039,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bd1f52a4"
+        },
+        {
+          "position": 58,
+          "value": 0.484,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "a4d1f73e"
+        },
+        {
+          "position": 61,
+          "value": 0.179,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3e37a9ea"
+        },
+        {
+          "position": 69,
+          "value": 9.013,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "01361041"
+        },
+        {
+          "position": 70,
+          "value": 49424.211,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "36104147"
+        },
+        {
+          "position": 72,
+          "value": 12.491,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "4147da8c"
+        },
+        {
+          "position": 73,
+          "value": 111897.102,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "47da8c8d"
+        },
+        {
+          "position": 79,
+          "value": 711.346,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "2ad63144"
+        },
+        {
+          "position": 80,
+          "value": 0.192,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "d631443e"
+        },
+        {
+          "position": 82,
+          "value": 763.21,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "443ecd74"
+        },
+        {
+          "position": 83,
+          "value": 0.401,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3ecd7449"
+        },
+        {
+          "position": 86,
+          "value": 969568.812,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "496cb60d"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 11: 2020-05-03 02:04:09",
+        "Timestamp at 21: 2026-11-24 15:43:38",
+        "Timestamp at 87: 2027-10-18 16:40:13",
+        "Timestamp at 103: 2023-03-19 14:28:26",
+        "Timestamp at 107: 2028-02-17 11:35:34",
+        "Timestamp at 123: 2020-09-09 12:57:41",
+        "Timestamp at 146: 2023-06-28 06:37:54",
+        "Timestamp at 159: 2020-11-11 10:13:46",
+        "Timestamp at 165: 2022-09-18 11:49:12",
+        "Timestamp at 182: 2026-04-04 08:00:51",
+        "Timestamp at 203: 2026-10-08 04:22:15",
+        "Timestamp at 217: 2025-12-12 00:00:04",
+        "Timestamp at 223: 2021-09-03 10:09:18",
+        "Timestamp at 230: 2029-01-26 14:20:17",
+        "Timestamp at 234: 2028-10-26 01:13:30",
+        "Timestamp at 266: 2028-03-23 06:51:10",
+        "Timestamp at 279: 2026-06-05 03:55:22",
+        "Timestamp at 286: 2020-09-27 20:34:15",
+        "Timestamp at 287: 2029-12-31 12:23:54",
+        "Timestamp at 294: 2025-06-13 19:45:21",
+        "Timestamp at 296: 2023-01-01 07:25:27",
+        "Timestamp at 303: 2023-07-20 13:10:57",
+        "Timestamp at 311: 2022-12-24 16:40:23",
+        "Timestamp at 314: 2024-12-05 15:09:43",
+        "Timestamp at 328: 2028-11-20 14:03:29"
+      ],
+      "ascii_strings": [
+        "String at 216: 'Vi;L'",
+        "String at 269: 'N]?P'",
+        "String at 317: ''1P,56S'"
+      ],
+      "numeric_patterns": [
+        "BCD at 35: 48112655",
+        "BCD at 68: 14013610",
+        "BCD at 69: 01361041",
+        "BCD at 70: 36104147",
+        "BCD at 185: 13882817",
+        "BCD at 186: 88281785",
+        "BCD at 187: 28178590",
+        "BCD at 305: 16415445",
+        "BCD at 306: 41544599"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 9,
+      "type": "multi_frame",
+      "size": 134,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "unsigned",
+          "tag": "0x10",
+          "position": 4,
+          "length": 72,
+          "raw_value": "31a2b50ba56c562f35f84f5be489c525f195286fc71164738a8c1ca117da19e73defabb201cfa879105ab24eb55d8ac75bd56d2c861263331413a13304c221941699e753a40c07f4",
+          "parsed_value": "49"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 2,
+          "value": 147554.516,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "a1181048"
+        },
+        {
+          "position": 5,
+          "value": 181898.828,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "4831a2b5"
+        },
+        {
+          "position": 17,
+          "value": -4412.544,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "5be489c5"
+        },
+        {
+          "position": 20,
+          "value": -2655.099,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c525f195"
+        },
+        {
+          "position": 23,
+          "value": -61224.582,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "95286fc7"
+        },
+        {
+          "position": 26,
+          "value": -37220.449,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c7116473"
+        },
+        {
+          "position": 35,
+          "value": 0.113,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "da19e73d"
+        },
+        {
+          "position": 38,
+          "value": 0.117,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3defabb2"
+        },
+        {
+          "position": 50,
+          "value": -70843.414,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "b55d8ac7"
+        },
+        {
+          "position": 53,
+          "value": -56277.426,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c75bd56d"
+        },
+        {
+          "position": 64,
+          "value": -33.05,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "a13304c2"
+        },
+        {
+          "position": 67,
+          "value": -40.395,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c2219416"
+        },
+        {
+          "position": 76,
+          "value": -250832.109,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "07f474c8"
+        },
+        {
+          "position": 79,
+          "value": -216549.156,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c853794a"
+        },
+        {
+          "position": 83,
+          "value": -4994.667,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "55159cc5"
+        },
+        {
+          "position": 86,
+          "value": -7309.732,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c5e46ddb"
+        },
+        {
+          "position": 90,
+          "value": 980.397,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "6b197544"
+        },
+        {
+          "position": 93,
+          "value": 706.787,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4430b265"
+        },
+        {
+          "position": 96,
+          "value": 0.114,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "65b7e83d"
+        },
+        {
+          "position": 98,
+          "value": 0.243,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "e83d793e"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 11: 2027-08-06 23:25:09",
+        "Timestamp at 25: 2029-06-05 03:24:52",
+        "Timestamp at 28: 2023-05-28 19:08:28",
+        "Timestamp at 56: 2028-01-16 12:20:50",
+        "Timestamp at 60: 2022-09-27 17:17:39",
+        "Timestamp at 88: 2028-05-28 05:12:25",
+        "Timestamp at 90: 2026-12-09 16:35:32",
+        "Timestamp at 96: 2024-01-29 19:02:37",
+        "Timestamp at 102: 2028-04-14 16:36:27",
+        "Timestamp at 105: 2026-12-16 23:46:09",
+        "Timestamp at 117: 2023-09-29 20:22:51",
+        "Timestamp at 124: 2028-12-29 17:13:43"
+      ],
+      "ascii_strings": [
+        "String at 11: 'lV/5'",
+        "String at 80: 'SyJU'",
+        "String at 99: '=y>m'"
+      ],
+      "numeric_patterns": [
+        "BCD at 3: 18104831",
+        "BCD at 58: 86126333",
+        "BCD at 59: 12633314",
+        "BCD at 60: 63331413",
+        "BCD at 68: 21941699",
+        "BCD at 91: 19754430"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 10,
+      "type": "multi_frame",
+      "size": 58,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "boolean",
+          "tag": "0x01",
+          "position": 12,
+          "length": 40,
+          "raw_value": "8d4845a66c618ac1aa3140eb77302efac87448a73ac6b9fe11b81eb24999870ab453af7ae11de77b",
+          "parsed_value": "True"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 3,
+          "value": 0.029,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "e696f03c"
+        },
+        {
+          "position": 6,
+          "value": 0.023,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3cba5d80"
+        },
+        {
+          "position": 12,
+          "value": 289088.031,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "01288d48"
+        },
+        {
+          "position": 13,
+          "value": 3208.822,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "288d4845"
+        },
+        {
+          "position": 15,
+          "value": 202393.688,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "4845a66c"
+        },
+        {
+          "position": 16,
+          "value": 5325.547,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45a66c61"
+        },
+        {
+          "position": 18,
+          "value": -17.298,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "6c618ac1"
+        },
+        {
+          "position": 21,
+          "value": -21.274,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c1aa3140"
+        },
+        {
+          "position": 21,
+          "value": 2.776,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c1aa3140"
+        },
+        {
+          "position": 24,
+          "value": 7.358,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "40eb7730"
+        },
+        {
+          "position": 27,
+          "value": -512369.5,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "302efac8"
+        },
+        {
+          "position": 29,
+          "value": 250659.906,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "fac87448"
+        },
+        {
+          "position": 30,
+          "value": -250146.609,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c87448a7"
+        },
+        {
+          "position": 31,
+          "value": 0.001,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "7448a73a"
+        },
+        {
+          "position": 32,
+          "value": 342486.188,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48a73ac6"
+        },
+        {
+          "position": 32,
+          "value": -11945.82,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "48a73ac6"
+        },
+        {
+          "position": 34,
+          "value": 0.002,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3ac6b9fe"
+        },
+        {
+          "position": 35,
+          "value": -23807.033,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c6b9fe11"
+        },
+        {
+          "position": 53,
+          "value": 0.029,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "7b97ea3c"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 18: 2027-08-15 14:10:41",
+        "Timestamp at 19: 2021-11-09 19:44:58"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 11,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 5,
+          "value": 0.053,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "e9cd593d"
+        },
+        {
+          "position": 8,
+          "value": 0.067,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3d883721"
+        },
+        {
+          "position": 30,
+          "value": -45664.105,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "1b6032c7"
+        },
+        {
+          "position": 33,
+          "value": -94618.25,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c7b8cd20"
+        },
+        {
+          "position": 35,
+          "value": 19.141,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "cd209941"
+        },
+        {
+          "position": 38,
+          "value": 11.161,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "41329289"
+        },
+        {
+          "position": 39,
+          "value": 17609.098,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "32928946"
+        },
+        {
+          "position": 41,
+          "value": 142.276,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "89460e43"
+        },
+        {
+          "position": 42,
+          "value": 9104.892,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "460e4391"
+        },
+        {
+          "position": 44,
+          "value": 291.619,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4391cf2c"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 13: 2028-09-19 19:13:21",
+        "Timestamp at 25: 2029-06-25 01:29:45",
+        "Timestamp at 28: 2026-02-19 15:17:04",
+        "Timestamp at 31: 2021-02-21 21:51:04"
+      ],
+      "ascii_strings": [
+        "String at 13: 'nr{1('"
+      ],
+      "numeric_patterns": [
+        "BCD at 9: 88372118",
+        "BCD at 36: 20994132",
+        "BCD at 37: 99413292",
+        "BCD at 38: 41329289",
+        "BCD at 39: 32928946"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 12,
+      "type": "control_frame",
+      "size": 44,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 7,
+          "value": 2.771,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "14513140"
+        },
+        {
+          "position": 10,
+          "value": 4.677,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "4095aa6b"
+        },
+        {
+          "position": 24,
+          "value": -341.363,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "68aeaac3"
+        },
+        {
+          "position": 27,
+          "value": -474.166,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c3ed154b"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 1: 2023-10-24 12:22:06",
+        "Timestamp at 13: 2027-04-29 14:57:29",
+        "Timestamp at 23: 2026-01-15 10:08:58",
+        "Timestamp at 24: 2025-08-27 08:50:43"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [
+        "BCD at 7: 14513140",
+        "BCD at 8: 51314095",
+        "BCD at 21: 94516968"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 13,
+      "type": "multi_frame",
+      "size": 83,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 11,
+          "value": -0.06,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "392274bd"
+        },
+        {
+          "position": 12,
+          "value": 6062.517,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "2274bd45"
+        },
+        {
+          "position": 14,
+          "value": -0.048,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bd459b49"
+        },
+        {
+          "position": 15,
+          "value": 4969.235,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "459b49e2"
+        },
+        {
+          "position": 25,
+          "value": -444466.781,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "5906d9c8"
+        },
+        {
+          "position": 26,
+          "value": -1606.782,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "06d9c8c4"
+        },
+        {
+          "position": 28,
+          "value": -402842.656,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c8c4b355"
+        },
+        {
+          "position": 29,
+          "value": -1434.678,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c4b355af"
+        },
+        {
+          "position": 34,
+          "value": 571.941,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "32fc0e44"
+        },
+        {
+          "position": 36,
+          "value": -0.058,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "0e446dbd"
+        },
+        {
+          "position": 37,
+          "value": 950.96,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "446dbd6a"
+        },
+        {
+          "position": 39,
+          "value": -0.057,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bd6ad98d"
+        },
+        {
+          "position": 47,
+          "value": 0.004,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4dba713b"
+        },
+        {
+          "position": 50,
+          "value": 0.004,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b7281e7"
+        },
+        {
+          "position": 59,
+          "value": 371119.719,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "f735b548"
+        },
+        {
+          "position": 62,
+          "value": 351653.062,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48abb4a2"
+        },
+        {
+          "position": 74,
+          "value": 0.004,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "1c92743b"
+        },
+        {
+          "position": 75,
+          "value": -0.003,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "92743bbb"
+        },
+        {
+          "position": 77,
+          "value": 0.006,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3bbbac59"
+        },
+        {
+          "position": 78,
+          "value": -0.005,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bbac5928"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 2: 2020-11-10 13:16:48",
+        "Timestamp at 21: 2026-04-01 14:16:45",
+        "Timestamp at 33: 2027-07-11 06:37:34",
+        "Timestamp at 38: 2028-05-05 11:03:21",
+        "Timestamp at 40: 2026-10-22 06:14:38"
+      ],
+      "ascii_strings": [
+        "String at 9: '1{9\"t'"
+      ],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 14,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 12,
+          "value": 19698.777,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "8ee59946"
+        },
+        {
+          "position": 15,
+          "value": 28982.113,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "46e26c3a"
+        },
+        {
+          "position": 31,
+          "value": 101.648,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "de4bcb42"
+        },
+        {
+          "position": 34,
+          "value": 120.225,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "42f07339"
+        },
+        {
+          "position": 41,
+          "value": 0.005,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "7c14a13b"
+        },
+        {
+          "position": 42,
+          "value": 48033.078,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "14a13b47"
+        },
+        {
+          "position": 44,
+          "value": 0.003,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b47b496"
+        },
+        {
+          "position": 45,
+          "value": 92460.398,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "47b49633"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 17: 2027-07-16 16:01:19",
+        "Timestamp at 26: 2026-03-01 07:15:01",
+        "Timestamp at 29: 2024-01-07 00:12:11",
+        "Timestamp at 51: 2024-01-30 00:26:13"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 15,
+      "type": "multi_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 3,
+          "value": 2343.232,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "b8731245"
+        },
+        {
+          "position": 6,
+          "value": 5387.317,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45a85a8a"
+        },
+        {
+          "position": 12,
+          "value": 315022.844,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "dbd19948"
+        },
+        {
+          "position": 15,
+          "value": 341929.594,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48a6f533"
+        },
+        {
+          "position": 16,
+          "value": 737114.375,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "a6f53349"
+        },
+        {
+          "position": 36,
+          "value": -992758.875,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "6e5f72c9"
+        },
+        {
+          "position": 39,
+          "value": -690541.875,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c92896de"
+        },
+        {
+          "position": 43,
+          "value": -3.497,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "12d55fc0"
+        },
+        {
+          "position": 46,
+          "value": -3.158,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c04a160f"
+        },
+        {
+          "position": 48,
+          "value": 0.013,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "160f563c"
+        },
+        {
+          "position": 51,
+          "value": 0.015,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3c6d9551"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 24: 2020-11-21 15:08:53",
+        "Timestamp at 36: 2028-09-05 08:44:25",
+        "Timestamp at 37: 2020-09-29 07:42:00",
+        "Timestamp at 45: 2020-11-27 01:36:38",
+        "Timestamp at 52: 2028-04-05 01:04:15"
+      ],
+      "ascii_strings": [
+        "String at 34: '[]n_r'"
+      ],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 16,
+      "type": "control_frame",
+      "size": 33,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 0,
+          "value": 0.004,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b759959"
+        },
+        {
+          "position": 20,
+          "value": 145334.859,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "b7ed0d48"
+        },
+        {
+          "position": 23,
+          "value": 189541.469,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "4839195e"
+        },
+        {
+          "position": 24,
+          "value": 909715.562,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "39195e49"
+        },
+        {
+          "position": 27,
+          "value": 872773.188,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "49551453"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 11: 2025-03-09 05:43:50",
+        "Timestamp at 26: 2020-02-16 15:43:32"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [
+        "BCD at 1: 75995925",
+        "BCD at 2: 99592505",
+        "BCD at 27: 49551453"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 17,
+      "type": "multi_frame",
+      "size": 407,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "date-time",
+          "tag": "0x0C",
+          "position": 16,
+          "length": 46,
+          "raw_value": "1a45f60b74229dbbaa5b0dde82330e8423a82f8c282b6d1aece66579428c3738631cf3540b2dd293b7611ec56d05",
+          "parsed_value": "DateTime: 1a45f60b74229dbbaa5b0dde82330e8423a82f8c282b6d1aece66579428c3738631cf3540b2dd293b7611ec56d05"
+        },
+        {
+          "type": "bit-string",
+          "tag": "0x02",
+          "position": 70,
+          "length": 13,
+          "raw_value": "234a940f715a8f753461d4a2a4",
+          "parsed_value": "234a940f715a8f753461d4a2a4"
+        },
+        {
+          "type": "visible-string",
+          "tag": "0x09",
+          "position": 98,
+          "length": 22,
+          "raw_value": "4ca40b696e2eae7a5d6b18db123a519afbdea33a69fa",
+          "parsed_value": "L\u000bin.z]k\u0018\u0012:Q\u07a3:i"
+        },
+        {
+          "type": "visible-string",
+          "tag": "0x09",
+          "position": 182,
+          "length": 44,
+          "raw_value": "a1111b416f584fa4030f4c258aa40eb6ef26d56af12ea71deccbbe2012e8474e9a5dea753ec5ea610e1f28a4",
+          "parsed_value": "\u0011\u001bAoXO\u0003\u000fL%\u000e&j.\u001d\u02fe \u0012GN]u>a\u000e\u001f("
+        },
+        {
+          "type": "visible-string",
+          "tag": "0x09",
+          "position": 229,
+          "length": 116,
+          "raw_value": "6652168dd409d5828c9d4558c887727f9fda375e8d065895482f6741ab4c5266bb40dcb76461f4f83e8791ca7975512fbb1bf60fb419698749c6a98e0d31a025ca09bb03d3b67340232c26921fda91869706e18d40fbc95f8349587f8977fe4f5a342a9d734c37e259c9a9a1b9d8ab371f5779f7",
+          "parsed_value": "fR\u0016\t\u0542EX\u0207r\u007f7^\u0006XH/gALRf@\u0737da>yuQ/\u001b\u000f\u0019iI\u01a9\r1%\t\u0003\u04f6s@#,&\u001f\u0691\u0006@_IX\u007fwOZ4*sL7Y\u0269\u062b7\u001fWy"
+        },
+        {
+          "type": "octet-string",
+          "tag": "0x06",
+          "position": 383,
+          "length": 6,
+          "raw_value": "bbaf1431e59c",
+          "parsed_value": "\u00141"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 1,
+          "value": -162228.781,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "326d1ec8"
+        },
+        {
+          "position": 2,
+          "value": 0.006,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "6d1ec83b"
+        },
+        {
+          "position": 4,
+          "value": -191520.922,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c83b083b"
+        },
+        {
+          "position": 4,
+          "value": 0.002,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c83b083b"
+        },
+        {
+          "position": 5,
+          "value": 0.002,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b083b36"
+        },
+        {
+          "position": 7,
+          "value": 0.003,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b36e16c"
+        },
+        {
+          "position": 16,
+          "value": 2466.878,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "0c2e1a45"
+        },
+        {
+          "position": 19,
+          "value": 7873.432,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45f60b74"
+        },
+        {
+          "position": 22,
+          "value": -0.005,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "74229dbb"
+        },
+        {
+          "position": 25,
+          "value": -0.005,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bbaa5b0d"
+        },
+        {
+          "position": 43,
+          "value": 62.35,
+          "type": "float32_le",
+          "unit_guess": "Hz (Frequency)",
+          "raw_hex": "e6657942"
+        },
+        {
+          "position": 46,
+          "value": 70.108,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "428c3738"
+        },
+        {
+          "position": 58,
+          "value": -2534.107,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "b7611ec5"
+        },
+        {
+          "position": 61,
+          "value": -3792.355,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c56d05ae"
+        },
+        {
+          "position": 85,
+          "value": 1.115,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "28ab8e3f"
+        },
+        {
+          "position": 86,
+          "value": -0.187,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "ab8e3fbe"
+        },
+        {
+          "position": 88,
+          "value": 1.486,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3fbe26cf"
+        },
+        {
+          "position": 89,
+          "value": -0.163,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "be26cf73"
+        },
+        {
+          "position": 116,
+          "value": 0.001,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "fbdea33a"
+        },
+        {
+          "position": 121,
+          "value": -0.002,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "fab9d2ba"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 2: 2028-01-06 02:11:23",
+        "Timestamp at 10: 2027-11-10 19:18:11",
+        "Timestamp at 13: 2023-01-31 09:06:36",
+        "Timestamp at 40: 2028-01-03 03:58:46",
+        "Timestamp at 44: 2023-12-13 06:35:08",
+        "Timestamp at 50: 2022-09-10 22:28:04",
+        "Timestamp at 59: 2021-08-19 22:56:13",
+        "Timestamp at 62: 2027-12-18 01:14:33",
+        "Timestamp at 65: 2026-04-22 13:00:42",
+        "Timestamp at 81: 2022-01-04 20:40:20",
+        "Timestamp at 103: 2026-01-19 14:16:30",
+        "Timestamp at 104: 2028-07-30 08:58:02",
+        "Timestamp at 109: 2026-12-09 05:37:38",
+        "Timestamp at 120: 2026-05-06 05:47:30",
+        "Timestamp at 125: 2020-12-03 08:05:25",
+        "Timestamp at 150: 2026-03-11 14:51:51",
+        "Timestamp at 155: 2027-11-11 20:24:25",
+        "Timestamp at 158: 2025-11-16 13:33:07",
+        "Timestamp at 188: 2029-03-13 02:08:52",
+        "Timestamp at 203: 2026-11-09 03:23:35",
+        "Timestamp at 223: 2021-08-07 07:50:32",
+        "Timestamp at 228: 2023-03-09 06:53:42",
+        "Timestamp at 231: 2024-05-25 18:49:17",
+        "Timestamp at 250: 2020-04-08 01:01:44",
+        "Timestamp at 257: 2024-11-23 11:15:40",
+        "Timestamp at 262: 2024-08-13 13:17:48",
+        "Timestamp at 267: 2023-05-15 11:01:44",
+        "Timestamp at 268: 2022-01-29 09:18:06",
+        "Timestamp at 285: 2026-02-07 15:18:46",
+        "Timestamp at 318: 2020-10-11 20:05:12",
+        "Timestamp at 362: 2026-11-23 23:17:32",
+        "Timestamp at 366: 2025-02-22 01:19:34",
+        "Timestamp at 381: 2024-02-07 23:36:54",
+        "Timestamp at 392: 2027-09-25 18:35:45",
+        "Timestamp at 395: 2021-08-05 19:25:51"
+      ],
+      "ascii_strings": [
+        "String at 131: ',Ar!'",
+        "String at 147: ':\\Pi'",
+        "String at 187: 'AoXO'",
+        "String at 255: 'H/gA'",
+        "String at 275: 'yuQ/'",
+        "String at 301: 's@#,&'",
+        "String at 326: 'OZ4*'"
+      ],
+      "numeric_patterns": [
+        "BCD at 132: 41722116",
+        "BCD at 175: 95962659",
+        "BCD at 176: 96265988",
+        "BCD at 228: 64097466",
+        "BCD at 229: 09746652",
+        "BCD at 230: 74665216",
+        "BCD at 252: 06589548",
+        "BCD at 284: 19698749",
+        "BCD at 309: 91869706"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 18,
+      "type": "control_frame",
+      "size": 56,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 1,
+          "value": 0.002,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "618c183b"
+        },
+        {
+          "position": 4,
+          "value": 0.003,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b318793"
+        },
+        {
+          "position": 14,
+          "value": 3358.595,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "87e95145"
+        },
+        {
+          "position": 17,
+          "value": 2610.899,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45232e61"
+        },
+        {
+          "position": 30,
+          "value": 341418.312,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "4ab5a648"
+        },
+        {
+          "position": 33,
+          "value": 185025.469,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "4834b05e"
+        },
+        {
+          "position": 36,
+          "value": 175441.469,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "5e542b48"
+        },
+        {
+          "position": 39,
+          "value": 353929.281,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "48acd129"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 1: 2021-11-10 20:06:35",
+        "Timestamp at 20: 2021-10-23 04:28:06",
+        "Timestamp at 27: 2025-09-28 10:01:14",
+        "Timestamp at 36: 2020-02-24 21:00:08"
+      ],
+      "ascii_strings": [
+        "String at 16: 'QE#.ass6'",
+        "String at 36: '^T+H'"
+      ],
+      "numeric_patterns": [
+        "BCD at 5: 31879388",
+        "BCD at 6: 87938827",
+        "BCD at 20: 61737336"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 19,
+      "type": "multi_frame",
+      "size": 179,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "double-long",
+          "tag": "0x03",
+          "position": 23,
+          "length": 116,
+          "raw_value": "13f4a774b0f5e1eb609d8b317ba9dc6a64f154a4d1ffab0e526d3a762cbcd4dbe22340531816954d30cb3181b2862fa56bc83c6618566a6fcd2761526da2314821a9ab3bf9a94fd1ca927aa2fb2573b2959645bf0d5175e33330533430ca4243afab8d47b90a6a2f29664f9de4f38dda9c6d1fe5",
+          "parsed_value": "334800756"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 10,
+          "value": -1.183,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "9a7597bf"
+        },
+        {
+          "position": 13,
+          "value": -0.627,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "bf209be9"
+        },
+        {
+          "position": 17,
+          "value": 3502.693,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "15eb5a45"
+        },
+        {
+          "position": 20,
+          "value": 5241.376,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45a3cb03"
+        },
+        {
+          "position": 51,
+          "value": -0.011,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3a762cbc"
+        },
+        {
+          "position": 54,
+          "value": -0.026,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bcd4dbe2"
+        },
+        {
+          "position": 56,
+          "value": 2.561,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "dbe22340"
+        },
+        {
+          "position": 59,
+          "value": 3.298,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "40531816"
+        },
+        {
+          "position": 71,
+          "value": -241300.734,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "2fa56bc8"
+        },
+        {
+          "position": 72,
+          "value": 0.024,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "a56bc83c"
+        },
+        {
+          "position": 74,
+          "value": -192920.375,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c83c6618"
+        },
+        {
+          "position": 75,
+          "value": 0.014,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3c661856"
+        },
+        {
+          "position": 85,
+          "value": 181897.703,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "6da23148"
+        },
+        {
+          "position": 88,
+          "value": 165542.672,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "4821a9ab"
+        },
+        {
+          "position": 89,
+          "value": 0.005,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "21a9ab3b"
+        },
+        {
+          "position": 92,
+          "value": 0.008,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3bf9a94f"
+        },
+        {
+          "position": 104,
+          "value": 4818.712,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "b2959645"
+        },
+        {
+          "position": 105,
+          "value": -0.772,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "959645bf"
+        },
+        {
+          "position": 107,
+          "value": 6113.665,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45bf0d51"
+        },
+        {
+          "position": 108,
+          "value": -0.552,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "bf0d5175"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 33: 2021-05-13 22:25:21",
+        "Timestamp at 40: 2026-07-25 19:24:36",
+        "Timestamp at 41: 2023-09-01 05:04:04",
+        "Timestamp at 50: 2028-01-27 02:04:44",
+        "Timestamp at 73: 2027-04-21 07:19:34",
+        "Timestamp at 76: 2024-04-11 23:30:18",
+        "Timestamp at 79: 2026-08-03 01:05:11",
+        "Timestamp at 80: 2029-06-09 18:12:17",
+        "Timestamp at 83: 2021-09-28 03:19:30",
+        "Timestamp at 85: 2028-04-14 19:26:32",
+        "Timestamp at 127: 2026-06-15 00:21:26",
+        "Timestamp at 130: 2024-05-23 21:49:56",
+        "Timestamp at 138: 2028-01-06 22:29:06",
+        "Timestamp at 150: 2023-08-01 13:00:56",
+        "Timestamp at 162: 2024-01-23 16:12:41",
+        "Timestamp at 165: 2025-12-31 21:49:35",
+        "Timestamp at 168: 2020-08-20 09:56:19"
+      ],
+      "ascii_strings": [
+        "String at 49: 'Rm:v,'",
+        "String at 82: ''aRm'",
+        "String at 113: '30S40'",
+        "String at 127: 'j/)fO'",
+        "String at 143: 'N\"Iq$'"
+      ],
+      "numeric_patterns": [
+        "BCD at 58: 23405318",
+        "BCD at 59: 40531816",
+        "BCD at 60: 53181695",
+        "BCD at 113: 33305334",
+        "BCD at 114: 30533430",
+        "BCD at 144: 22497124"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 20,
+      "type": "control_frame",
+      "size": 18,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 5,
+          "value": 0.008,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "930ff73b"
+        },
+        {
+          "position": 8,
+          "value": 0.003,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b565452"
+        },
+        {
+          "position": 9,
+          "value": 13.146,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "56545241"
+        },
+        {
+          "position": 12,
+          "value": 31.393,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "41fb2597"
+        }
+      ],
+      "timestamps": [],
+      "ascii_strings": [
+        "String at 8: ';VTRA'"
+      ],
+      "numeric_patterns": [
+        "BCD at 9: 56545241"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 21,
+      "type": "control_frame",
+      "size": 0,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [],
+      "timestamps": [],
+      "ascii_strings": [],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 22,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 1,
+          "value": 5.369,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "40abcdaf"
+        },
+        {
+          "position": 7,
+          "value": 0.005,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "a3d2aa3b"
+        },
+        {
+          "position": 10,
+          "value": 0.004,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b81adf7"
+        },
+        {
+          "position": 21,
+          "value": 1699.497,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "ea6fd444"
+        },
+        {
+          "position": 24,
+          "value": 530.733,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4404aeeb"
+        },
+        {
+          "position": 37,
+          "value": 0.004,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3662653b"
+        },
+        {
+          "position": 40,
+          "value": 0.003,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3b5619e1"
+        },
+        {
+          "position": 43,
+          "value": 2.18,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "e1890b40"
+        },
+        {
+          "position": 46,
+          "value": 7.701,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "40f66ca9"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 19: 2023-07-09 00:59:59",
+        "Timestamp at 22: 2029-06-15 03:40:20",
+        "Timestamp at 33: 2029-02-08 04:13:27",
+        "Timestamp at 38: 2022-04-24 13:58:14",
+        "Timestamp at 39: 2023-10-27 08:18:01",
+        "Timestamp at 48: 2027-10-08 20:50:22",
+        "Timestamp at 51: 2028-11-01 04:28:11",
+        "Timestamp at 53: 2026-07-06 10:26:53"
+      ],
+      "ascii_strings": [
+        "String at 36: 'W6be;V'"
+      ],
+      "numeric_patterns": [
+        "BCD at 16: 74148864",
+        "BCD at 36: 57366265"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 23,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 3,
+          "value": -3357.355,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "aed551c5"
+        },
+        {
+          "position": 6,
+          "value": -3617.479,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c56217ac"
+        },
+        {
+          "position": 17,
+          "value": 44525.793,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "cbed2d47"
+        },
+        {
+          "position": 20,
+          "value": 39177.605,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "4719099b"
+        },
+        {
+          "position": 40,
+          "value": 0.828,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "d306543f"
+        },
+        {
+          "position": 43,
+          "value": 0.813,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3f50099d"
+        },
+        {
+          "position": 48,
+          "value": 36527.109,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "1caf0e47"
+        },
+        {
+          "position": 51,
+          "value": 86294.734,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "47a88b5e"
+        },
+        {
+          "position": 52,
+          "value": -0.054,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "a88b5ebd"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 7: 2022-02-24 17:02:48",
+        "Timestamp at 12: 2026-12-25 10:12:40",
+        "Timestamp at 37: 2027-07-05 18:16:19"
+      ],
+      "ascii_strings": [
+        "String at 26: ',R-W'"
+      ],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 24,
+      "type": "control_frame",
+      "size": 55,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "visible-string",
+          "tag": "0x09",
+          "position": 49,
+          "length": 3,
+          "raw_value": "aabc0a",
+          "parsed_value": "\n"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 31,
+          "value": 1640.494,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "cd0fcd44"
+        },
+        {
+          "position": 32,
+          "value": 806096.938,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "0fcd4449"
+        },
+        {
+          "position": 34,
+          "value": 804.89,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "444938ef"
+        },
+        {
+          "position": 35,
+          "value": 757492.938,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "4938ef4f"
+        },
+        {
+          "position": 40,
+          "value": -215605.922,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "7b8d52c8"
+        },
+        {
+          "position": 42,
+          "value": 7289.04,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "52c8e345"
+        },
+        {
+          "position": 43,
+          "value": -465454.75,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c8e345d8"
+        },
+        {
+          "position": 44,
+          "value": 432.546,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "e345d843"
+        },
+        {
+          "position": 45,
+          "value": 6920.458,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "45d843ab"
+        },
+        {
+          "position": 47,
+          "value": 342.07,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "43ab0903"
+        },
+        {
+          "position": 49,
+          "value": -0.021,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "0903aabc"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 5: 2021-02-17 22:45:22",
+        "Timestamp at 9: 2022-05-14 15:58:39",
+        "Timestamp at 17: 2026-12-31 03:01:02",
+        "Timestamp at 20: 2020-06-20 18:03:27",
+        "Timestamp at 25: 2028-12-25 12:34:56",
+        "Timestamp at 28: 2021-04-19 05:36:45"
+      ],
+      "ascii_strings": [
+        "String at 3: '7/`-'"
+      ],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 25,
+      "type": "control_frame",
+      "size": 58,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 2,
+          "value": -0.04,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "8d1822bd"
+        },
+        {
+          "position": 5,
+          "value": -0.056,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bd65a26a"
+        },
+        {
+          "position": 6,
+          "value": 0.229,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "65a26a3e"
+        },
+        {
+          "position": 9,
+          "value": 0.435,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3ede843a"
+        },
+        {
+          "position": 9,
+          "value": 0.001,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3ede843a"
+        },
+        {
+          "position": 10,
+          "value": 11.657,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "de843a41"
+        },
+        {
+          "position": 13,
+          "value": 16.994,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "4187f2c3"
+        },
+        {
+          "position": 13,
+          "value": -485.057,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4187f2c3"
+        },
+        {
+          "position": 15,
+          "value": 1.436,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "f2c3b73f"
+        },
+        {
+          "position": 16,
+          "value": -366.494,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c3b73f3e"
+        },
+        {
+          "position": 16,
+          "value": 0.187,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c3b73f3e"
+        },
+        {
+          "position": 18,
+          "value": 0.742,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3f3e13e6"
+        },
+        {
+          "position": 19,
+          "value": 0.144,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "3e13e658"
+        },
+        {
+          "position": 24,
+          "value": 0.018,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "df97953c"
+        },
+        {
+          "position": 27,
+          "value": 0.026,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3cd5f2a1"
+        },
+        {
+          "position": 36,
+          "value": 10794.478,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "e9a92846"
+        },
+        {
+          "position": 39,
+          "value": 13977.224,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "465a64e5"
+        },
+        {
+          "position": 49,
+          "value": -8876.396,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "95b10ac6"
+        },
+        {
+          "position": 52,
+          "value": -14117.028,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "c65c941d"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 6: 2024-01-13 11:47:26",
+        "Timestamp at 8: 2026-06-26 22:18:12",
+        "Timestamp at 41: 2023-08-23 07:30:05",
+        "Timestamp at 45: 2023-12-22 14:13:41"
+      ],
+      "ascii_strings": [
+        "String at 38: '(FZd'"
+      ],
+      "numeric_patterns": [],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 26,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "visible-string",
+          "tag": "0x09",
+          "position": 40,
+          "length": 6,
+          "raw_value": "c11e3a28e238",
+          "parsed_value": "\u001e:(8"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 6,
+          "value": 444625.656,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "351ad948"
+        },
+        {
+          "position": 9,
+          "value": 160285.406,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "481c875a"
+        },
+        {
+          "position": 20,
+          "value": -1.134,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "a12391bf"
+        },
+        {
+          "position": 23,
+          "value": -0.605,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "bf1af438"
+        },
+        {
+          "position": 25,
+          "value": -0.06,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "f43875bd"
+        },
+        {
+          "position": 28,
+          "value": -0.058,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bd6cbab4"
+        },
+        {
+          "position": 30,
+          "value": -0.001,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bab4cd6f"
+        },
+        {
+          "position": 35,
+          "value": 57376.816,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "d1206047"
+        },
+        {
+          "position": 38,
+          "value": 95250.047,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "47ba0906"
+        },
+        {
+          "position": 39,
+          "value": -8.377,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "ba0906c1"
+        },
+        {
+          "position": 42,
+          "value": -9.889,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c11e3a28"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 29: 2027-10-22 05:21:49",
+        "Timestamp at 33: 2029-07-01 12:00:00",
+        "Timestamp at 37: 2021-03-09 19:10:17",
+        "Timestamp at 48: 2025-10-20 16:53:15",
+        "Timestamp at 52: 2022-01-13 08:51:25"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [
+        "BCD at 3: 59977535"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 27,
+      "type": "control_frame",
+      "size": 57,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 6,
+          "value": -633586.938,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c91aaf2f"
+        },
+        {
+          "position": 9,
+          "value": -115.715,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "2f6ee7c2"
+        },
+        {
+          "position": 12,
+          "value": -40.361,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c2217164"
+        },
+        {
+          "position": 32,
+          "value": 0.105,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "5a95d63d"
+        },
+        {
+          "position": 35,
+          "value": 0.099,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3dca361c"
+        },
+        {
+          "position": 46,
+          "value": 0.005,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "e589b13b"
+        },
+        {
+          "position": 49,
+          "value": 0.006,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "3bb96da2"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 2: 2027-01-30 17:41:04",
+        "Timestamp at 3: 2020-01-06 03:51:53",
+        "Timestamp at 10: 2028-12-17 17:11:13",
+        "Timestamp at 15: 2023-06-23 20:52:07",
+        "Timestamp at 22: 2020-09-29 08:12:29",
+        "Timestamp at 51: 2028-04-15 07:30:44"
+      ],
+      "ascii_strings": [
+        "String at 25: 'MYTw'"
+      ],
+      "numeric_patterns": [
+        "BCD at 13: 21716495",
+        "BCD at 26: 59547713",
+        "BCD at 27: 54771331",
+        "BCD at 28: 77133124"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 28,
+      "type": "control_frame",
+      "size": 55,
+      "obis_codes": [],
+      "dlms_structures": [
+        {
+          "type": "enum",
+          "tag": "0x15",
+          "position": 11,
+          "length": 37,
+          "raw_value": "d331951a958e306c47b965804e5bc1d7c40b7c8a44dbe54bc96ce2b672938357b7c595a751",
+          "parsed_value": "d331951a958e306c47b965804e5bc1d7c40b7c8a44dbe54bc96ce2b672938357b7c595a751"
+        }
+      ],
+      "energy_values": [
+        {
+          "position": 18,
+          "value": 60464.555,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "8e306c47"
+        },
+        {
+          "position": 21,
+          "value": 94923.0,
+          "type": "float32_be",
+          "unit_guess": "W (Power)",
+          "raw_hex": "47b96580"
+        },
+        {
+          "position": 24,
+          "value": -13.707,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "804e5bc1"
+        },
+        {
+          "position": 26,
+          "value": -1726.042,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "5bc1d7c4"
+        },
+        {
+          "position": 27,
+          "value": -26.971,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "c1d7c40b"
+        },
+        {
+          "position": 29,
+          "value": -557.946,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c40b7c8a"
+        },
+        {
+          "position": 30,
+          "value": 1107.876,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "0b7c8a44"
+        },
+        {
+          "position": 33,
+          "value": 1759.165,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "44dbe54b"
+        },
+        {
+          "position": 34,
+          "value": -835165.688,
+          "type": "float32_le",
+          "unit_guess": "Unknown",
+          "raw_hex": "dbe54bc9"
+        },
+        {
+          "position": 37,
+          "value": -970283.375,
+          "type": "float32_be",
+          "unit_guess": "Unknown",
+          "raw_hex": "c96ce2b6"
+        },
+        {
+          "position": 43,
+          "value": -5866.939,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "8357b7c5"
+        },
+        {
+          "position": 46,
+          "value": -4788.915,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c595a751"
+        },
+        {
+          "position": 51,
+          "value": -0.001,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bab93394"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 5: 2023-11-20 00:41:15",
+        "Timestamp at 9: 2029-04-19 03:00:21",
+        "Timestamp at 20: 2027-07-27 00:10:45",
+        "Timestamp at 23: 2023-12-18 14:51:23",
+        "Timestamp at 38: 2027-11-21 12:39:30"
+      ],
+      "ascii_strings": [],
+      "numeric_patterns": [
+        "BCD at 41: 72938357"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    },
+    {
+      "block_id": 29,
+      "type": "multi_frame",
+      "size": 115,
+      "obis_codes": [],
+      "dlms_structures": [],
+      "energy_values": [
+        {
+          "position": 3,
+          "value": -0.001,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "1a22afba"
+        },
+        {
+          "position": 6,
+          "value": -0.001,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "ba85e011"
+        },
+        {
+          "position": 27,
+          "value": 10965.299,
+          "type": "float32_le",
+          "unit_guess": "W (Power)",
+          "raw_hex": "32552b46"
+        },
+        {
+          "position": 30,
+          "value": 8952.324,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "460be14c"
+        },
+        {
+          "position": 32,
+          "value": -865.201,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "e14c58c4"
+        },
+        {
+          "position": 35,
+          "value": -942.083,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c46b854f"
+        },
+        {
+          "position": 36,
+          "value": -3320.339,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "6b854fc5"
+        },
+        {
+          "position": 39,
+          "value": -3381.571,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c5535922"
+        },
+        {
+          "position": 50,
+          "value": 1664.92,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "711dd044"
+        },
+        {
+          "position": 53,
+          "value": 865.841,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "445875d8"
+        },
+        {
+          "position": 60,
+          "value": 666.286,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "4e922644"
+        },
+        {
+          "position": 63,
+          "value": 1391.665,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "44adf54a"
+        },
+        {
+          "position": 66,
+          "value": 10.365,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "4ad82541"
+        },
+        {
+          "position": 69,
+          "value": 14.214,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "41636b86"
+        },
+        {
+          "position": 73,
+          "value": -701.533,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "17622fc4"
+        },
+        {
+          "position": 76,
+          "value": -665.513,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "c42660d0"
+        },
+        {
+          "position": 98,
+          "value": -0.305,
+          "type": "float32_le",
+          "unit_guess": "A (Current)",
+          "raw_hex": "4c329cbe"
+        },
+        {
+          "position": 101,
+          "value": -0.411,
+          "type": "float32_be",
+          "unit_guess": "A (Current)",
+          "raw_hex": "bed28612"
+        },
+        {
+          "position": 104,
+          "value": -0.013,
+          "type": "float32_le",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "12e54cbc"
+        },
+        {
+          "position": 107,
+          "value": -0.03,
+          "type": "float32_be",
+          "unit_guess": "kWh (Energy)",
+          "raw_hex": "bcf6abe4"
+        }
+      ],
+      "timestamps": [
+        "Timestamp at 1: 2022-12-11 18:57:54",
+        "Timestamp at 36: 2027-03-01 12:00:21",
+        "Timestamp at 70: 2022-11-09 11:51:03",
+        "Timestamp at 71: 2027-03-02 02:12:02",
+        "Timestamp at 74: 2022-03-14 23:39:34",
+        "Timestamp at 78: 2021-06-21 17:51:09",
+        "Timestamp at 81: 2028-02-28 11:45:50",
+        "Timestamp at 82: 2023-10-17 12:13:39",
+        "Timestamp at 84: 2020-02-24 11:16:58",
+        "Timestamp at 91: 2023-07-02 22:10:26"
+      ],
+      "ascii_strings": [
+        "String at 27: '2U+F'",
+        "String at 68: '%Ack'",
+        "String at 81: 'me.^S'"
+      ],
+      "numeric_patterns": [
+        "BCD at 40: 53592286"
+      ],
+      "hex_analysis": {
+        "repeating_sequences": [],
+        "potential_serials": [],
+        "checksums": []
+      }
+    }
+  ],
+  "found_obis_codes": [],
+  "energy_measurements": [
+    {
+      "position": 1,
+      "value": 13333.301,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "46505534"
+    },
+    {
+      "position": 7,
+      "value": -290.36,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "212e91c3"
+    },
+    {
+      "position": 10,
+      "value": -185.545,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c3398b79"
+    },
+    {
+      "position": 15,
+      "value": 21174.021,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "0b6ca546"
+    },
+    {
+      "position": 16,
+      "value": -203413.688,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "6ca546c8"
+    },
+    {
+      "position": 17,
+      "value": -6.259,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "a546c8c0"
+    },
+    {
+      "position": 18,
+      "value": 25696.07,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "46c8c024"
+    },
+    {
+      "position": 19,
+      "value": -393506.688,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c8c02456"
+    },
+    {
+      "position": 20,
+      "value": -2.568,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c02456d5"
+    },
+    {
+      "position": 50,
+      "value": -0.165,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "5c2029be"
+    },
+    {
+      "position": 53,
+      "value": -0.295,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "be96ebd3"
+    },
+    {
+      "position": 64,
+      "value": 0.005,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "b259973b"
+    },
+    {
+      "position": 67,
+      "value": 0.004,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b72ca03"
+    },
+    {
+      "position": 68,
+      "value": 0.129,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "72ca033e"
+    },
+    {
+      "position": 71,
+      "value": 0.166,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3e2a011a"
+    },
+    {
+      "position": 88,
+      "value": 3.895,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "b54d7940"
+    },
+    {
+      "position": 91,
+      "value": 4.782,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "40990680"
+    },
+    {
+      "position": 100,
+      "value": 0.09,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "908ab73d"
+    },
+    {
+      "position": 103,
+      "value": 0.053,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3d5a024a"
+    },
+    {
+      "position": 113,
+      "value": 2724.854,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "a94d2a45"
+    },
+    {
+      "position": 6,
+      "value": 5149.542,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "57eca045"
+    },
+    {
+      "position": 9,
+      "value": 3249.165,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "454b12a2"
+    },
+    {
+      "position": 17,
+      "value": 0.46,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "9065eb3e"
+    },
+    {
+      "position": 20,
+      "value": 0.417,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3ed5978d"
+    },
+    {
+      "position": 22,
+      "value": 1396.425,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "978dae44"
+    },
+    {
+      "position": 25,
+      "value": 643.285,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4420d242"
+    },
+    {
+      "position": 25,
+      "value": 105.063,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4420d242"
+    },
+    {
+      "position": 27,
+      "value": -0.017,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "d2428ebc"
+    },
+    {
+      "position": 28,
+      "value": 71.368,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "428ebc9a"
+    },
+    {
+      "position": 30,
+      "value": -0.019,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bc9afbb1"
+    },
+    {
+      "position": 36,
+      "value": 3690.346,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "8aa56645"
+    },
+    {
+      "position": 39,
+      "value": 3906.642,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45742a44"
+    },
+    {
+      "position": 39,
+      "value": 681.817,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45742a44"
+    },
+    {
+      "position": 42,
+      "value": 728.329,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "44361512"
+    },
+    {
+      "position": 12,
+      "value": -31.06,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "747af8c1"
+    },
+    {
+      "position": 15,
+      "value": -13.389,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c1563856"
+    },
+    {
+      "position": 17,
+      "value": 0.947,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3856723f"
+    },
+    {
+      "position": 20,
+      "value": 0.941,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3f70e5c8"
+    },
+    {
+      "position": 20,
+      "value": -469889.969,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "3f70e5c8"
+    },
+    {
+      "position": 21,
+      "value": 0.006,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "70e5c83b"
+    },
+    {
+      "position": 23,
+      "value": -192072.766,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c83b9231"
+    },
+    {
+      "position": 24,
+      "value": 0.004,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b92312c"
+    },
+    {
+      "position": 25,
+      "value": -172.194,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "92312cc3"
+    },
+    {
+      "position": 28,
+      "value": -129.881,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c301e170"
+    },
+    {
+      "position": 45,
+      "value": 0.01,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "ef1f2b3c"
+    },
+    {
+      "position": 48,
+      "value": 0.021,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3cab9071"
+    },
+    {
+      "position": 1,
+      "value": 3.615,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "885b6740"
+    },
+    {
+      "position": 4,
+      "value": 7.737,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "40f7955c"
+    },
+    {
+      "position": 6,
+      "value": -125625.164,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "955cf5c7"
+    },
+    {
+      "position": 9,
+      "value": -71327.102,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c78b4f8d"
+    },
+    {
+      "position": 11,
+      "value": 83.926,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "2cdaa742"
+    },
+    {
+      "position": 14,
+      "value": 92.171,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "42b8578b"
+    },
+    {
+      "position": 23,
+      "value": 0.223,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "a3b5643e"
+    },
+    {
+      "position": 26,
+      "value": 0.246,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3e7be85e"
+    },
+    {
+      "position": 30,
+      "value": 0.008,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "36b1083c"
+    },
+    {
+      "position": 33,
+      "value": 0.013,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3c597ae5"
+    },
+    {
+      "position": 57,
+      "value": -14.833,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "96526dc1"
+    },
+    {
+      "position": 58,
+      "value": 396138.562,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "526dc148"
+    },
+    {
+      "position": 60,
+      "value": -12.541,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c148a8dd"
+    },
+    {
+      "position": 61,
+      "value": 345834.5,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48a8dd50"
+    },
+    {
+      "position": 68,
+      "value": -11546.625,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "806a34c6"
+    },
+    {
+      "position": 71,
+      "value": -11288.533,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c6306222"
+    },
+    {
+      "position": 78,
+      "value": 38.33,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "b7511942"
+    },
+    {
+      "position": 81,
+      "value": 79.655,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "429f4f84"
+    },
+    {
+      "position": 82,
+      "value": -264.622,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "9f4f84c3"
+    },
+    {
+      "position": 84,
+      "value": 173838.062,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "84c32948"
+    },
+    {
+      "position": 85,
+      "value": -169.285,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c32948e7"
+    },
+    {
+      "position": 87,
+      "value": 474538.094,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48e7b543"
+    },
+    {
+      "position": 87,
+      "value": 363.807,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "48e7b543"
+    },
+    {
+      "position": 89,
+      "value": -5288.463,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "b543a5c5"
+    },
+    {
+      "position": 2,
+      "value": -16.95,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c1879a4c"
+    },
+    {
+      "position": 16,
+      "value": -10951.332,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "541d2bc6"
+    },
+    {
+      "position": 19,
+      "value": -26037.51,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c6cb6b05"
+    },
+    {
+      "position": 30,
+      "value": 0.12,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "f21ff53d"
+    },
+    {
+      "position": 32,
+      "value": 157943.828,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "f53d1a48"
+    },
+    {
+      "position": 33,
+      "value": 0.038,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3d1a4811"
+    },
+    {
+      "position": 35,
+      "value": 148633.328,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48112655"
+    },
+    {
+      "position": 52,
+      "value": -0.085,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "2b5daebd"
+    },
+    {
+      "position": 55,
+      "value": -0.039,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bd1f52a4"
+    },
+    {
+      "position": 58,
+      "value": 0.484,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "a4d1f73e"
+    },
+    {
+      "position": 61,
+      "value": 0.179,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3e37a9ea"
+    },
+    {
+      "position": 69,
+      "value": 9.013,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "01361041"
+    },
+    {
+      "position": 70,
+      "value": 49424.211,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "36104147"
+    },
+    {
+      "position": 72,
+      "value": 12.491,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "4147da8c"
+    },
+    {
+      "position": 73,
+      "value": 111897.102,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "47da8c8d"
+    },
+    {
+      "position": 79,
+      "value": 711.346,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "2ad63144"
+    },
+    {
+      "position": 80,
+      "value": 0.192,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "d631443e"
+    },
+    {
+      "position": 82,
+      "value": 763.21,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "443ecd74"
+    },
+    {
+      "position": 83,
+      "value": 0.401,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3ecd7449"
+    },
+    {
+      "position": 86,
+      "value": 969568.812,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "496cb60d"
+    },
+    {
+      "position": 2,
+      "value": 147554.516,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "a1181048"
+    },
+    {
+      "position": 5,
+      "value": 181898.828,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "4831a2b5"
+    },
+    {
+      "position": 17,
+      "value": -4412.544,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "5be489c5"
+    },
+    {
+      "position": 20,
+      "value": -2655.099,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c525f195"
+    },
+    {
+      "position": 23,
+      "value": -61224.582,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "95286fc7"
+    },
+    {
+      "position": 26,
+      "value": -37220.449,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c7116473"
+    },
+    {
+      "position": 35,
+      "value": 0.113,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "da19e73d"
+    },
+    {
+      "position": 38,
+      "value": 0.117,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3defabb2"
+    },
+    {
+      "position": 50,
+      "value": -70843.414,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "b55d8ac7"
+    },
+    {
+      "position": 53,
+      "value": -56277.426,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c75bd56d"
+    },
+    {
+      "position": 64,
+      "value": -33.05,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "a13304c2"
+    },
+    {
+      "position": 67,
+      "value": -40.395,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c2219416"
+    },
+    {
+      "position": 76,
+      "value": -250832.109,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "07f474c8"
+    },
+    {
+      "position": 79,
+      "value": -216549.156,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c853794a"
+    },
+    {
+      "position": 83,
+      "value": -4994.667,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "55159cc5"
+    },
+    {
+      "position": 86,
+      "value": -7309.732,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c5e46ddb"
+    },
+    {
+      "position": 90,
+      "value": 980.397,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "6b197544"
+    },
+    {
+      "position": 93,
+      "value": 706.787,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4430b265"
+    },
+    {
+      "position": 96,
+      "value": 0.114,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "65b7e83d"
+    },
+    {
+      "position": 98,
+      "value": 0.243,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "e83d793e"
+    },
+    {
+      "position": 3,
+      "value": 0.029,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "e696f03c"
+    },
+    {
+      "position": 6,
+      "value": 0.023,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3cba5d80"
+    },
+    {
+      "position": 12,
+      "value": 289088.031,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "01288d48"
+    },
+    {
+      "position": 13,
+      "value": 3208.822,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "288d4845"
+    },
+    {
+      "position": 15,
+      "value": 202393.688,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "4845a66c"
+    },
+    {
+      "position": 16,
+      "value": 5325.547,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45a66c61"
+    },
+    {
+      "position": 18,
+      "value": -17.298,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "6c618ac1"
+    },
+    {
+      "position": 21,
+      "value": -21.274,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c1aa3140"
+    },
+    {
+      "position": 21,
+      "value": 2.776,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c1aa3140"
+    },
+    {
+      "position": 24,
+      "value": 7.358,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "40eb7730"
+    },
+    {
+      "position": 27,
+      "value": -512369.5,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "302efac8"
+    },
+    {
+      "position": 29,
+      "value": 250659.906,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "fac87448"
+    },
+    {
+      "position": 30,
+      "value": -250146.609,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c87448a7"
+    },
+    {
+      "position": 31,
+      "value": 0.001,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "7448a73a"
+    },
+    {
+      "position": 32,
+      "value": 342486.188,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48a73ac6"
+    },
+    {
+      "position": 32,
+      "value": -11945.82,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "48a73ac6"
+    },
+    {
+      "position": 34,
+      "value": 0.002,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3ac6b9fe"
+    },
+    {
+      "position": 35,
+      "value": -23807.033,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c6b9fe11"
+    },
+    {
+      "position": 53,
+      "value": 0.029,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "7b97ea3c"
+    },
+    {
+      "position": 5,
+      "value": 0.053,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "e9cd593d"
+    },
+    {
+      "position": 8,
+      "value": 0.067,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3d883721"
+    },
+    {
+      "position": 30,
+      "value": -45664.105,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "1b6032c7"
+    },
+    {
+      "position": 33,
+      "value": -94618.25,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c7b8cd20"
+    },
+    {
+      "position": 35,
+      "value": 19.141,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "cd209941"
+    },
+    {
+      "position": 38,
+      "value": 11.161,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "41329289"
+    },
+    {
+      "position": 39,
+      "value": 17609.098,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "32928946"
+    },
+    {
+      "position": 41,
+      "value": 142.276,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "89460e43"
+    },
+    {
+      "position": 42,
+      "value": 9104.892,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "460e4391"
+    },
+    {
+      "position": 44,
+      "value": 291.619,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4391cf2c"
+    },
+    {
+      "position": 7,
+      "value": 2.771,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "14513140"
+    },
+    {
+      "position": 10,
+      "value": 4.677,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "4095aa6b"
+    },
+    {
+      "position": 24,
+      "value": -341.363,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "68aeaac3"
+    },
+    {
+      "position": 27,
+      "value": -474.166,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c3ed154b"
+    },
+    {
+      "position": 11,
+      "value": -0.06,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "392274bd"
+    },
+    {
+      "position": 12,
+      "value": 6062.517,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "2274bd45"
+    },
+    {
+      "position": 14,
+      "value": -0.048,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bd459b49"
+    },
+    {
+      "position": 15,
+      "value": 4969.235,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "459b49e2"
+    },
+    {
+      "position": 25,
+      "value": -444466.781,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "5906d9c8"
+    },
+    {
+      "position": 26,
+      "value": -1606.782,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "06d9c8c4"
+    },
+    {
+      "position": 28,
+      "value": -402842.656,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c8c4b355"
+    },
+    {
+      "position": 29,
+      "value": -1434.678,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c4b355af"
+    },
+    {
+      "position": 34,
+      "value": 571.941,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "32fc0e44"
+    },
+    {
+      "position": 36,
+      "value": -0.058,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "0e446dbd"
+    },
+    {
+      "position": 37,
+      "value": 950.96,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "446dbd6a"
+    },
+    {
+      "position": 39,
+      "value": -0.057,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bd6ad98d"
+    },
+    {
+      "position": 47,
+      "value": 0.004,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4dba713b"
+    },
+    {
+      "position": 50,
+      "value": 0.004,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b7281e7"
+    },
+    {
+      "position": 59,
+      "value": 371119.719,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "f735b548"
+    },
+    {
+      "position": 62,
+      "value": 351653.062,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48abb4a2"
+    },
+    {
+      "position": 74,
+      "value": 0.004,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "1c92743b"
+    },
+    {
+      "position": 75,
+      "value": -0.003,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "92743bbb"
+    },
+    {
+      "position": 77,
+      "value": 0.006,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3bbbac59"
+    },
+    {
+      "position": 78,
+      "value": -0.005,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bbac5928"
+    },
+    {
+      "position": 12,
+      "value": 19698.777,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "8ee59946"
+    },
+    {
+      "position": 15,
+      "value": 28982.113,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "46e26c3a"
+    },
+    {
+      "position": 31,
+      "value": 101.648,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "de4bcb42"
+    },
+    {
+      "position": 34,
+      "value": 120.225,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "42f07339"
+    },
+    {
+      "position": 41,
+      "value": 0.005,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "7c14a13b"
+    },
+    {
+      "position": 42,
+      "value": 48033.078,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "14a13b47"
+    },
+    {
+      "position": 44,
+      "value": 0.003,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b47b496"
+    },
+    {
+      "position": 45,
+      "value": 92460.398,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "47b49633"
+    },
+    {
+      "position": 3,
+      "value": 2343.232,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "b8731245"
+    },
+    {
+      "position": 6,
+      "value": 5387.317,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45a85a8a"
+    },
+    {
+      "position": 12,
+      "value": 315022.844,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "dbd19948"
+    },
+    {
+      "position": 15,
+      "value": 341929.594,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48a6f533"
+    },
+    {
+      "position": 16,
+      "value": 737114.375,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "a6f53349"
+    },
+    {
+      "position": 36,
+      "value": -992758.875,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "6e5f72c9"
+    },
+    {
+      "position": 39,
+      "value": -690541.875,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c92896de"
+    },
+    {
+      "position": 43,
+      "value": -3.497,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "12d55fc0"
+    },
+    {
+      "position": 46,
+      "value": -3.158,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c04a160f"
+    },
+    {
+      "position": 48,
+      "value": 0.013,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "160f563c"
+    },
+    {
+      "position": 51,
+      "value": 0.015,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3c6d9551"
+    },
+    {
+      "position": 0,
+      "value": 0.004,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b759959"
+    },
+    {
+      "position": 20,
+      "value": 145334.859,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "b7ed0d48"
+    },
+    {
+      "position": 23,
+      "value": 189541.469,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "4839195e"
+    },
+    {
+      "position": 24,
+      "value": 909715.562,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "39195e49"
+    },
+    {
+      "position": 27,
+      "value": 872773.188,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "49551453"
+    },
+    {
+      "position": 1,
+      "value": -162228.781,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "326d1ec8"
+    },
+    {
+      "position": 2,
+      "value": 0.006,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "6d1ec83b"
+    },
+    {
+      "position": 4,
+      "value": -191520.922,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c83b083b"
+    },
+    {
+      "position": 4,
+      "value": 0.002,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c83b083b"
+    },
+    {
+      "position": 5,
+      "value": 0.002,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b083b36"
+    },
+    {
+      "position": 7,
+      "value": 0.003,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b36e16c"
+    },
+    {
+      "position": 16,
+      "value": 2466.878,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "0c2e1a45"
+    },
+    {
+      "position": 19,
+      "value": 7873.432,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45f60b74"
+    },
+    {
+      "position": 22,
+      "value": -0.005,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "74229dbb"
+    },
+    {
+      "position": 25,
+      "value": -0.005,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bbaa5b0d"
+    },
+    {
+      "position": 43,
+      "value": 62.35,
+      "type": "float32_le",
+      "unit_guess": "Hz (Frequency)",
+      "raw_hex": "e6657942"
+    },
+    {
+      "position": 46,
+      "value": 70.108,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "428c3738"
+    },
+    {
+      "position": 58,
+      "value": -2534.107,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "b7611ec5"
+    },
+    {
+      "position": 61,
+      "value": -3792.355,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c56d05ae"
+    },
+    {
+      "position": 85,
+      "value": 1.115,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "28ab8e3f"
+    },
+    {
+      "position": 86,
+      "value": -0.187,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "ab8e3fbe"
+    },
+    {
+      "position": 88,
+      "value": 1.486,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3fbe26cf"
+    },
+    {
+      "position": 89,
+      "value": -0.163,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "be26cf73"
+    },
+    {
+      "position": 116,
+      "value": 0.001,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "fbdea33a"
+    },
+    {
+      "position": 121,
+      "value": -0.002,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "fab9d2ba"
+    },
+    {
+      "position": 1,
+      "value": 0.002,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "618c183b"
+    },
+    {
+      "position": 4,
+      "value": 0.003,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b318793"
+    },
+    {
+      "position": 14,
+      "value": 3358.595,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "87e95145"
+    },
+    {
+      "position": 17,
+      "value": 2610.899,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45232e61"
+    },
+    {
+      "position": 30,
+      "value": 341418.312,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "4ab5a648"
+    },
+    {
+      "position": 33,
+      "value": 185025.469,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "4834b05e"
+    },
+    {
+      "position": 36,
+      "value": 175441.469,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "5e542b48"
+    },
+    {
+      "position": 39,
+      "value": 353929.281,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "48acd129"
+    },
+    {
+      "position": 10,
+      "value": -1.183,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "9a7597bf"
+    },
+    {
+      "position": 13,
+      "value": -0.627,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "bf209be9"
+    },
+    {
+      "position": 17,
+      "value": 3502.693,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "15eb5a45"
+    },
+    {
+      "position": 20,
+      "value": 5241.376,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45a3cb03"
+    },
+    {
+      "position": 51,
+      "value": -0.011,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3a762cbc"
+    },
+    {
+      "position": 54,
+      "value": -0.026,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bcd4dbe2"
+    },
+    {
+      "position": 56,
+      "value": 2.561,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "dbe22340"
+    },
+    {
+      "position": 59,
+      "value": 3.298,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "40531816"
+    },
+    {
+      "position": 71,
+      "value": -241300.734,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "2fa56bc8"
+    },
+    {
+      "position": 72,
+      "value": 0.024,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "a56bc83c"
+    },
+    {
+      "position": 74,
+      "value": -192920.375,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c83c6618"
+    },
+    {
+      "position": 75,
+      "value": 0.014,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3c661856"
+    },
+    {
+      "position": 85,
+      "value": 181897.703,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "6da23148"
+    },
+    {
+      "position": 88,
+      "value": 165542.672,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "4821a9ab"
+    },
+    {
+      "position": 89,
+      "value": 0.005,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "21a9ab3b"
+    },
+    {
+      "position": 92,
+      "value": 0.008,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3bf9a94f"
+    },
+    {
+      "position": 104,
+      "value": 4818.712,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "b2959645"
+    },
+    {
+      "position": 105,
+      "value": -0.772,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "959645bf"
+    },
+    {
+      "position": 107,
+      "value": 6113.665,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45bf0d51"
+    },
+    {
+      "position": 108,
+      "value": -0.552,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "bf0d5175"
+    },
+    {
+      "position": 5,
+      "value": 0.008,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "930ff73b"
+    },
+    {
+      "position": 8,
+      "value": 0.003,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b565452"
+    },
+    {
+      "position": 9,
+      "value": 13.146,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "56545241"
+    },
+    {
+      "position": 12,
+      "value": 31.393,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "41fb2597"
+    },
+    {
+      "position": 1,
+      "value": 5.369,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "40abcdaf"
+    },
+    {
+      "position": 7,
+      "value": 0.005,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "a3d2aa3b"
+    },
+    {
+      "position": 10,
+      "value": 0.004,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b81adf7"
+    },
+    {
+      "position": 21,
+      "value": 1699.497,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "ea6fd444"
+    },
+    {
+      "position": 24,
+      "value": 530.733,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4404aeeb"
+    },
+    {
+      "position": 37,
+      "value": 0.004,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3662653b"
+    },
+    {
+      "position": 40,
+      "value": 0.003,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3b5619e1"
+    },
+    {
+      "position": 43,
+      "value": 2.18,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "e1890b40"
+    },
+    {
+      "position": 46,
+      "value": 7.701,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "40f66ca9"
+    },
+    {
+      "position": 3,
+      "value": -3357.355,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "aed551c5"
+    },
+    {
+      "position": 6,
+      "value": -3617.479,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c56217ac"
+    },
+    {
+      "position": 17,
+      "value": 44525.793,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "cbed2d47"
+    },
+    {
+      "position": 20,
+      "value": 39177.605,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "4719099b"
+    },
+    {
+      "position": 40,
+      "value": 0.828,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "d306543f"
+    },
+    {
+      "position": 43,
+      "value": 0.813,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3f50099d"
+    },
+    {
+      "position": 48,
+      "value": 36527.109,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "1caf0e47"
+    },
+    {
+      "position": 51,
+      "value": 86294.734,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "47a88b5e"
+    },
+    {
+      "position": 52,
+      "value": -0.054,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "a88b5ebd"
+    },
+    {
+      "position": 31,
+      "value": 1640.494,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "cd0fcd44"
+    },
+    {
+      "position": 32,
+      "value": 806096.938,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "0fcd4449"
+    },
+    {
+      "position": 34,
+      "value": 804.89,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "444938ef"
+    },
+    {
+      "position": 35,
+      "value": 757492.938,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "4938ef4f"
+    },
+    {
+      "position": 40,
+      "value": -215605.922,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "7b8d52c8"
+    },
+    {
+      "position": 42,
+      "value": 7289.04,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "52c8e345"
+    },
+    {
+      "position": 43,
+      "value": -465454.75,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c8e345d8"
+    },
+    {
+      "position": 44,
+      "value": 432.546,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "e345d843"
+    },
+    {
+      "position": 45,
+      "value": 6920.458,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "45d843ab"
+    },
+    {
+      "position": 47,
+      "value": 342.07,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "43ab0903"
+    },
+    {
+      "position": 49,
+      "value": -0.021,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "0903aabc"
+    },
+    {
+      "position": 2,
+      "value": -0.04,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "8d1822bd"
+    },
+    {
+      "position": 5,
+      "value": -0.056,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bd65a26a"
+    },
+    {
+      "position": 6,
+      "value": 0.229,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "65a26a3e"
+    },
+    {
+      "position": 9,
+      "value": 0.435,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3ede843a"
+    },
+    {
+      "position": 9,
+      "value": 0.001,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3ede843a"
+    },
+    {
+      "position": 10,
+      "value": 11.657,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "de843a41"
+    },
+    {
+      "position": 13,
+      "value": 16.994,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "4187f2c3"
+    },
+    {
+      "position": 13,
+      "value": -485.057,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4187f2c3"
+    },
+    {
+      "position": 15,
+      "value": 1.436,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "f2c3b73f"
+    },
+    {
+      "position": 16,
+      "value": -366.494,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c3b73f3e"
+    },
+    {
+      "position": 16,
+      "value": 0.187,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c3b73f3e"
+    },
+    {
+      "position": 18,
+      "value": 0.742,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3f3e13e6"
+    },
+    {
+      "position": 19,
+      "value": 0.144,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "3e13e658"
+    },
+    {
+      "position": 24,
+      "value": 0.018,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "df97953c"
+    },
+    {
+      "position": 27,
+      "value": 0.026,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3cd5f2a1"
+    },
+    {
+      "position": 36,
+      "value": 10794.478,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "e9a92846"
+    },
+    {
+      "position": 39,
+      "value": 13977.224,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "465a64e5"
+    },
+    {
+      "position": 49,
+      "value": -8876.396,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "95b10ac6"
+    },
+    {
+      "position": 52,
+      "value": -14117.028,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "c65c941d"
+    },
+    {
+      "position": 6,
+      "value": 444625.656,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "351ad948"
+    },
+    {
+      "position": 9,
+      "value": 160285.406,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "481c875a"
+    },
+    {
+      "position": 20,
+      "value": -1.134,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "a12391bf"
+    },
+    {
+      "position": 23,
+      "value": -0.605,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "bf1af438"
+    },
+    {
+      "position": 25,
+      "value": -0.06,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "f43875bd"
+    },
+    {
+      "position": 28,
+      "value": -0.058,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bd6cbab4"
+    },
+    {
+      "position": 30,
+      "value": -0.001,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bab4cd6f"
+    },
+    {
+      "position": 35,
+      "value": 57376.816,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "d1206047"
+    },
+    {
+      "position": 38,
+      "value": 95250.047,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "47ba0906"
+    },
+    {
+      "position": 39,
+      "value": -8.377,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "ba0906c1"
+    },
+    {
+      "position": 42,
+      "value": -9.889,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c11e3a28"
+    },
+    {
+      "position": 6,
+      "value": -633586.938,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c91aaf2f"
+    },
+    {
+      "position": 9,
+      "value": -115.715,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "2f6ee7c2"
+    },
+    {
+      "position": 12,
+      "value": -40.361,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c2217164"
+    },
+    {
+      "position": 32,
+      "value": 0.105,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "5a95d63d"
+    },
+    {
+      "position": 35,
+      "value": 0.099,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3dca361c"
+    },
+    {
+      "position": 46,
+      "value": 0.005,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "e589b13b"
+    },
+    {
+      "position": 49,
+      "value": 0.006,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "3bb96da2"
+    },
+    {
+      "position": 18,
+      "value": 60464.555,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "8e306c47"
+    },
+    {
+      "position": 21,
+      "value": 94923.0,
+      "type": "float32_be",
+      "unit_guess": "W (Power)",
+      "raw_hex": "47b96580"
+    },
+    {
+      "position": 24,
+      "value": -13.707,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "804e5bc1"
+    },
+    {
+      "position": 26,
+      "value": -1726.042,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "5bc1d7c4"
+    },
+    {
+      "position": 27,
+      "value": -26.971,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "c1d7c40b"
+    },
+    {
+      "position": 29,
+      "value": -557.946,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c40b7c8a"
+    },
+    {
+      "position": 30,
+      "value": 1107.876,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "0b7c8a44"
+    },
+    {
+      "position": 33,
+      "value": 1759.165,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "44dbe54b"
+    },
+    {
+      "position": 34,
+      "value": -835165.688,
+      "type": "float32_le",
+      "unit_guess": "Unknown",
+      "raw_hex": "dbe54bc9"
+    },
+    {
+      "position": 37,
+      "value": -970283.375,
+      "type": "float32_be",
+      "unit_guess": "Unknown",
+      "raw_hex": "c96ce2b6"
+    },
+    {
+      "position": 43,
+      "value": -5866.939,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "8357b7c5"
+    },
+    {
+      "position": 46,
+      "value": -4788.915,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c595a751"
+    },
+    {
+      "position": 51,
+      "value": -0.001,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bab93394"
+    },
+    {
+      "position": 3,
+      "value": -0.001,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "1a22afba"
+    },
+    {
+      "position": 6,
+      "value": -0.001,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "ba85e011"
+    },
+    {
+      "position": 27,
+      "value": 10965.299,
+      "type": "float32_le",
+      "unit_guess": "W (Power)",
+      "raw_hex": "32552b46"
+    },
+    {
+      "position": 30,
+      "value": 8952.324,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "460be14c"
+    },
+    {
+      "position": 32,
+      "value": -865.201,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "e14c58c4"
+    },
+    {
+      "position": 35,
+      "value": -942.083,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c46b854f"
+    },
+    {
+      "position": 36,
+      "value": -3320.339,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "6b854fc5"
+    },
+    {
+      "position": 39,
+      "value": -3381.571,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c5535922"
+    },
+    {
+      "position": 50,
+      "value": 1664.92,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "711dd044"
+    },
+    {
+      "position": 53,
+      "value": 865.841,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "445875d8"
+    },
+    {
+      "position": 60,
+      "value": 666.286,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "4e922644"
+    },
+    {
+      "position": 63,
+      "value": 1391.665,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "44adf54a"
+    },
+    {
+      "position": 66,
+      "value": 10.365,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "4ad82541"
+    },
+    {
+      "position": 69,
+      "value": 14.214,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "41636b86"
+    },
+    {
+      "position": 73,
+      "value": -701.533,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "17622fc4"
+    },
+    {
+      "position": 76,
+      "value": -665.513,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "c42660d0"
+    },
+    {
+      "position": 98,
+      "value": -0.305,
+      "type": "float32_le",
+      "unit_guess": "A (Current)",
+      "raw_hex": "4c329cbe"
+    },
+    {
+      "position": 101,
+      "value": -0.411,
+      "type": "float32_be",
+      "unit_guess": "A (Current)",
+      "raw_hex": "bed28612"
+    },
+    {
+      "position": 104,
+      "value": -0.013,
+      "type": "float32_le",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "12e54cbc"
+    },
+    {
+      "position": 107,
+      "value": -0.03,
+      "type": "float32_be",
+      "unit_guess": "kWh (Energy)",
+      "raw_hex": "bcf6abe4"
+    }
+  ],
+  "potential_values": [],
+  "dlms_structures": [],
+  "summary": {
+    "obis_codes_found": 0,
+    "energy_measurements_found": 338,
+    "unique_obis_codes": [],
+    "value_ranges": {
+      "min": -992758.875,
+      "max": 969568.812,
+      "count": 338
+    },
+    "recommended_next_steps": [
+      "Energy values detected - validate against meter display",
+      "No standard OBIS codes found - may need proprietary decoding"
+    ]
+  }
+}

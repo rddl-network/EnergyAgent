@@ -1,0 +1,8 @@
+{
+  "smart_meter_type": "ISKRA",
+  "encryption_key": "YOUR_32_CHARACTER_HEX_KEY_HERE",
+  "authentication_key": "YOUR_32_CHARACTER_HEX_KEY_HERE",
+  "smart_meter_serial_port": "/dev/ttyUSB0",
+  "smart_meter_baud_rate": 2400,
+  "smart_meter_address": 1
+}

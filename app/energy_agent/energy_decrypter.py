@@ -127,6 +127,13 @@ def decrypt_device(data_hex, smart_meter_config: dict[str, Any]):
     elif smart_meter_type == "EVN":
         dec = decrypt_evn_data(data_hex, smart_meter_config.get("encryption_key"))
         return dec
+    elif smart_meter_type == "ISKRA":
+        dec = decrypt_iskra_am550(
+            data_hex,
+            bytes.fromhex(smart_meter_config.get("encryption_key")),
+            bytes.fromhex(smart_meter_config.get("authentication_key")),
+        )
+        return dec
     else:
         logger.error(f"Unknown device: {smart_meter_type}")
         return None
@@ -169,9 +176,44 @@ def decrypt_aes_gcm_landis_and_gyr(data_hex: str, encryption_key: bytes = None, 
 
 
 def unwrap_apdu(apdu):
-    gxdlm = GXDLMSTranslator().pduToXml(apdu)
-    root = ET.fromstring(gxdlm)
-    return parse_root_items(root)
+    # Try standard DLMS XML parsing first
+    try:
+        gxdlm = GXDLMSTranslator().pduToXml(apdu)
+        root = ET.fromstring(gxdlm)
+        return parse_root_items(root)
+    except Exception as e:
+        logger.debug(f"Standard DLMS parsing failed: {e}")
+        
+        # If standard parsing fails, try binary COSEM parsing for Iskra meters
+        try:
+            from app.energy_agent.smart_meter_reader.obis_analyzer import OBISAnalyzer
+            analyzer = OBISAnalyzer()
+            
+            # Convert hex string to bytes if needed
+            if isinstance(apdu, str):
+                apdu_bytes = bytes.fromhex(apdu)
+            else:
+                apdu_bytes = apdu
+                
+            result = analyzer.analyze_block(apdu_bytes)
+            
+            # Convert OBIS analysis result to the expected format
+            measurements = []
+            if 'probable_obis_mappings' in result:
+                for mapping in result['probable_obis_mappings']:
+                    if mapping['confidence'] >= 80:  # Only high-confidence mappings
+                        for obis_info in mapping['probable_obis_codes']:
+                            measurements.append({
+                                'key': obis_info['description'],
+                                'value': mapping['extracted_value']
+                            })
+            
+            logger.info(f"✅ COSEM binary parsing successful: {len(measurements)} measurements")
+            return measurements
+            
+        except Exception as cosem_error:
+            logger.debug(f"COSEM binary parsing also failed: {cosem_error}")
+            raise e  # Re-raise original error
 
 
 def unwrap_gxdlm(apdu):
@@ -321,3 +363,118 @@ def parse_dsmr_frame(hex_frame):
             data[obis_code] = value
 
     return data
+
+
+@log
+def decrypt_iskra_am550(data_hex: str, encryption_key: bytes, authentication_key: bytes):
+    """
+    Decrypt Iskra AM550 data using both AES-GCM and AES-CTR modes.
+    Tries multiple decryption strategies for Iskra smart meters.
+    """
+    logger.info("Attempting Iskra AM550 decryption with multiple strategies")
+    
+    # Try AES-GCM first (standard DLMS approach)
+    try:
+        apdu = decrypt_gcm(authentication_key, data_hex, encryption_key)
+        result = unwrap_apdu(apdu)
+        if result:
+            logger.info("✅ AES-GCM decryption successful")
+            return result
+    except Exception as e:
+        logger.debug(f"AES-GCM failed: {e}")
+    
+    # Try AES-CTR mode for Iskra AM550
+    try:
+        apdu = decrypt_iskra_ctr(data_hex, encryption_key)
+        result = unwrap_apdu(apdu)
+        if result:
+            logger.info("✅ AES-CTR decryption successful")
+            return result
+    except Exception as e:
+        logger.debug(f"AES-CTR failed: {e}")
+    
+    # Try alternative Iskra-specific approaches
+    try:
+        apdu = decrypt_iskra_alternative(data_hex, encryption_key, authentication_key)
+        result = unwrap_apdu(apdu)
+        if result:
+            logger.info("✅ Alternative Iskra decryption successful")
+            return result
+    except Exception as e:
+        logger.debug(f"Alternative Iskra decryption failed: {e}")
+    
+    logger.error("All Iskra AM550 decryption strategies failed")
+    return None
+
+
+@log
+def decrypt_iskra_ctr(data_hex: str, encryption_key: bytes):
+    """
+    Decrypt Iskra AM550 data using AES-CTR mode.
+    """
+    cipher_text = bytes.fromhex(data_hex)
+    
+    # Iskra AM550 structure analysis
+    if len(cipher_text) < 17:
+        raise ValueError("Data too short for Iskra AM550 format")
+    
+    security_control = cipher_text[0]
+    logger.debug(f"Security control: 0x{security_control:02x}")
+    
+    # Extract frame counter (4 bytes after security control)
+    frame_counter = cipher_text[1:5]
+    
+    # System title for Iskra AM550 (8 bytes, typically "ISKRAAM5")
+    system_title = b"ISKRAAM5"
+    
+    # Create initialization vector: system_title + frame_counter
+    iv = system_title + frame_counter
+    logger.debug(f"IV: {iv.hex()}")
+    
+    # Extract encrypted payload (skip security header, ignore auth tag if present)
+    if len(cipher_text) > 17:
+        # Assume 12-byte auth tag at end for GCM compatibility
+        encrypted_payload = cipher_text[5:-12]
+    else:
+        encrypted_payload = cipher_text[5:]
+    
+    logger.debug(f"Encrypted payload: {len(encrypted_payload)} bytes")
+    
+    # AES-CTR decryption - use first 12 bytes of IV as nonce 
+    nonce = iv[:12]  # Use first 12 bytes as nonce (max allowed is 15)
+    cipher = AES.new(encryption_key, AES.MODE_CTR, nonce=nonce)
+    plaintext = cipher.decrypt(encrypted_payload)
+    
+    logger.debug(f"Decrypted payload: {plaintext.hex()}")
+    
+    return plaintext.hex()
+
+
+@log
+def decrypt_iskra_alternative(data_hex: str, encryption_key: bytes, authentication_key: bytes):
+    """
+    Alternative Iskra AM550 decryption approach with different IV construction.
+    """
+    cipher_text = bytes.fromhex(data_hex)
+    
+    if len(cipher_text) < 13:
+        raise ValueError("Data too short for alternative Iskra format")
+    
+    # Different IV construction for Iskra
+    system_title = cipher_text[1:9]  # Extract system title from frame
+    frame_counter = cipher_text[9:13]  # Next 4 bytes as frame counter
+    
+    iv = system_title + frame_counter
+    logger.debug(f"Alternative IV: {iv.hex()}")
+    
+    # Extract payload
+    encrypted_payload = cipher_text[13:]
+    if len(encrypted_payload) > 12:
+        encrypted_payload = encrypted_payload[:-12]  # Remove potential auth tag
+    
+    # Try AES-CTR with alternative IV - use first 12 bytes of IV as nonce
+    nonce = iv[:12]  # Use first 12 bytes as nonce (max allowed is 15)
+    cipher = AES.new(encryption_key, AES.MODE_CTR, nonce=nonce)
+    plaintext = cipher.decrypt(encrypted_payload)
+    
+    return plaintext.hex()

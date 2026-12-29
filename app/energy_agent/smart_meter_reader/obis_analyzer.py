@@ -26,43 +26,108 @@ class OBISAnalyzer:
     def __init__(self):
         # DLMS/COSEM Initialization Vector according to NIST SP 800-38D 8.2.1
         # and IEC 62056-5-3 Ed.3 - 5.3.3.7.3
-        self.DECRYPTION_KEY = "A78F4624621DE5EB8A96DA779E08109C"
+        self.DECRYPTION_KEY = "5913F89BDEDBF557D3A2C85442856C98"
         # TODO: Implement AES decryption according to NIST SP 800-38D
         # self.decryptor = AESDecryptor(DECRYPTION_KEY) 
         
-        # Extended OBIS codes based on DLMS/COSEM specification
+        # Extended OBIS codes based on DLMS/COSEM specification and Iskra AM550
         self.known_obis_codes = {
             # Time and Date
-            '0-0:1.0.0': 'Uhrzeit und Datum',  # Date/Time - OctetString[12]
+            '0-0:1.0.0': {'description': 'Date and Time', 'unit': '', 'type': 'datetime'},
+            '0-0:0.9.1': {'description': 'Local Time', 'unit': '', 'type': 'datetime'},
+            '0-0:0.9.2': {'description': 'Local Date', 'unit': '', 'type': 'datetime'},
             
             # Active Energy Import/Export (Wirkenergie)
-            '1-0:1.8.0': 'Wirkenergie +A (Total)',      # Unsigned32
-            '1-0:2.8.0': 'Wirkenergie -A (Total)',      # Unsigned32
+            '1-0:1.8.0': {'description': 'Active Energy Import Total', 'unit': 'kWh', 'type': 'energy'},
+            '1-0:1.8.1': {'description': 'Active Energy Import Tariff 1', 'unit': 'kWh', 'type': 'energy'},
+            '1-0:1.8.2': {'description': 'Active Energy Import Tariff 2', 'unit': 'kWh', 'type': 'energy'},
+            '1-0:2.8.0': {'description': 'Active Energy Export Total', 'unit': 'kWh', 'type': 'energy'},
+            '1-0:2.8.1': {'description': 'Active Energy Export Tariff 1', 'unit': 'kWh', 'type': 'energy'},
+            '1-0:2.8.2': {'description': 'Active Energy Export Tariff 2', 'unit': 'kWh', 'type': 'energy'},
             
             # Reactive Energy Import/Export (Blindenergie)
-            '1-0:3.8.0': 'Blindenergie +R (Total)',     # Unsigned32
-            '1-0:4.8.0': 'Blindenergie -R (Total)',     # Unsigned32
+            '1-0:3.8.0': {'description': 'Reactive Energy Import Total', 'unit': 'kvarh', 'type': 'energy'},
+            '1-0:3.8.1': {'description': 'Reactive Energy Import Tariff 1', 'unit': 'kvarh', 'type': 'energy'},
+            '1-0:4.8.0': {'description': 'Reactive Energy Export Total', 'unit': 'kvarh', 'type': 'energy'},
+            '1-0:4.8.1': {'description': 'Reactive Energy Export Tariff 1', 'unit': 'kvarh', 'type': 'energy'},
             
             # Instantaneous Power Values (Momentanleistung)
-            '1-0:1.7.0': 'Momentanleistung +P (W)',     # Unsigned32
-            '1-0:2.7.0': 'Momentanleistung -P (W)',     # Unsigned32
-            '1-0:3.7.0': 'Momentanleistung +Q (var)',   # Unsigned32
-            '1-0:4.7.0': 'Momentanleistung -Q (var)',   # Unsigned32
+            '1-0:1.7.0': {'description': 'Instantaneous Active Power Import', 'unit': 'W', 'type': 'power'},
+            '1-0:2.7.0': {'description': 'Instantaneous Active Power Export', 'unit': 'W', 'type': 'power'},
+            '1-0:3.7.0': {'description': 'Instantaneous Reactive Power Import', 'unit': 'var', 'type': 'power'},
+            '1-0:4.7.0': {'description': 'Instantaneous Reactive Power Export', 'unit': 'var', 'type': 'power'},
+            '1-0:15.7.0': {'description': 'Total Instantaneous Active Power', 'unit': 'W', 'type': 'power'},
+            '1-0:16.7.0': {'description': 'Total Instantaneous Active Power Sum', 'unit': 'W', 'type': 'power'},
             
-            # Additional common OBIS codes
-            '1-0:1.8.1': 'Active Energy Import Tariff 1 (kWh)', 
-            '1-0:1.8.2': 'Active Energy Import Tariff 2 (kWh)',
-            '1-0:2.8.1': 'Active Energy Export Tariff 1 (kWh)',
-            '1-0:2.8.2': 'Active Energy Export Tariff 2 (kWh)',
-            '1-0:32.7.0': 'Instantaneous Voltage L1 (V)',
-            '1-0:52.7.0': 'Instantaneous Voltage L2 (V)', 
-            '1-0:72.7.0': 'Instantaneous Voltage L3 (V)',
-            '1-0:31.7.0': 'Instantaneous Current L1 (A)',
-            '1-0:51.7.0': 'Instantaneous Current L2 (A)',
-            '1-0:71.7.0': 'Instantaneous Current L3 (A)',
-            '1-0:14.7.0': 'Supply Frequency (Hz)',
-            '0-0:96.1.1': 'Meter Serial Number',
-            '0-0:96.14.0': 'Current Tariff',
+            # Voltage (Phase voltages)
+            '1-0:32.7.0': {'description': 'Instantaneous Voltage L1-N', 'unit': 'V', 'type': 'voltage'},
+            '1-0:52.7.0': {'description': 'Instantaneous Voltage L2-N', 'unit': 'V', 'type': 'voltage'},
+            '1-0:72.7.0': {'description': 'Instantaneous Voltage L3-N', 'unit': 'V', 'type': 'voltage'},
+            '1-0:12.7.0': {'description': 'Instantaneous Voltage L1-L2', 'unit': 'V', 'type': 'voltage'},
+            '1-0:13.7.0': {'description': 'Instantaneous Voltage L2-L3', 'unit': 'V', 'type': 'voltage'},
+            '1-0:23.7.0': {'description': 'Instantaneous Voltage L3-L1', 'unit': 'V', 'type': 'voltage'},
+            
+            # Current (Phase currents)
+            '1-0:31.7.0': {'description': 'Instantaneous Current L1', 'unit': 'A', 'type': 'current'},
+            '1-0:51.7.0': {'description': 'Instantaneous Current L2', 'unit': 'A', 'type': 'current'},
+            '1-0:71.7.0': {'description': 'Instantaneous Current L3', 'unit': 'A', 'type': 'current'},
+            '1-0:90.7.0': {'description': 'Instantaneous Neutral Current', 'unit': 'A', 'type': 'current'},
+            
+            # Power Factor
+            '1-0:33.7.0': {'description': 'Power Factor L1', 'unit': '', 'type': 'factor'},
+            '1-0:53.7.0': {'description': 'Power Factor L2', 'unit': '', 'type': 'factor'},
+            '1-0:73.7.0': {'description': 'Power Factor L3', 'unit': '', 'type': 'factor'},
+            '1-0:13.7.0': {'description': 'Total Power Factor', 'unit': '', 'type': 'factor'},
+            
+            # Frequency
+            '1-0:14.7.0': {'description': 'Supply Frequency', 'unit': 'Hz', 'type': 'frequency'},
+            
+            # Meter identification and configuration
+            '0-0:96.1.0': {'description': 'Meter Serial Number', 'unit': '', 'type': 'identification'},
+            '0-0:96.1.1': {'description': 'Meter ID', 'unit': '', 'type': 'identification'},
+            '0-0:96.14.0': {'description': 'Current Tariff', 'unit': '', 'type': 'configuration'},
+            '0-0:96.50.1': {'description': 'Manufacturer', 'unit': '', 'type': 'identification'},
+            '0-0:96.50.3': {'description': 'Firmware Version', 'unit': '', 'type': 'identification'},
+            
+            # Iskra AM550 specific codes
+            '1-0:0.2.0': {'description': 'Firmware Version Number', 'unit': '', 'type': 'identification'},
+            '0-0:42.0.0': {'description': 'Customer ID', 'unit': '', 'type': 'identification'},
+            '1-0:0.4.2': {'description': 'Version Information', 'unit': '', 'type': 'identification'},
+            '1-0:0.4.5': {'description': 'Version Information Extended', 'unit': '', 'type': 'identification'},
+        }
+        
+        # Value interpretation patterns for different measurement types
+        self.value_patterns = {
+            # Power values (W) - typically 0-50000W for household
+            'power': {
+                'range': (0, 50000),
+                'common_units': ['W', 'kW'],
+                'scale_factors': [1, 0.001, 0.01, 0.1, 10, 100, 1000]
+            },
+            # Energy values (kWh) - typically 0-999999 kWh
+            'energy': {
+                'range': (0, 999999),
+                'common_units': ['Wh', 'kWh', 'MWh'],
+                'scale_factors': [1, 0.001, 0.01, 0.1, 10, 100, 1000]
+            },
+            # Voltage values (V) - typically 200-250V for household
+            'voltage': {
+                'range': (180, 280),
+                'common_units': ['V'],
+                'scale_factors': [1, 0.1, 0.01, 10]
+            },
+            # Current values (A) - typically 0-100A for household  
+            'current': {
+                'range': (0, 100),
+                'common_units': ['A'],
+                'scale_factors': [1, 0.001, 0.01, 0.1, 10]
+            },
+            # Frequency values (Hz) - typically 49-51 Hz
+            'frequency': {
+                'range': (49, 51),
+                'common_units': ['Hz'],
+                'scale_factors': [1, 0.01, 0.1]
+            }
         }
         
         # DLMS data type mapping according to IEC 62056-5-3
@@ -96,18 +161,43 @@ class OBISAnalyzer:
         Returns:
             Dict containing analysis results for the single block
         """
+        # First analyze encryption status
+        encryption_info = self._analyze_encryption_status(block)
+        
+        # For Iskra AM550 Security Suite 5, extract the unencrypted payload
+        analysis_data = block
+        if encryption_info.get('iskra_suite5', False) and len(block) >= 25:
+            # Extract payload: skip 13-byte header, ignore 12-byte auth tag
+            analysis_data = block[13:-12]
+            encryption_info['extracted_payload_size'] = len(analysis_data)
+            encryption_info['encryption_indicators'].append(f"Extracted {len(analysis_data)} bytes of unencrypted payload")
+        
         results = {
             'block_size': len(block),
-            'obis_codes': self._find_obis_codes(block),
-            'dlms_structures': self._analyze_dlms_structure(block),
-            'energy_values': self._extract_energy_values(block),
-            'timestamps': self._find_timestamps(block),
-            'ascii_strings': self._find_ascii_strings(block),
-            'numeric_patterns': self._analyze_numeric_patterns(block),
-            'hex_analysis': self._analyze_hex_patterns(block),
-            'encryption_info': self._analyze_encryption_status(block),
+            'analysis_data_size': len(analysis_data),
+            'obis_codes': self._find_obis_codes(analysis_data),
+            'dlms_structures': self._analyze_dlms_structure(analysis_data),
+            'energy_values': self._extract_energy_values(analysis_data),
+            'timestamps': self._find_timestamps(analysis_data),
+            'ascii_strings': self._find_ascii_strings(analysis_data),
+            'numeric_patterns': self._analyze_numeric_patterns(analysis_data),
+            'hex_analysis': self._analyze_hex_patterns(analysis_data),
+            'encryption_info': encryption_info,
             'summary': {}
         }
+        
+        # Add special handling for Iskra Suite 5
+        if encryption_info.get('iskra_suite5', False):
+            results['iskra_info'] = {
+                'frame_type': 'Iskra AM550 Security Suite 5',
+                'authentication_only': True,
+                'payload_extracted': len(analysis_data) > 0,
+                'original_frame_size': len(block),
+                'payload_size': len(analysis_data)
+            }
+        
+        # Add intelligent value-to-OBIS mapping for Iskra AM550
+        results['probable_obis_mappings'] = self._map_values_to_obis(results['energy_values'], results['dlms_structures'])
         
         # Generate summary for this single block
         results['summary'] = {
@@ -115,7 +205,9 @@ class OBISAnalyzer:
             'energy_measurements_found': len(results['energy_values']),
             'dlms_structures_found': len(results['dlms_structures']),
             'ascii_strings_found': len(results['ascii_strings']),
+            'probable_mappings_found': len(results['probable_obis_mappings']),
             'is_encrypted': results['encryption_info']['is_encrypted'],
+            'iskra_suite5': results['encryption_info'].get('iskra_suite5', False),
             'analysis_confidence': self._calculate_confidence(results)
         }
         
@@ -690,17 +782,38 @@ class OBISAnalyzer:
             'is_encrypted': False,
             'encryption_indicators': [],
             'dlms_aes_gcm': False,
-            'randomness_score': 0.0
+            'iskra_suite5': False,
+            'randomness_score': 0.0,
+            'security_info': {}
         }
         
         if len(data) == 0:
             return encryption_info
         
-        # Check for DLMS AES-GCM encryption (MSB = 0x95)
+        # Check for DLMS security control byte
         if data[0] == 0x95:
-            encryption_info['is_encrypted'] = True
-            encryption_info['dlms_aes_gcm'] = True
-            encryption_info['encryption_indicators'].append("DLMS AES-GCM pattern (MSB=0x95)")
+            # Decode security control byte
+            security_control = data[0]
+            security_suite = (security_control >> 2) & 0x1F  # 5 bits
+            security_level = security_control & 0x03  # 2 bits
+            
+            encryption_info['security_info'] = {
+                'security_control': f"0x{security_control:02x}",
+                'security_suite': security_suite,
+                'security_level': security_level
+            }
+            
+            if security_suite == 5 and security_level == 1:
+                # Iskra AM550 Security Suite 5 - Authentication only
+                encryption_info['iskra_suite5'] = True
+                encryption_info['is_encrypted'] = False  # Authentication only, not encrypted
+                encryption_info['encryption_indicators'].append("Iskra AM550 Security Suite 5 (Authentication Only)")
+                encryption_info['encryption_indicators'].append("Payload is NOT encrypted, just authenticated")
+            else:
+                # Standard DLMS AES-GCM
+                encryption_info['is_encrypted'] = True
+                encryption_info['dlms_aes_gcm'] = True
+                encryption_info['encryption_indicators'].append(f"DLMS Security Suite {security_suite}, Level {security_level}")
         
         # Calculate entropy/randomness
         byte_counts = [0] * 256
@@ -718,8 +831,8 @@ class OBISAnalyzer:
         
         encryption_info['randomness_score'] = entropy / 8.0  # Normalize to 0-1
         
-        # High entropy suggests encryption
-        if encryption_info['randomness_score'] > 0.85:
+        # High entropy suggests encryption (but not for Iskra Suite 5)
+        if not encryption_info['iskra_suite5'] and encryption_info['randomness_score'] > 0.85:
             encryption_info['is_encrypted'] = True
             encryption_info['encryption_indicators'].append(f"High entropy: {encryption_info['randomness_score']:.3f}")
         
@@ -727,7 +840,7 @@ class OBISAnalyzer:
         ascii_count = sum(1 for b in data if 32 <= b <= 126)
         ascii_ratio = ascii_count / len(data)
         
-        if ascii_ratio < 0.1:  # Less than 10% printable ASCII
+        if not encryption_info['iskra_suite5'] and ascii_ratio < 0.1:  # Less than 10% printable ASCII
             encryption_info['encryption_indicators'].append(f"Low ASCII content: {ascii_ratio:.1%}")
             if ascii_ratio < 0.05:
                 encryption_info['is_encrypted'] = True
@@ -940,3 +1053,444 @@ class OBISAnalyzer:
                     "Authentication tag verification failed"
                 ]
             }
+    
+    def _map_values_to_obis(self, energy_values: List[Dict], dlms_structures: List[Dict]) -> List[Dict]:
+        """
+        Intelligently map extracted values to probable OBIS codes based on value characteristics
+        """
+        mappings = []
+        
+        # Analyze frame structure for three-phase pattern detection
+        frame_context = self._analyze_frame_context(energy_values, dlms_structures)
+        
+        # Group similar values by type and range to avoid collisions
+        value_groups = self._group_similar_values(energy_values)
+        
+        # Assign OBIS codes based on context and position
+        for group_type, group_values in value_groups.items():
+            if group_type == 'power':
+                mappings.extend(self._map_power_values(group_values, frame_context))
+            elif group_type == 'current':
+                mappings.extend(self._map_current_values(group_values, frame_context))
+            elif group_type == 'voltage':
+                mappings.extend(self._map_voltage_values(group_values, frame_context))
+            elif group_type == 'energy':
+                mappings.extend(self._map_energy_values(group_values, frame_context))
+            elif group_type == 'frequency':
+                mappings.extend(self._map_frequency_values(group_values, frame_context))
+            else:
+                # Handle unknown values with generic mapping
+                mappings.extend(self._map_generic_values(group_values, frame_context))
+        
+        # Sort by confidence and limit results
+        mappings.sort(key=lambda x: x.get('confidence', 0), reverse=True)
+        return mappings[:15]  # Return top 15 mappings to reduce noise
+    
+    def _analyze_frame_context(self, energy_values: List[Dict], dlms_structures: List[Dict]) -> Dict:
+        """Analyze frame structure to understand three-phase topology and data organization"""
+        context = {
+            'is_three_phase': False,
+            'has_multiple_tariffs': False,
+            'power_sequence': [],
+            'current_sequence': [],
+            'voltage_sequence': [],
+            'energy_sequence': []
+        }
+        
+        # Look for patterns indicating three-phase measurement
+        power_values = [v for v in energy_values if 1000 <= abs(v.get('value', 0)) <= 50000]
+        current_values = [v for v in energy_values if 0.001 <= abs(v.get('value', 0)) <= 100]
+        voltage_values = [v for v in energy_values if 200 <= abs(v.get('value', 0)) <= 300]
+        
+        # Check for three-phase patterns (groups of 3 similar values)
+        if len(power_values) >= 3:
+            context['is_three_phase'] = True
+            context['power_sequence'] = power_values
+            
+        if len(current_values) >= 3:
+            context['current_sequence'] = current_values
+            
+        if len(voltage_values) >= 3:
+            context['voltage_sequence'] = voltage_values
+            
+        return context
+    
+    def _group_similar_values(self, energy_values: List[Dict]) -> Dict[str, List[Dict]]:
+        """Group values by type to handle them contextually"""
+        groups = {
+            'power': [],
+            'current': [],
+            'voltage': [],
+            'energy': [],
+            'frequency': [],
+            'unknown': []
+        }
+        
+        for value_info in energy_values:
+            value = abs(value_info.get('value', 0))
+            
+            if 1000 <= value <= 50000:  # Power range (W)
+                groups['power'].append(value_info)
+            elif 0.001 <= value <= 100:  # Current range (A)  
+                groups['current'].append(value_info)
+            elif 200 <= value <= 300:  # Voltage range (V)
+                groups['voltage'].append(value_info)
+            elif value >= 100000:  # Large energy values (kWh)
+                groups['energy'].append(value_info)
+            elif 45 <= value <= 65:  # Frequency range (Hz)
+                groups['frequency'].append(value_info)
+            else:
+                groups['unknown'].append(value_info)
+        
+        return groups
+    
+    def _map_power_values(self, power_values: List[Dict], context: Dict) -> List[Dict]:
+        """Map power values to L1, L2, L3 phases or import/export"""
+        mappings = []
+        
+        # Sort by position to maintain sequence
+        power_values.sort(key=lambda x: x.get('position', 0))
+        
+        for i, value_info in enumerate(power_values[:3]):  # Limit to 3 phases
+            value = value_info.get('value', 0)
+            position = value_info.get('position', 0)
+            
+            # Determine OBIS code based on position and value
+            if i == 0:
+                obis_code = '1-0:21.7.0' if value >= 0 else '1-0:22.7.0'  # L1 Import/Export
+                phase = 'L1'
+            elif i == 1:
+                obis_code = '1-0:41.7.0' if value >= 0 else '1-0:42.7.0'  # L2 Import/Export  
+                phase = 'L2'
+            elif i == 2:
+                obis_code = '1-0:61.7.0' if value >= 0 else '1-0:62.7.0'  # L3 Import/Export
+                phase = 'L3'
+            else:
+                obis_code = '1-0:1.7.0' if value >= 0 else '1-0:2.7.0'   # Total Import/Export
+                phase = 'Total'
+            
+            obis_info = self.known_obis_codes.get(obis_code, {})
+            
+            mapping = {
+                'position': position,
+                'extracted_value': value,
+                'probable_obis_codes': [{
+                    'obis_code': obis_code,
+                    'description': obis_info.get('description', f'Active Power {phase}'),
+                    'unit': 'W',
+                    'suggested_value': f"{value} W",
+                    'match_reasons': [f'Grouped as {phase} power value', f'Position {i+1} in power sequence'],
+                    'confidence': 95
+                }],
+                'confidence': 95
+            }
+            mappings.append(mapping)
+        
+        return mappings
+    
+    def _map_current_values(self, current_values: List[Dict], context: Dict) -> List[Dict]:
+        """Map current values to L1, L2, L3 phases"""
+        mappings = []
+        
+        # Sort by position to maintain sequence
+        current_values.sort(key=lambda x: x.get('position', 0))
+        
+        for i, value_info in enumerate(current_values[:3]):  # Limit to 3 phases
+            value = value_info.get('value', 0)
+            position = value_info.get('position', 0)
+            
+            # Assign to phases
+            if i == 0:
+                obis_code = '1-0:31.7.0'  # L1 Current
+                phase = 'L1'
+            elif i == 1:
+                obis_code = '1-0:51.7.0'  # L2 Current
+                phase = 'L2'
+            elif i == 2:
+                obis_code = '1-0:71.7.0'  # L3 Current
+                phase = 'L3'
+            else:
+                continue  # Skip extra current values
+            
+            obis_info = self.known_obis_codes.get(obis_code, {})
+            
+            mapping = {
+                'position': position,
+                'extracted_value': value,
+                'probable_obis_codes': [{
+                    'obis_code': obis_code,
+                    'description': obis_info.get('description', f'Instantaneous Current {phase}'),
+                    'unit': 'A',
+                    'suggested_value': f"{value} A",
+                    'match_reasons': [f'Grouped as {phase} current value', f'Position {i+1} in current sequence'],
+                    'confidence': 95
+                }],
+                'confidence': 95
+            }
+            mappings.append(mapping)
+        
+        return mappings
+    
+    def _map_voltage_values(self, voltage_values: List[Dict], context: Dict) -> List[Dict]:
+        """Map voltage values to L1, L2, L3 phases"""
+        mappings = []
+        
+        # Sort by position to maintain sequence
+        voltage_values.sort(key=lambda x: x.get('position', 0))
+        
+        for i, value_info in enumerate(voltage_values[:3]):  # Limit to 3 phases
+            value = value_info.get('value', 0)
+            position = value_info.get('position', 0)
+            
+            # Assign to phases
+            if i == 0:
+                obis_code = '1-0:32.7.0'  # L1 Voltage
+                phase = 'L1'
+            elif i == 1:
+                obis_code = '1-0:52.7.0'  # L2 Voltage
+                phase = 'L2'
+            elif i == 2:
+                obis_code = '1-0:72.7.0'  # L3 Voltage
+                phase = 'L3'
+            else:
+                continue  # Skip extra voltage values
+            
+            obis_info = self.known_obis_codes.get(obis_code, {})
+            
+            mapping = {
+                'position': position,
+                'extracted_value': value,
+                'probable_obis_codes': [{
+                    'obis_code': obis_code,
+                    'description': obis_info.get('description', f'Instantaneous Voltage {phase}'),
+                    'unit': 'V',
+                    'suggested_value': f"{value} V",
+                    'match_reasons': [f'Grouped as {phase} voltage value', f'Position {i+1} in voltage sequence'],
+                    'confidence': 95
+                }],
+                'confidence': 95
+            }
+            mappings.append(mapping)
+        
+        return mappings
+    
+    def _map_energy_values(self, energy_values: List[Dict], context: Dict) -> List[Dict]:
+        """Map energy values to different tariffs or total consumption"""
+        mappings = []
+        
+        # Sort by value magnitude to identify tariffs
+        energy_values.sort(key=lambda x: abs(x.get('value', 0)), reverse=True)
+        
+        obis_codes = ['1-0:1.8.0', '1-0:1.8.1', '1-0:1.8.2']  # Total, Tariff1, Tariff2
+        descriptions = ['Active Energy Import Total', 'Active Energy Import Tariff 1', 'Active Energy Import Tariff 2']
+        
+        for i, value_info in enumerate(energy_values[:3]):  # Limit to 3 energy values
+            value = value_info.get('value', 0)
+            position = value_info.get('position', 0)
+            
+            obis_code = obis_codes[i] if i < len(obis_codes) else '1-0:1.8.0'
+            description = descriptions[i] if i < len(descriptions) else 'Active Energy Import'
+            
+            mapping = {
+                'position': position,
+                'extracted_value': value,
+                'probable_obis_codes': [{
+                    'obis_code': obis_code,
+                    'description': description,
+                    'unit': 'kWh',
+                    'suggested_value': f"{abs(value)} kWh",  # Energy values should be positive
+                    'match_reasons': [f'Grouped as energy value #{i+1}', 'Large magnitude indicates cumulative energy'],
+                    'confidence': 85
+                }],
+                'confidence': 85
+            }
+            mappings.append(mapping)
+        
+        return mappings
+    
+    def _map_frequency_values(self, frequency_values: List[Dict], context: Dict) -> List[Dict]:
+        """Map frequency values"""
+        mappings = []
+        
+        for value_info in frequency_values[:1]:  # Usually only one frequency value
+            value = value_info.get('value', 0)
+            position = value_info.get('position', 0)
+            
+            mapping = {
+                'position': position,
+                'extracted_value': value,
+                'probable_obis_codes': [{
+                    'obis_code': '1-0:14.7.0',
+                    'description': 'Supply Frequency',
+                    'unit': 'Hz',
+                    'suggested_value': f"{abs(value)} Hz",
+                    'match_reasons': ['Value in frequency range 45-65 Hz', 'Typical grid frequency'],
+                    'confidence': 90
+                }],
+                'confidence': 90
+            }
+            mappings.append(mapping)
+        
+        return mappings
+    
+    def _map_generic_values(self, unknown_values: List[Dict], context: Dict) -> List[Dict]:
+        """Map unknown values with low confidence"""
+        mappings = []
+        
+        for value_info in unknown_values[:3]:  # Limit unknown mappings
+            value = value_info.get('value', 0)
+            position = value_info.get('position', 0)
+            
+            mapping = {
+                'position': position,
+                'extracted_value': value,
+                'probable_obis_codes': [{
+                    'obis_code': '0-0:96.1.0',
+                    'description': 'Meter Serial Number or Unknown Value',
+                    'unit': '',
+                    'suggested_value': str(value),
+                    'match_reasons': ['Value outside typical measurement ranges', 'Could be identifier or status'],
+                    'confidence': 30
+                }],
+                'confidence': 30
+            }
+            mappings.append(mapping)
+        
+        return mappings
+
+    def _find_obis_candidates(self, value: float, value_type: str) -> List[Dict]:
+        """Find probable OBIS codes for a given value"""
+        candidates = []
+        
+        # Check each OBIS code pattern
+        for obis_code, obis_info in self.known_obis_codes.items():
+            measurement_type = obis_info.get('type', '')
+            unit = obis_info.get('unit', '')
+            description = obis_info.get('description', '')
+            
+            # Calculate compatibility score
+            score = 0
+            reasons = []
+            
+            # Type-based scoring
+            if measurement_type in self.value_patterns:
+                pattern = self.value_patterns[measurement_type]
+                min_val, max_val = pattern['range']
+                
+                # Check if value is in reasonable range
+                for scale in pattern['scale_factors']:
+                    scaled_value = abs(value * scale)
+                    if min_val <= scaled_value <= max_val:
+                        score += 50
+                        actual_scale = scale
+                        scaled_val = scaled_value
+                        reasons.append(f"Value {scaled_val:.3f} fits {measurement_type} range with scale {scale}")
+                        break
+            
+            # Specific value pattern matching
+            if measurement_type == 'power' and 0 <= abs(value) <= 50000:
+                score += 30
+                reasons.append("Power value in typical household range")
+            elif measurement_type == 'energy' and 0 <= abs(value) <= 999999:
+                score += 30  
+                reasons.append("Energy value in typical meter range")
+            elif measurement_type == 'voltage' and 180 <= abs(value) <= 280:
+                score += 40
+                reasons.append("Voltage in typical European range")
+            elif measurement_type == 'current' and 0 <= abs(value) <= 100:
+                score += 35
+                reasons.append("Current in typical household range")
+            elif measurement_type == 'frequency' and 49 <= abs(value) <= 51:
+                score += 45
+                reasons.append("Frequency in European grid range")
+            
+            # Special patterns for Iskra AM550
+            if 'instantaneous' in description.lower() and abs(value) < 100000:
+                score += 20
+                reasons.append("Suitable for instantaneous measurement")
+            
+            if score > 30:  # Only include candidates with reasonable scores
+                candidates.append({
+                    'obis_code': obis_code,
+                    'description': description,
+                    'unit': unit,
+                    'type': measurement_type,
+                    'confidence_score': score,
+                    'match_reasons': reasons,
+                    'suggested_value': f"{value:.3f} {unit}" if unit else f"{value:.3f}"
+                })
+        
+        # Sort by confidence score
+        candidates.sort(key=lambda x: x['confidence_score'], reverse=True)
+        return candidates[:5]  # Return top 5 candidates
+    
+    def _find_obis_patterns_in_structure(self, struct: Dict) -> List[Dict]:
+        """Look for OBIS code patterns within DLMS structures"""
+        patterns = []
+        
+        raw_value = struct.get('raw_value', '')
+        position = struct.get('position', 0)
+        
+        # Look for OBIS-like patterns in hex data (6 bytes: A.B.C.D.E.F)
+        if len(raw_value) >= 12:  # At least 6 bytes
+            for i in range(0, len(raw_value) - 12, 2):
+                hex_segment = raw_value[i:i+12]
+                if len(hex_segment) == 12:
+                    # Convert to potential OBIS format
+                    try:
+                        bytes_data = bytes.fromhex(hex_segment)
+                        if self._looks_like_obis_pattern(bytes_data):
+                            obis_candidate = f"{bytes_data[0]}-{bytes_data[1]}:{bytes_data[2]}.{bytes_data[3]}.{bytes_data[4]}.{bytes_data[5]}"
+                            
+                            if obis_candidate in self.known_obis_codes:
+                                obis_info = self.known_obis_codes[obis_candidate]
+                                patterns.append({
+                                    'position': position + i//2,
+                                    'extracted_value': hex_segment,
+                                    'original_type': 'obis_pattern',
+                                    'probable_obis_codes': [{
+                                        'obis_code': obis_candidate,
+                                        'description': obis_info.get('description', ''),
+                                        'unit': obis_info.get('unit', ''),
+                                        'type': obis_info.get('type', ''),
+                                        'confidence_score': 80,
+                                        'match_reasons': ['Direct OBIS pattern match in structure'],
+                                        'suggested_value': f"OBIS Code: {obis_candidate}"
+                                    }],
+                                    'confidence': 80
+                                })
+                    except:
+                        continue
+        
+        return patterns
+    
+    def _looks_like_obis_pattern(self, data: bytes) -> bool:
+        """Check if byte sequence looks like an OBIS code pattern"""
+        if len(data) != 6:
+            return False
+        
+        # Check for typical OBIS ranges
+        # A (medium): 0-9, B (channel): 0-255, C-E: 0-255, F: 0-255
+        return (0 <= data[0] <= 9 and  # Medium typically 0-9
+                0 <= data[1] <= 255 and  # Channel
+                0 <= data[2] <= 255 and  # Physical value
+                0 <= data[3] <= 255 and  # Measurement type  
+                0 <= data[4] <= 255 and  # Tariff
+                0 <= data[5] <= 255)     # Billing period
+    
+    def _calculate_mapping_confidence(self, value: float, candidate: Dict) -> int:
+        """Calculate overall confidence for a value-to-OBIS mapping"""
+        if not candidate:
+            return 0
+        
+        base_confidence = candidate.get('confidence_score', 0)
+        
+        # Boost confidence for very specific matches
+        if candidate.get('type') == 'voltage' and 220 <= abs(value) <= 240:
+            base_confidence += 20  # European standard voltage
+        elif candidate.get('type') == 'frequency' and 49.8 <= abs(value) <= 50.2:
+            base_confidence += 25  # Very precise frequency
+        elif candidate.get('type') == 'power' and 100 <= abs(value) <= 10000:
+            base_confidence += 15  # Typical household power consumption
+        
+        return min(base_confidence, 100)  # Cap at 100

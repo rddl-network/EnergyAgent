@@ -49,11 +49,11 @@ class SmartMeterFrame:
                 self.fcs = 0
                 
             # For Iskra AM550 frames with format 0x3B, MSB is at position 19 in the complete frame 
-            # But in our unstuffed_data, it's at a different position since we removed the first 0x7E
-            # The frame structure is: 7E 3B 3D02A4B4F1DE003B284D4B5A5775034F02 95xx xxxx FCA0 7E
-            # So MSB (0x95) is at position 18 in unstuffed_data (position 19 in complete frame)
-            if len(self.unstuffed_data) >= 19:
-                msb_byte = self.unstuffed_data[18]  # MSB at position 18 in unstuffed data
+            # Since we remove the first 0x7E flag, MSB is at position 19 in unstuffed_data
+            # The frame structure is: 7E 3B 3D02A4B4F1DE003B284D4B5A5775034F02 96xx xxxx xxxx FCA0 7E
+            # So MSB (0x96) is at position 19 in unstuffed_data (position 20 in complete frame)
+            if len(self.unstuffed_data) >= 20:
+                msb_byte = self.unstuffed_data[19]  # MSB at position 19 in unstuffed data
                 
                 # For debugging - show the actual MSB byte we found
                 if msb_byte == 0x95:
@@ -107,11 +107,11 @@ class SmartMeterFrame:
         return bytes(unstuffed)
     
     def get_payload_data(self) -> bytes:
-        """Get the actual payload data including MSB byte for analysis"""
-        # For Iskra AM550 frames, return the MSB byte + following data for analysis
+        """Get the complete DLMS payload data (Security Control + variable data)"""
+        # Since each frame is processed individually, include both MSB and variable data
         if hasattr(self, 'msb_byte') and len(self.variable_data) > 0:
-            # Return MSB byte as first byte of payload for compatibility with analysis code
-            return bytes([self.msb_byte]) + (self.variable_data[1:] if len(self.variable_data) > 1 else b'')
+            # Return complete DLMS payload: MSB byte (Security Control) + variable data
+            return bytes([self.msb_byte]) + self.variable_data
         elif len(self.variable_data) > 0:
             return self.variable_data
         return b''
@@ -123,24 +123,20 @@ class SmartMeterFrame:
 
 class SmartMeterPayloadExtractor:
     """
-    Extracts and assembles payload data from Iskra AM550 smart meter HDLC frames.
+    Processes individual DLMS payload data from Iskra AM550 smart meter HDLC frames.
     
-    Uses a state machine to handle packet fragmentation based on MSB flags:
-    - MSB=1 (0xB8): Data continuation packet
-    - MSB=0 (0x38): End of data block packet
+    Each frame is treated as a complete individual DLMS message rather than
+    fragments of a larger concatenated payload.
     """
     
     def __init__(self):
-        self.state = ParserState.IDLE
-        self.current_block_buffer = []
         self.complete_blocks = []
-        self.session_context = None
         self.frame_count = 0
         self.errors = []
         
         # DLMS/COSEM AES-GCM Configuration according to IEC 62056-5-3 Ed.3
         # Default key from specification - should be replaced with actual meter key
-        self.aes_key = bytes.fromhex("A78F4624621DE5EB8A96DA779E08109C")  # 128-bit AES key
+        self.aes_key = bytes.fromhex("5913F89BDEDBF557D3A2C85442856C98")  # 128-bit AES key
         self.enable_decryption = True  # Enable when proper key is available
         self.logger = logging.getLogger(__name__)
     
@@ -170,10 +166,7 @@ class SmartMeterPayloadExtractor:
         for frame in frames:
             self._process_frame(frame)
         
-        # Finalize any remaining block
-        if self.current_block_buffer:
-            self._finalize_current_block()
-        
+        # No need to finalize blocks since each frame is processed individually
         return self.get_results()
     
     def _parse_hdlc_frames(self, data: bytes) -> List[SmartMeterFrame]:
@@ -202,13 +195,15 @@ class SmartMeterPayloadExtractor:
                 # No more frame starts found
                 break
             
-            # Look for frame end (next 0x7E after start)
+            # Look for frame end (next 0x7E or 0xFF after start)
             frame_end_idx = 0
             found_end = False
+            frame_end_byte = 0x7E  # Track which delimiter we found
             
             for i in range(frame_start_idx + 1, continuous_pos):
-                if continuous_buffer[i] == 0x7E:
+                if continuous_buffer[i] == 0x7E or continuous_buffer[i] == 0xFF:
                     frame_end_idx = i
+                    frame_end_byte = continuous_buffer[i]
                     found_end = True
                     break
             
@@ -227,6 +222,10 @@ class SmartMeterPayloadExtractor:
                     
                     # Validate DLMS frame structure
                     if self._validate_dlms_frame(complete_frame_data):
+                        # Log frame ending type for debugging
+                        ending_type = "0xFF" if frame_end_byte == 0xFF else "0x7E"
+                        print(f"  📋 Valid frame found: {frame_length} bytes, ending with {ending_type}")
+                        
                         # Create frame object with data between flags for processing
                         frame_data = complete_frame_data[1:-1]  # Remove flags for SmartMeterFrame
                         frame = SmartMeterFrame(frame_data, frame_start_idx, frame_end_idx, complete_frame_data)
@@ -255,44 +254,16 @@ class SmartMeterPayloadExtractor:
         return frames
     
     def _process_frame(self, frame: SmartMeterFrame):
-        """Process a single frame through the state machine"""
+        """Process each frame as an individual DLMS message"""
         self.frame_count += 1
         
-        print(f"\nProcessing frame {self.frame_count}: State={self.state.value}, MSB={frame.msb_flag}")
+        print(f"\nProcessing frame {self.frame_count}: Individual DLMS message")
         
-        if self.state == ParserState.IDLE:
-            if frame.is_continuation:
-                self.state = ParserState.DATA_BLOCK_START
-                self.session_context = frame.fixed_header
-                self.current_block_buffer = [frame.get_payload_data()]
-                print(f"  → Started new data block")
-            elif frame.is_end_marker:
-                # Single frame block
-                self._process_single_frame_block(frame)
-        
-        elif self.state in [ParserState.DATA_BLOCK_START, ParserState.DATA_CONTINUATION]:
-            if frame.is_continuation:
-                self.state = ParserState.DATA_CONTINUATION
-                self.current_block_buffer.append(frame.get_payload_data())
-                print(f"  → Added to buffer (total: {len(self.current_block_buffer)} packets)")
-            elif frame.is_end_marker:
-                self.state = ParserState.DATA_BLOCK_END
-                self.current_block_buffer.append(frame.get_payload_data())
-                self._finalize_current_block()
-                print(f"  → Finalized data block")
-        
-        elif self.state == ParserState.DATA_BLOCK_END:
-            if frame.is_continuation:
-                # Start new block
-                self.state = ParserState.DATA_BLOCK_START
-                self.current_block_buffer = [frame.get_payload_data()]
-                print(f"  → Started new data block")
-            elif frame.is_end_marker:
-                # Control frame or multiple end markers
-                self._process_control_frame(frame)
+        # Process each frame as a complete DLMS message
+        self._process_individual_frame(frame)
     
-    def _process_single_frame_block(self, frame: SmartMeterFrame):
-        """Process a single-frame data block with optional decryption"""
+    def _process_individual_frame(self, frame: SmartMeterFrame):
+        """Process each frame as an individual DLMS message"""
         raw_payload = frame.get_payload_data()
         
         # Apply decryption if enabled
@@ -303,7 +274,7 @@ class SmartMeterPayloadExtractor:
             try:
                 decrypted_data = self._decrypt_dlms_apdu(raw_payload)
                 decryption_status = "decrypted"
-                print(f"  ✅ Single frame AES-GCM decryption successful")
+                print(f"  ✅ Frame {self.frame_count} AES-GCM decryption successful")
             except Exception as e:
                 self.logger.warning(f"Single frame decryption failed: {e}")
                 decryption_status = f"decryption_failed: {str(e)}"
@@ -317,7 +288,7 @@ class SmartMeterPayloadExtractor:
             'raw_data': raw_payload.hex(),
             'decrypted_data': decrypted_data.hex() if decrypted_data != raw_payload else None,
             'session_context': frame.fixed_header.hex(),
-            'type': 'single_frame',
+            'type': 'individual_frame',
             'decryption_status': decryption_status
         }
         
@@ -326,7 +297,7 @@ class SmartMeterPayloadExtractor:
         block_data.update(parsed_data)
         
         self.complete_blocks.append(block_data)
-        print(f"  → Single frame block complete: {len(raw_payload)} bytes ({decryption_status})")
+        print(f"  → Individual frame complete: {len(raw_payload)} bytes ({decryption_status})")
     
     def _process_control_frame(self, frame: SmartMeterFrame):
         """Process a control frame (consecutive end markers) with optional decryption"""
@@ -365,51 +336,7 @@ class SmartMeterPayloadExtractor:
         self.complete_blocks.append(block_data)
         print(f"  → Control frame processed: {len(raw_payload)} bytes ({decryption_status})")
     
-    def _finalize_current_block(self):
-        """
-        Finalize the current data block buffer with DLMS/COSEM decryption
-        According to IEC 62056-5-3 Ed.3 and NIST SP 800-38D
-        """
-        if not self.current_block_buffer:
-            return
-        
-        # Step 1: Concatenate all payload data (APDU assembly)
-        concatenated_data = b''.join(self.current_block_buffer)
-        
-        # Step 2: Apply DLMS/COSEM decryption if enabled
-        decrypted_data = concatenated_data
-        decryption_status = "raw_data"
-        
-        if self.enable_decryption and len(concatenated_data) > 0:
-            try:
-                decrypted_data = self._decrypt_dlms_apdu(concatenated_data)
-                decryption_status = "decrypted"
-                print(f"  ✅ AES-GCM decryption successful: {len(decrypted_data)} bytes")
-            except Exception as e:
-                self.logger.warning(f"Decryption failed: {e}")
-                decryption_status = f"decryption_failed: {str(e)}"
-                print(f"  ❌ Decryption failed: {e}")
-        
-        block_data = {
-            'block_id': len(self.complete_blocks) + 1,
-            'frame_count': len(self.current_block_buffer),
-            'total_size': len(concatenated_data),
-            'decrypted_size': len(decrypted_data),
-            'raw_data': concatenated_data.hex(),
-            'decrypted_data': decrypted_data.hex() if decrypted_data != concatenated_data else None,
-            'session_context': self.session_context.hex() if self.session_context else '',
-            'type': 'multi_frame',
-            'decryption_status': decryption_status
-        }
-        
-        # Step 3: Parse the data (decrypted if available, raw otherwise)
-        parsed_data = self._parse_block_data(decrypted_data)
-        block_data.update(parsed_data)
-        
-        self.complete_blocks.append(block_data)
-        self.current_block_buffer = []
-        
-        print(f"  → Multi-frame block complete: {len(concatenated_data)} bytes from {block_data['frame_count']} frames ({decryption_status})")
+    # Concatenation logic removed - processing each frame individually
     
     def _parse_block_data(self, data: bytes) -> Dict:
         """
@@ -554,7 +481,8 @@ class SmartMeterPayloadExtractor:
         
         if frame_len < 3:
             return False  # Minimum frame size
-        if frame_data[0] != 0x7E or frame_data[frame_len-1] != 0x7E:
+        # Validate frame flags - start must be 0x7E, end can be 0x7E or 0xFF
+        if frame_data[0] != 0x7E or (frame_data[frame_len-1] != 0x7E and frame_data[frame_len-1] != 0xFF):
             return False  # Flag validation
         
         # Basic HDLC structure validation

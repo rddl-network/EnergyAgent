@@ -1,0 +1,2469 @@
+{
+  "extraction_summary": {
+    "total_frames_processed": 64,
+    "total_energy_values": 127,
+    "total_timestamps": 200,
+    "extraction_datetime": "2025-10-13T16:20:45.725548"
+  },
+  "frame_details": [
+    {
+      "frame_counter": 19161,
+      "energy_values": [
+        {
+          "position": 0,
+          "value_kwh": 16213,
+          "value_hex": "3f55",
+          "type": "16-bit"
+        },
+        {
+          "position": 34,
+          "value_kwh": 15580,
+          "value_hex": "3cdc",
+          "type": "16-bit"
+        },
+        {
+          "position": 36,
+          "value_kwh": 17099,
+          "value_hex": "42cb",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 3,
+          "timestamp": 1784486419,
+          "datetime": "2026-07-19 20:40:19",
+          "hex": "6a5d1a13"
+        },
+        {
+          "position": 18,
+          "timestamp": 1800237773,
+          "datetime": "2027-01-18 03:02:53",
+          "hex": "6b4d72cd"
+        },
+        {
+          "position": 28,
+          "timestamp": 1690217663,
+          "datetime": "2023-07-24 18:54:23",
+          "hex": "64beacbf"
+        },
+        {
+          "position": 32,
+          "timestamp": 1659256028,
+          "datetime": "2022-07-31 10:27:08",
+          "hex": "62e63cdc"
+        },
+        {
+          "position": 47,
+          "timestamp": 1622262651,
+          "datetime": "2021-05-29 06:30:51",
+          "hex": "60b1c37b"
+        },
+        {
+          "position": 51,
+          "timestamp": 1713844574,
+          "datetime": "2024-04-23 05:56:14",
+          "hex": "6627315e"
+        }
+      ],
+      "raw_data_hex": "3f553a6a5d1a131fdc2e03344f84f7048d1e6b4d72cdd7c5aa1835c864beacbf62e63cdc42cb865424331caa87800c60b1c37b6627315eff"
+    },
+    {
+      "frame_counter": 27245,
+      "energy_values": [
+        {
+          "position": 8,
+          "value_kwh": 17122,
+          "value_hex": "42e2",
+          "type": "16-bit"
+        },
+        {
+          "position": 15,
+          "value_kwh": 16337,
+          "value_hex": "3fd1",
+          "type": "16-bit"
+        },
+        {
+          "position": 50,
+          "value_kwh": 17000,
+          "value_hex": "4268",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 22,
+          "timestamp": 1613445283,
+          "datetime": "2021-02-16 04:14:43",
+          "hex": "602b38a3"
+        },
+        {
+          "position": 33,
+          "timestamp": 1770955219,
+          "datetime": "2026-02-13 05:00:19",
+          "hex": "698ea1d3"
+        },
+        {
+          "position": 43,
+          "timestamp": 1760027917,
+          "datetime": "2025-10-09 18:38:37",
+          "hex": "68e7e50d"
+        },
+        {
+          "position": 51,
+          "timestamp": 1754691757,
+          "datetime": "2025-08-09 00:22:37",
+          "hex": "689678ad"
+        }
+      ],
+      "raw_data_hex": "20950f90e191dcac42e20a76c5dc5b3fd109ed26f735602b38a38606382be8f10f698ea1d3c62997a54d0a68e7e50d70e5a942689678ad6bd2bd"
+    },
+    {
+      "frame_counter": 51843,
+      "energy_values": [
+        {
+          "position": 39,
+          "value_kwh": 17886,
+          "value_hex": "45de",
+          "type": "16-bit"
+        },
+        {
+          "position": 45,
+          "value_kwh": 16719,
+          "value_hex": "414f",
+          "type": "16-bit"
+        },
+        {
+          "position": 51,
+          "value_kwh": 17642,
+          "value_hex": "44ea",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [],
+      "raw_data_hex": "a01c8926cfb2f203a91c1bf636530d231348dda3dcfcf30949a3a5a79622a9afaed6e658324d1e45de37a4be28414f2e89ff5a44ea4d8f"
+    },
+    {
+      "frame_counter": 60053,
+      "energy_values": [
+        {
+          "position": 6,
+          "value_kwh": 16134,
+          "value_hex": "3f06",
+          "type": "16-bit"
+        },
+        {
+          "position": 45,
+          "value_kwh": 15735,
+          "value_hex": "3d77",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 2,
+          "timestamp": 1864346346,
+          "datetime": "2029-01-29 02:59:06",
+          "hex": "6f1faaea"
+        },
+        {
+          "position": 30,
+          "timestamp": 1594045330,
+          "datetime": "2020-07-06 16:22:10",
+          "hex": "5f033392"
+        },
+        {
+          "position": 35,
+          "timestamp": 1774408995,
+          "datetime": "2026-03-25 04:23:15",
+          "hex": "69c35523"
+        },
+        {
+          "position": 44,
+          "timestamp": 1765636094,
+          "datetime": "2025-12-13 15:28:14",
+          "hex": "693d77fe"
+        }
+      ],
+      "raw_data_hex": "9f856f1faaea3f068f2fdaa1e59ca88dcfaf23059b1089e5e3e61d3348ce5f033392b869c355233a2b71ab94693d77fe"
+    },
+    {
+      "frame_counter": 43520,
+      "energy_values": [
+        {
+          "position": 21,
+          "value_kwh": 16246,
+          "value_hex": "3f76",
+          "type": "16-bit"
+        },
+        {
+          "position": 44,
+          "value_kwh": 16294,
+          "value_hex": "3fa6",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 50,
+          "timestamp": 1611358157,
+          "datetime": "2021-01-23 00:29:17",
+          "hex": "600b5fcd"
+        }
+      ],
+      "raw_data_hex": "83b6f5872e9580c15227e2b575f0d577c72c9bf9d13f765074c7ea5aecea142ef215131bcb2902efbd4a0c853fa636e181ce600b5fcd1e"
+    },
+    {
+      "frame_counter": 19174,
+      "energy_values": [
+        {
+          "position": 28,
+          "value_kwh": 16544,
+          "value_hex": "40a0",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 21,
+          "timestamp": 1759712897,
+          "datetime": "2025-10-06 03:08:17",
+          "hex": "68e31681"
+        },
+        {
+          "position": 31,
+          "timestamp": 1710518181,
+          "datetime": "2024-03-15 16:56:21",
+          "hex": "65f46fa5"
+        },
+        {
+          "position": 33,
+          "timestamp": 1873114512,
+          "datetime": "2029-05-10 15:35:12",
+          "hex": "6fa57590"
+        },
+        {
+          "position": 49,
+          "timestamp": 1769781202,
+          "datetime": "2026-01-30 14:53:22",
+          "hex": "697cb7d2"
+        }
+      ],
+      "raw_data_hex": "9157ad7526d5959af78f4fe4f2da79bb73a216b17a68e3168101395640a09365f46fa575902effa8a72ee383db31282198697cb7d2753470ab0c"
+    },
+    {
+      "frame_counter": 27238,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 11,
+          "timestamp": 1761644755,
+          "datetime": "2025-10-28 10:45:55",
+          "hex": "690090d3"
+        }
+      ],
+      "raw_data_hex": "db5600d3d7b6b0e85ae9d1690090d3"
+    },
+    {
+      "frame_counter": 2774,
+      "energy_values": [
+        {
+          "position": 2,
+          "value_kwh": 17409,
+          "value_hex": "4401",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 4,
+          "timestamp": 1584638791,
+          "datetime": "2020-03-19 18:26:31",
+          "hex": "5e73ab47"
+        },
+        {
+          "position": 15,
+          "timestamp": 1591453638,
+          "datetime": "2020-06-06 16:27:18",
+          "hex": "5edba7c6"
+        },
+        {
+          "position": 28,
+          "timestamp": 1752344801,
+          "datetime": "2025-07-12 20:26:41",
+          "hex": "6872a8e1"
+        },
+        {
+          "position": 46,
+          "timestamp": 1645380823,
+          "datetime": "2022-02-20 19:13:43",
+          "hex": "621284d7"
+        }
+      ],
+      "raw_data_hex": "32bc44015e73ab47f152e08c21bf855edba7c61725d2bfd89f0f90796872a8e187da2b9e4d30129191789ac44d87621284d71fcc16fd1e0a"
+    },
+    {
+      "frame_counter": 10950,
+      "energy_values": [
+        {
+          "position": 49,
+          "value_kwh": 17469,
+          "value_hex": "443d",
+          "type": "16-bit"
+        },
+        {
+          "position": 50,
+          "value_kwh": 15725,
+          "value_hex": "3d6d",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 51,
+          "timestamp": 1839463498,
+          "datetime": "2028-04-16 04:04:58",
+          "hex": "6da3fc4a"
+        }
+      ],
+      "raw_data_hex": "a1e09ce3dece83ef30fc3419c3a89a8c25ca8438769f7cb00bf2c5ffc6397c33204e52811f0357b4330953941ede2db097443d6da3fc4a"
+    },
+    {
+      "frame_counter": 59910,
+      "energy_values": [
+        {
+          "position": 23,
+          "value_kwh": 15408,
+          "value_hex": "3c30",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 5,
+          "timestamp": 1790054526,
+          "datetime": "2026-09-22 07:22:06",
+          "hex": "6ab2107e"
+        },
+        {
+          "position": 14,
+          "timestamp": 1891312015,
+          "datetime": "2029-12-07 05:26:55",
+          "hex": "70bb218f"
+        },
+        {
+          "position": 22,
+          "timestamp": 1748775094,
+          "datetime": "2025-06-01 12:51:34",
+          "hex": "683c30b6"
+        },
+        {
+          "position": 44,
+          "timestamp": 1625234127,
+          "datetime": "2021-07-02 15:55:27",
+          "hex": "60df1acf"
+        }
+      ],
+      "raw_data_hex": "36b795b1c86ab2107ee5cb562b1270bb218f02d53074683c30b6f71811e224fe34345a0f9c971fcc15c1214760df1acf08d05cc0cea0ff54"
+    },
+    {
+      "frame_counter": 2667,
+      "energy_values": [
+        {
+          "position": 29,
+          "value_kwh": 16678,
+          "value_hex": "4126",
+          "type": "16-bit"
+        },
+        {
+          "position": 34,
+          "value_kwh": 17109,
+          "value_hex": "42d5",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 20,
+          "timestamp": 1803852447,
+          "datetime": "2027-02-28 23:07:27",
+          "hex": "6b849a9f"
+        },
+        {
+          "position": 28,
+          "timestamp": 1715545793,
+          "datetime": "2024-05-12 22:29:53",
+          "hex": "664126c1"
+        },
+        {
+          "position": 36,
+          "timestamp": 1807128605,
+          "datetime": "2027-04-07 22:10:05",
+          "hex": "6bb6981d"
+        },
+        {
+          "position": 40,
+          "timestamp": 1622544936,
+          "datetime": "2021-06-01 12:55:36",
+          "hex": "60b61228"
+        }
+      ],
+      "raw_data_hex": "fd4a5c97029da49f399bd49a39ce5bb781affc986b849a9fccbe1156664126c1828542d56bb6981d60b612282762dd98"
+    },
+    {
+      "frame_counter": 51715,
+      "energy_values": [
+        {
+          "position": 24,
+          "value_kwh": 15807,
+          "value_hex": "3dbf",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 8,
+          "timestamp": 1713005418,
+          "datetime": "2024-04-13 12:50:18",
+          "hex": "661a636a"
+        },
+        {
+          "position": 10,
+          "timestamp": 1667912840,
+          "datetime": "2022-11-08 14:07:20",
+          "hex": "636a5488"
+        },
+        {
+          "position": 11,
+          "timestamp": 1783924989,
+          "datetime": "2026-07-13 08:43:09",
+          "hex": "6a5488fd"
+        },
+        {
+          "position": 26,
+          "timestamp": 1814589093,
+          "datetime": "2027-07-03 06:31:33",
+          "hex": "6c286ea5"
+        },
+        {
+          "position": 28,
+          "timestamp": 1856344076,
+          "datetime": "2028-10-28 13:07:56",
+          "hex": "6ea5900c"
+        },
+        {
+          "position": 32,
+          "timestamp": 1681441045,
+          "datetime": "2023-04-14 04:57:25",
+          "hex": "6438c115"
+        }
+      ],
+      "raw_data_hex": "29f4f25aa09f558d661a636a5488fd7fa692a3951b89e4483dbf6c286ea5900c6438c1158ab0390c1e8ccb937fdb7d9e90b82a604c"
+    },
+    {
+      "frame_counter": 27379,
+      "energy_values": [
+        {
+          "position": 21,
+          "value_kwh": 16746,
+          "value_hex": "416a",
+          "type": "16-bit"
+        },
+        {
+          "position": 26,
+          "value_kwh": 17558,
+          "value_hex": "4496",
+          "type": "16-bit"
+        },
+        {
+          "position": 31,
+          "value_kwh": 16836,
+          "value_hex": "41c4",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 11,
+          "timestamp": 1680846764,
+          "datetime": "2023-04-07 07:52:44",
+          "hex": "642fafac"
+        },
+        {
+          "position": 17,
+          "timestamp": 1662326150,
+          "datetime": "2022-09-04 23:15:50",
+          "hex": "63151586"
+        },
+        {
+          "position": 22,
+          "timestamp": 1790812129,
+          "datetime": "2026-10-01 01:48:49",
+          "hex": "6abd9fe1"
+        },
+        {
+          "position": 38,
+          "timestamp": 1632180255,
+          "datetime": "2021-09-21 01:24:15",
+          "hex": "6149181f"
+        }
+      ],
+      "raw_data_hex": "551f8c50a04a23ef30c202642fafac301a63151586416abd9fe1449628a48b41c420074d34026149181fbd344aa8082298e7ed14a4c58e90"
+    },
+    {
+      "frame_counter": 35355,
+      "energy_values": [
+        {
+          "position": 31,
+          "value_kwh": 17829,
+          "value_hex": "45a5",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 3,
+          "timestamp": 1828321439,
+          "datetime": "2027-12-09 04:03:59",
+          "hex": "6cf9f89f"
+        },
+        {
+          "position": 8,
+          "timestamp": 1751784013,
+          "datetime": "2025-07-06 08:40:13",
+          "hex": "686a1a4d"
+        },
+        {
+          "position": 9,
+          "timestamp": 1780108546,
+          "datetime": "2026-05-30 04:35:46",
+          "hex": "6a1a4d02"
+        },
+        {
+          "position": 20,
+          "timestamp": 1890396634,
+          "datetime": "2029-11-26 15:10:34",
+          "hex": "70ad29da"
+        }
+      ],
+      "raw_data_hex": "ecaa156cf9f89f98686a1a4d0214e728c0bab43370ad29da7328a137edd0b645a5e9cf9a77b156b51f320ac3c88b2c188dcda4f1e05b7b"
+    },
+    {
+      "frame_counter": 10795,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 6,
+          "timestamp": 1612665889,
+          "datetime": "2021-02-07 03:44:49",
+          "hex": "601f5421"
+        },
+        {
+          "position": 43,
+          "timestamp": 1758378286,
+          "datetime": "2025-09-20 16:24:46",
+          "hex": "68ceb92e"
+        }
+      ],
+      "raw_data_hex": "c2d1ee2f88fc601f5421c52099ff7430de30d555fef31cf9dbd18755fad6cea925dd215814a4cc9fc2bde368ceb92e83e10dbfd936ad86"
+    },
+    {
+      "frame_counter": 19075,
+      "energy_values": [
+        {
+          "position": 26,
+          "value_kwh": 17953,
+          "value_hex": "4621",
+          "type": "16-bit"
+        },
+        {
+          "position": 32,
+          "value_kwh": 17146,
+          "value_hex": "42fa",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 2,
+          "timestamp": 1858753188,
+          "datetime": "2028-11-25 09:19:48",
+          "hex": "6eca52a4"
+        },
+        {
+          "position": 8,
+          "timestamp": 1734538756,
+          "datetime": "2024-12-18 17:19:16",
+          "hex": "6762f604"
+        },
+        {
+          "position": 9,
+          "timestamp": 1660290254,
+          "datetime": "2022-08-12 09:44:14",
+          "hex": "62f604ce"
+        },
+        {
+          "position": 14,
+          "timestamp": 1788856732,
+          "datetime": "2026-09-08 10:38:52",
+          "hex": "6a9fc99c"
+        },
+        {
+          "position": 29,
+          "timestamp": 1674680130,
+          "datetime": "2023-01-25 21:55:30",
+          "hex": "63d19742"
+        },
+        {
+          "position": 43,
+          "timestamp": 1703809029,
+          "datetime": "2023-12-29 01:17:09",
+          "hex": "658e1005"
+        }
+      ],
+      "raw_data_hex": "e6d46eca52a4517f6762f604cef36a9fc99cbdd4840c259983dc4621ab63d19742fac8292d52fdb11dac9b658e1005b29103e1f97d6c355f"
+    },
+    {
+      "frame_counter": 2699,
+      "energy_values": [
+        {
+          "position": 0,
+          "value_kwh": 16824,
+          "value_hex": "41b8",
+          "type": "16-bit"
+        },
+        {
+          "position": 4,
+          "value_kwh": 16082,
+          "value_hex": "3ed2",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 3,
+          "timestamp": 1866388111,
+          "datetime": "2029-02-21 18:08:31",
+          "hex": "6f3ed28f"
+        },
+        {
+          "position": 38,
+          "timestamp": 1792167538,
+          "datetime": "2026-10-16 18:18:58",
+          "hex": "6ad24e72"
+        },
+        {
+          "position": 51,
+          "timestamp": 1604081735,
+          "datetime": "2020-10-30 19:15:35",
+          "hex": "5f9c5847"
+        }
+      ],
+      "raw_data_hex": "41b89e6f3ed28f2dfe91e2813a4bad02bcaca249163487a31ca69348f386588787fa1108d6ff6ad24e72df24917ed1757fc41c5f9c5847075f4a"
+    },
+    {
+      "frame_counter": 10859,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 18,
+          "timestamp": 1723269303,
+          "datetime": "2024-08-10 07:55:03",
+          "hex": "66b700b7"
+        },
+        {
+          "position": 30,
+          "timestamp": 1845298799,
+          "datetime": "2028-06-22 16:59:59",
+          "hex": "6dfd066f"
+        },
+        {
+          "position": 33,
+          "timestamp": 1876161020,
+          "datetime": "2029-06-14 21:50:20",
+          "hex": "6fd3f1fc"
+        }
+      ],
+      "raw_data_hex": "9526d5233481b0c69f9e2f06adf3a3e4cc2b66b700b71d298050aea5cfa26dfd066fd3f1fce0d71e7fe528b0c0e4255cc8c0"
+    },
+    {
+      "frame_counter": 60027,
+      "energy_values": [
+        {
+          "position": 3,
+          "value_kwh": 16514,
+          "value_hex": "4082",
+          "type": "16-bit"
+        },
+        {
+          "position": 6,
+          "value_kwh": 17969,
+          "value_hex": "4631",
+          "type": "16-bit"
+        },
+        {
+          "position": 12,
+          "value_kwh": 17550,
+          "value_hex": "448e",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 30,
+          "timestamp": 1742574940,
+          "datetime": "2025-03-21 17:35:40",
+          "hex": "67dd955c"
+        }
+      ],
+      "raw_data_hex": "922e574082bb463126a08958448e92d19dafac0b9113cc5800a9f2dc1daf67dd955cd5ff04ea8eb6e4fd2a04eaa8df0b06b7e8c26cc9"
+    },
+    {
+      "frame_counter": 35409,
+      "energy_values": [
+        {
+          "position": 0,
+          "value_kwh": 15093,
+          "value_hex": "3af5",
+          "type": "16-bit"
+        },
+        {
+          "position": 11,
+          "value_kwh": 16141,
+          "value_hex": "3f0d",
+          "type": "16-bit"
+        },
+        {
+          "position": 17,
+          "value_kwh": 17092,
+          "value_hex": "42c4",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 2,
+          "timestamp": 1700248720,
+          "datetime": "2023-11-17 20:18:40",
+          "hex": "6557bc90"
+        },
+        {
+          "position": 23,
+          "timestamp": 1647614002,
+          "datetime": "2022-03-18 15:33:22",
+          "hex": "62349832"
+        },
+        {
+          "position": 32,
+          "timestamp": 1647467415,
+          "datetime": "2022-03-16 22:50:15",
+          "hex": "62325b97"
+        }
+      ],
+      "raw_data_hex": "3af56557bc90c94f1508d83f0de723d4a642c4344ee52862349832a1a587161b62325b973978"
+    },
+    {
+      "frame_counter": 43601,
+      "energy_values": [
+        {
+          "position": 1,
+          "value_kwh": 17966,
+          "value_hex": "462e",
+          "type": "16-bit"
+        },
+        {
+          "position": 12,
+          "value_kwh": 16401,
+          "value_hex": "4011",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 9,
+          "timestamp": 1699530048,
+          "datetime": "2023-11-09 12:40:48",
+          "hex": "654cc540"
+        },
+        {
+          "position": 15,
+          "timestamp": 1854569087,
+          "datetime": "2028-10-08 00:04:47",
+          "hex": "6e8a7a7f"
+        }
+      ],
+      "raw_data_hex": "75462ed2ffb73258ea654cc54011826e8a7a7f51"
+    },
+    {
+      "frame_counter": 19000,
+      "energy_values": [
+        {
+          "position": 16,
+          "value_kwh": 15929,
+          "value_hex": "3e39",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 18,
+          "timestamp": 1873564819,
+          "datetime": "2029-05-15 20:40:19",
+          "hex": "6fac5493"
+        }
+      ],
+      "raw_data_hex": "4bcfa0ab49fa4ebb5a22e6ce531d4ec13e396fac54937c250ce4d8a072e4ee5d0ccf0c583279a4fc9fa9cd50df1329127b2915b048b8e9"
+    },
+    {
+      "frame_counter": 27278,
+      "energy_values": [
+        {
+          "position": 11,
+          "value_kwh": 15842,
+          "value_hex": "3de2",
+          "type": "16-bit"
+        },
+        {
+          "position": 22,
+          "value_kwh": 17665,
+          "value_hex": "4501",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 5,
+          "timestamp": 1627875591,
+          "datetime": "2021-08-02 05:39:51",
+          "hex": "61076907"
+        },
+        {
+          "position": 7,
+          "timestamp": 1762102447,
+          "datetime": "2025-11-02 17:54:07",
+          "hex": "69078caf"
+        },
+        {
+          "position": 29,
+          "timestamp": 1821228511,
+          "datetime": "2027-09-18 02:48:31",
+          "hex": "6c8dbddf"
+        }
+      ],
+      "raw_data_hex": "1b272efd57610769078caf3de21953e7ba90a3e27a7b45011400822b9e6c8dbddf4ecb73fbb723cd2799aa07eedce2dd8b72a681c0bbdb82"
+    },
+    {
+      "frame_counter": 10951,
+      "energy_values": [
+        {
+          "position": 10,
+          "value_kwh": 17230,
+          "value_hex": "434e",
+          "type": "16-bit"
+        },
+        {
+          "position": 36,
+          "value_kwh": 15562,
+          "value_hex": "3cca",
+          "type": "16-bit"
+        },
+        {
+          "position": 52,
+          "value_kwh": 16724,
+          "value_hex": "4154",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 29,
+          "timestamp": 1752557705,
+          "datetime": "2025-07-15 07:35:05",
+          "hex": "6875e889"
+        },
+        {
+          "position": 45,
+          "timestamp": 1827525061,
+          "datetime": "2027-11-29 22:51:01",
+          "hex": "6cedd1c5"
+        }
+      ],
+      "raw_data_hex": "7a954d47a9827d4a98b1434e0b98e71efc233382749d06a7b8e5c4c9336875e8895adca43ccaac35537a1b14b76cedd1c551a4c84154945f"
+    },
+    {
+      "frame_counter": 19063,
+      "energy_values": [
+        {
+          "position": 30,
+          "value_kwh": 17083,
+          "value_hex": "42bb",
+          "type": "16-bit"
+        },
+        {
+          "position": 37,
+          "value_kwh": 15146,
+          "value_hex": "3b2a",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 8,
+          "timestamp": 1744549284,
+          "datetime": "2025-04-13 15:01:24",
+          "hex": "67fbb5a4"
+        },
+        {
+          "position": 40,
+          "timestamp": 1875751676,
+          "datetime": "2029-06-10 04:07:56",
+          "hex": "6fcdb2fc"
+        },
+        {
+          "position": 44,
+          "timestamp": 1659480766,
+          "datetime": "2022-08-03 00:52:46",
+          "hex": "62e9aabe"
+        }
+      ],
+      "raw_data_hex": "72aea283e3ebea7567fbb5a42d378ee37b9e35c178f07babe43275fa521b42bb500836d8953b2a1d6fcdb2fc62e9aabe158f"
+    },
+    {
+      "frame_counter": 2583,
+      "energy_values": [
+        {
+          "position": 21,
+          "value_kwh": 15633,
+          "value_hex": "3d11",
+          "type": "16-bit"
+        },
+        {
+          "position": 24,
+          "value_kwh": 15371,
+          "value_hex": "3c0b",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 0,
+          "timestamp": 1758619959,
+          "datetime": "2025-09-23 11:32:39",
+          "hex": "68d26937"
+        },
+        {
+          "position": 2,
+          "timestamp": 1765213653,
+          "datetime": "2025-12-08 18:07:33",
+          "hex": "693705d5"
+        },
+        {
+          "position": 6,
+          "timestamp": 1748628130,
+          "datetime": "2025-05-30 20:02:10",
+          "hex": "6839f2a2"
+        },
+        {
+          "position": 28,
+          "timestamp": 1579231609,
+          "datetime": "2020-01-17 04:26:49",
+          "hex": "5e212979"
+        }
+      ],
+      "raw_data_hex": "68d2693705d56839f2a272a751c015129d9dd38b183d11893c0b2ba45e2129792b35c71ce316e80b741b36d70cc923362012ff77f817a7cd"
+    },
+    {
+      "frame_counter": 43527,
+      "energy_values": [
+        {
+          "position": 25,
+          "value_kwh": 17194,
+          "value_hex": "432a",
+          "type": "16-bit"
+        },
+        {
+          "position": 46,
+          "value_kwh": 16822,
+          "value_hex": "41b6",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 13,
+          "timestamp": 1646563218,
+          "datetime": "2022-03-06 11:40:18",
+          "hex": "62248f92"
+        },
+        {
+          "position": 27,
+          "timestamp": 1584385672,
+          "datetime": "2020-03-16 20:07:52",
+          "hex": "5e6fce88"
+        },
+        {
+          "position": 28,
+          "timestamp": 1875806373,
+          "datetime": "2029-06-10 19:19:33",
+          "hex": "6fce88a5"
+        }
+      ],
+      "raw_data_hex": "a4b91ecfff852e4a03597d7e0062248f927747b589ff5d368e432a5e6fce88a50fb2a4ed728b9fde1f2dd5f1f3d141b65c0e745d2c82bb9e"
+    },
+    {
+      "frame_counter": 51815,
+      "energy_values": [
+        {
+          "position": 4,
+          "value_kwh": 16561,
+          "value_hex": "40b1",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 3,
+          "timestamp": 1681961260,
+          "datetime": "2023-04-20 05:27:40",
+          "hex": "6440b12c"
+        },
+        {
+          "position": 11,
+          "timestamp": 1751880092,
+          "datetime": "2025-07-07 11:21:32",
+          "hex": "686b919c"
+        },
+        {
+          "position": 12,
+          "timestamp": 1804704888,
+          "datetime": "2027-03-10 19:54:48",
+          "hex": "6b919c78"
+        },
+        {
+          "position": 22,
+          "timestamp": 1746723326,
+          "datetime": "2025-05-08 18:55:26",
+          "hex": "681ce1fe"
+        },
+        {
+          "position": 28,
+          "timestamp": 1821545154,
+          "datetime": "2027-09-21 18:45:54",
+          "hex": "6c9292c2"
+        }
+      ],
+      "raw_data_hex": "595a046440b12c19a94adf686b919c7804b4984b2612681ce1fee42a6c9292c2550bc00da2332e2a9a0d475cfadae9e248aeb3cbea7c"
+    },
+    {
+      "frame_counter": 27157,
+      "energy_values": [],
+      "timestamps": [],
+      "raw_data_hex": "06"
+    },
+    {
+      "frame_counter": 2794,
+      "energy_values": [
+        {
+          "position": 6,
+          "value_kwh": 16783,
+          "value_hex": "418f",
+          "type": "16-bit"
+        },
+        {
+          "position": 19,
+          "value_kwh": 15115,
+          "value_hex": "3b0b",
+          "type": "16-bit"
+        },
+        {
+          "position": 40,
+          "value_kwh": 15206,
+          "value_hex": "3b66",
+          "type": "16-bit"
+        },
+        {
+          "position": 46,
+          "value_kwh": 15854,
+          "value_hex": "3dee",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 4,
+          "timestamp": 1759986063,
+          "datetime": "2025-10-09 07:01:03",
+          "hex": "68e7418f"
+        },
+        {
+          "position": 33,
+          "timestamp": 1777197268,
+          "datetime": "2026-04-26 11:54:28",
+          "hex": "69ede0d4"
+        },
+        {
+          "position": 37,
+          "timestamp": 1760271675,
+          "datetime": "2025-10-12 14:21:15",
+          "hex": "68eb9d3b"
+        },
+        {
+          "position": 41,
+          "timestamp": 1722548531,
+          "datetime": "2024-08-01 23:42:11",
+          "hex": "66ac0133"
+        }
+      ],
+      "raw_data_hex": "7f390f8768e7418f4728912b562c91fb53a9083b0b24b2cedfb8fa90918fe151f369ede0d468eb9d3b66ac0133d33deea1487a55d33181"
+    },
+    {
+      "frame_counter": 10998,
+      "energy_values": [
+        {
+          "position": 3,
+          "value_kwh": 17233,
+          "value_hex": "4351",
+          "type": "16-bit"
+        },
+        {
+          "position": 19,
+          "value_kwh": 15640,
+          "value_hex": "3d18",
+          "type": "16-bit"
+        },
+        {
+          "position": 23,
+          "value_kwh": 16412,
+          "value_hex": "401c",
+          "type": "16-bit"
+        },
+        {
+          "position": 41,
+          "value_kwh": 16185,
+          "value_hex": "3f39",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 12,
+          "timestamp": 1829245645,
+          "datetime": "2027-12-19 20:47:25",
+          "hex": "6d0812cd"
+        },
+        {
+          "position": 22,
+          "timestamp": 1681923075,
+          "datetime": "2023-04-19 18:51:15",
+          "hex": "64401c03"
+        },
+        {
+          "position": 44,
+          "timestamp": 1852041212,
+          "datetime": "2028-09-08 17:53:32",
+          "hex": "6e63e7fc"
+        },
+        {
+          "position": 45,
+          "timestamp": 1676147824,
+          "datetime": "2023-02-11 21:37:04",
+          "hex": "63e7fc70"
+        },
+        {
+          "position": 48,
+          "timestamp": 1892676808,
+          "datetime": "2029-12-23 00:33:28",
+          "hex": "70cff4c8"
+        }
+      ],
+      "raw_data_hex": "57dc584351ac09554ce99cf06d0812cd02db7b3d18eb64401c03ecbd1ae733d403cdef1ab5ded959183f39936e63e7fc70cff4c832ddf7f7"
+    },
+    {
+      "frame_counter": 51794,
+      "energy_values": [
+        {
+          "position": 4,
+          "value_kwh": 15764,
+          "value_hex": "3d94",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 12,
+          "timestamp": 1828591545,
+          "datetime": "2027-12-12 07:05:45",
+          "hex": "6cfe17b9"
+        },
+        {
+          "position": 38,
+          "timestamp": 1845469034,
+          "datetime": "2028-06-24 16:17:14",
+          "hex": "6dff9f6a"
+        },
+        {
+          "position": 41,
+          "timestamp": 1791385373,
+          "datetime": "2026-10-07 17:02:53",
+          "hex": "6ac65f1d"
+        },
+        {
+          "position": 43,
+          "timestamp": 1595766531,
+          "datetime": "2020-07-26 14:28:51",
+          "hex": "5f1d7703"
+        }
+      ],
+      "raw_data_hex": "7d2d78953d9449d2daeb99b96cfe17b97aba54519338f6dba3af813197b6d70f13d25a4ef2026dff9f6ac65f1d77034fa90e9df646cbcc"
+    },
+    {
+      "frame_counter": 60067,
+      "energy_values": [
+        {
+          "position": 21,
+          "value_kwh": 15359,
+          "value_hex": "3bff",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 7,
+          "timestamp": 1596908515,
+          "datetime": "2020-08-08 19:41:55",
+          "hex": "5f2ee3e3"
+        },
+        {
+          "position": 15,
+          "timestamp": 1748375439,
+          "datetime": "2025-05-27 21:50:39",
+          "hex": "6836178f"
+        },
+        {
+          "position": 29,
+          "timestamp": 1811404083,
+          "datetime": "2027-05-27 09:48:03",
+          "hex": "6bf7d533"
+        },
+        {
+          "position": 42,
+          "timestamp": 1699315600,
+          "datetime": "2023-11-07 01:06:40",
+          "hex": "65497f90"
+        },
+        {
+          "position": 50,
+          "timestamp": 1687282043,
+          "datetime": "2023-06-20 19:27:23",
+          "hex": "6491e17b"
+        }
+      ],
+      "raw_data_hex": "73d79d085cc3335f2ee3e3fc8519036836178fdd4f3bffb0562cbcd0376bf7d53328f92579242548b1f265497f90decb588f6491e17be9"
+    },
+    {
+      "frame_counter": 43731,
+      "energy_values": [
+        {
+          "position": 1,
+          "value_kwh": 16457,
+          "value_hex": "4049",
+          "type": "16-bit"
+        },
+        {
+          "position": 24,
+          "value_kwh": 17376,
+          "value_hex": "43e0",
+          "type": "16-bit"
+        },
+        {
+          "position": 33,
+          "value_kwh": 17209,
+          "value_hex": "4339",
+          "type": "16-bit"
+        },
+        {
+          "position": 35,
+          "value_kwh": 15643,
+          "value_hex": "3d1b",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 0,
+          "timestamp": 1832929729,
+          "datetime": "2028-01-31 12:08:49",
+          "hex": "6d4049c1"
+        },
+        {
+          "position": 22,
+          "timestamp": 1707623392,
+          "datetime": "2024-02-11 04:49:52",
+          "hex": "65c843e0"
+        },
+        {
+          "position": 37,
+          "timestamp": 1671460276,
+          "datetime": "2022-12-19 15:31:16",
+          "hex": "63a075b4"
+        }
+      ],
+      "raw_data_hex": "6d4049c1c519f6845953a5dfe0de761df93a245b721e65c843e02aa494a859d9b143393d1b63a075b4dd"
+    },
+    {
+      "frame_counter": 38331,
+      "energy_values": [
+        {
+          "position": 3,
+          "value_kwh": 15446,
+          "value_hex": "3c56",
+          "type": "16-bit"
+        },
+        {
+          "position": 52,
+          "value_kwh": 16455,
+          "value_hex": "4047",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 7,
+          "timestamp": 1810290090,
+          "datetime": "2027-05-14 12:21:30",
+          "hex": "6be6d5aa"
+        },
+        {
+          "position": 16,
+          "timestamp": 1592834563,
+          "datetime": "2020-06-22 16:02:43",
+          "hex": "5ef0ba03"
+        },
+        {
+          "position": 24,
+          "timestamp": 1680471288,
+          "datetime": "2023-04-02 23:34:48",
+          "hex": "6429f4f8"
+        },
+        {
+          "position": 35,
+          "timestamp": 1826885291,
+          "datetime": "2027-11-22 13:08:11",
+          "hex": "6ce40eab"
+        }
+      ],
+      "raw_data_hex": "79ad143c568b396be6d5aa7a728aa58a5ef0ba0356d511c66429f4f8f7a1f11fadce476ce40eab73174e2258fd2198f10fc5af384047"
+    },
+    {
+      "frame_counter": 42257,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 36,
+          "timestamp": 1765269221,
+          "datetime": "2025-12-09 09:33:41",
+          "hex": "6937dee5"
+        },
+        {
+          "position": 51,
+          "timestamp": 1882374652,
+          "datetime": "2029-08-25 19:50:52",
+          "hex": "7032c1fc"
+        }
+      ],
+      "raw_data_hex": "02e1dbd3cfbc4e1a8d30949ff3f8831b4af2d051ae01af0615d8a6d7e59c5b0dee7799956937dee5f87871d955995a970613a57032c1fc"
+    },
+    {
+      "frame_counter": 62852,
+      "energy_values": [
+        {
+          "position": 7,
+          "value_kwh": 16776,
+          "value_hex": "4188",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [],
+      "raw_data_hex": "552bd525e0aa884188"
+    },
+    {
+      "frame_counter": 21792,
+      "energy_values": [
+        {
+          "position": 10,
+          "value_kwh": 15274,
+          "value_hex": "3baa",
+          "type": "16-bit"
+        },
+        {
+          "position": 49,
+          "value_kwh": 17291,
+          "value_hex": "438b",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 5,
+          "timestamp": 1810818612,
+          "datetime": "2027-05-20 15:10:12",
+          "hex": "6beee634"
+        },
+        {
+          "position": 48,
+          "timestamp": 1849920293,
+          "datetime": "2028-08-15 04:44:53",
+          "hex": "6e438b25"
+        }
+      ],
+      "raw_data_hex": "ffb8b42db66beee634ac3baa5ae2ab2bd4ab26488ffb52c1dd2c1f8172819181e59bc6cf1cb00a9c87d2014b03ba188d6e438b2527a52a1d"
+    },
+    {
+      "frame_counter": 50663,
+      "energy_values": [
+        {
+          "position": 3,
+          "value_kwh": 16572,
+          "value_hex": "40bc",
+          "type": "16-bit"
+        },
+        {
+          "position": 5,
+          "value_kwh": 15842,
+          "value_hex": "3de2",
+          "type": "16-bit"
+        },
+        {
+          "position": 19,
+          "value_kwh": 16325,
+          "value_hex": "3fc5",
+          "type": "16-bit"
+        },
+        {
+          "position": 41,
+          "value_kwh": 16476,
+          "value_hex": "405c",
+          "type": "16-bit"
+        },
+        {
+          "position": 53,
+          "value_kwh": 17110,
+          "value_hex": "42d6",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 11,
+          "timestamp": 1674767831,
+          "datetime": "2023-01-26 22:17:11",
+          "hex": "63d2edd7"
+        },
+        {
+          "position": 22,
+          "timestamp": 1706161168,
+          "datetime": "2024-01-25 06:39:28",
+          "hex": "65b1f410"
+        }
+      ],
+      "raw_data_hex": "e9fb7340bc3de21a24089c63d2edd7ef92c42e3fc52f65b1f410207caa21b2b03303a67601e50f9b96405cbbcff1eb5055af4c78ae42d638"
+    },
+    {
+      "frame_counter": 54626,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 2,
+          "timestamp": 1704594509,
+          "datetime": "2024-01-07 03:28:29",
+          "hex": "659a0c4d"
+        }
+      ],
+      "raw_data_hex": "c737659a0c4d320a3a2134c92391c499a052a9be8d8e0887112faec67511b89be082c32febe034d9fe9f7b57b2"
+    },
+    {
+      "frame_counter": 34298,
+      "energy_values": [
+        {
+          "position": 7,
+          "value_kwh": 16443,
+          "value_hex": "403b",
+          "type": "16-bit"
+        },
+        {
+          "position": 8,
+          "value_kwh": 15158,
+          "value_hex": "3b36",
+          "type": "16-bit"
+        },
+        {
+          "position": 10,
+          "value_kwh": 17749,
+          "value_hex": "4555",
+          "type": "16-bit"
+        },
+        {
+          "position": 30,
+          "value_kwh": 15934,
+          "value_hex": "3e3e",
+          "type": "16-bit"
+        },
+        {
+          "position": 31,
+          "value_kwh": 15975,
+          "value_hex": "3e67",
+          "type": "16-bit"
+        },
+        {
+          "position": 34,
+          "value_kwh": 17343,
+          "value_hex": "43bf",
+          "type": "16-bit"
+        },
+        {
+          "position": 40,
+          "value_kwh": 15892,
+          "value_hex": "3e14",
+          "type": "16-bit"
+        },
+        {
+          "position": 49,
+          "value_kwh": 16989,
+          "value_hex": "425d",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 6,
+          "timestamp": 1866480438,
+          "datetime": "2029-02-22 19:47:18",
+          "hex": "6f403b36"
+        },
+        {
+          "position": 26,
+          "timestamp": 1706710228,
+          "datetime": "2024-01-31 15:10:28",
+          "hex": "65ba54d4"
+        },
+        {
+          "position": 32,
+          "timestamp": 1728725951,
+          "datetime": "2024-10-12 11:39:11",
+          "hex": "670a43bf"
+        }
+      ],
+      "raw_data_hex": "c92b8e232b246f403b364555e35bb0a178b38c8d2712922214fc65ba54d43e3e670a43bfb2a54e933e14bbb68cff27bcaf425d0d5b3d"
+    },
+    {
+      "frame_counter": 38394,
+      "energy_values": [],
+      "timestamps": [],
+      "raw_data_hex": "758c24e3d7ae52"
+    },
+    {
+      "frame_counter": 58706,
+      "energy_values": [
+        {
+          "position": 38,
+          "value_kwh": 17962,
+          "value_hex": "462a",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 0,
+          "timestamp": 1789687251,
+          "datetime": "2026-09-18 01:20:51",
+          "hex": "6aac75d3"
+        },
+        {
+          "position": 23,
+          "timestamp": 1712071532,
+          "datetime": "2024-04-02 17:25:32",
+          "hex": "660c236c"
+        },
+        {
+          "position": 26,
+          "timestamp": 1813032849,
+          "datetime": "2027-06-15 06:14:09",
+          "hex": "6c10af91"
+        },
+        {
+          "position": 37,
+          "timestamp": 1850092224,
+          "datetime": "2028-08-17 04:30:24",
+          "hex": "6e462ac0"
+        },
+        {
+          "position": 52,
+          "timestamp": 1780275504,
+          "datetime": "2026-06-01 02:58:24",
+          "hex": "6a1cd930"
+        }
+      ],
+      "raw_data_hex": "6aac75d3242ddaff2a240a4b07dbfd9d2da0ef51d416a8660c236c10af91bc98a318a0278e6e462ac0aaa32f1c13101ecf27e8046a1cd930"
+    },
+    {
+      "frame_counter": 62842,
+      "energy_values": [
+        {
+          "position": 9,
+          "value_kwh": 16682,
+          "value_hex": "412a",
+          "type": "16-bit"
+        },
+        {
+          "position": 25,
+          "value_kwh": 16582,
+          "value_hex": "40c6",
+          "type": "16-bit"
+        },
+        {
+          "position": 37,
+          "value_kwh": 15266,
+          "value_hex": "3ba2",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 8,
+          "timestamp": 1648437918,
+          "datetime": "2022-03-28 05:25:18",
+          "hex": "62412a9e"
+        },
+        {
+          "position": 12,
+          "timestamp": 1697233542,
+          "datetime": "2023-10-13 23:45:42",
+          "hex": "6529ba86"
+        },
+        {
+          "position": 20,
+          "timestamp": 1627074355,
+          "datetime": "2021-07-23 23:05:55",
+          "hex": "60fb2f33"
+        },
+        {
+          "position": 24,
+          "timestamp": 1698743903,
+          "datetime": "2023-10-31 10:18:23",
+          "hex": "6540c65f"
+        },
+        {
+          "position": 27,
+          "timestamp": 1605687470,
+          "datetime": "2020-11-18 09:17:50",
+          "hex": "5fb4d8ae"
+        }
+      ],
+      "raw_data_hex": "edb849b70e9d078362412a9e6529ba86825d4eb860fb2f336540c65fb4d8ae1b7e729ff3b53ba2343901321e178debc7a7a04bc0d38a"
+    },
+    {
+      "frame_counter": 26106,
+      "energy_values": [
+        {
+          "position": 5,
+          "value_kwh": 15959,
+          "value_hex": "3e57",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 9,
+          "timestamp": 1858849445,
+          "datetime": "2028-11-26 12:04:05",
+          "hex": "6ecbcaa5"
+        },
+        {
+          "position": 15,
+          "timestamp": 1876683118,
+          "datetime": "2029-06-20 22:51:58",
+          "hex": "6fdbe96e"
+        },
+        {
+          "position": 18,
+          "timestamp": 1856618776,
+          "datetime": "2028-10-31 16:26:16",
+          "hex": "6ea9c118"
+        },
+        {
+          "position": 45,
+          "timestamp": 1873997221,
+          "datetime": "2029-05-20 20:47:01",
+          "hex": "6fb2eda5"
+        }
+      ],
+      "raw_data_hex": "aca70fdbb73e5791e76ecbcaa518f26fdbe96ea9c118f7d35cdef54a8a56d83839c28faeaf8bad4f9f0db147316fb2eda55318ee"
+    },
+    {
+      "frame_counter": 50634,
+      "energy_values": [
+        {
+          "position": 4,
+          "value_kwh": 15492,
+          "value_hex": "3c84",
+          "type": "16-bit"
+        },
+        {
+          "position": 12,
+          "value_kwh": 17802,
+          "value_hex": "458a",
+          "type": "16-bit"
+        },
+        {
+          "position": 19,
+          "value_kwh": 17637,
+          "value_hex": "44e5",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 11,
+          "timestamp": 1581615754,
+          "datetime": "2020-02-13 18:42:34",
+          "hex": "5e458a8a"
+        },
+        {
+          "position": 24,
+          "timestamp": 1620537898,
+          "datetime": "2021-05-09 07:24:58",
+          "hex": "6097722a"
+        }
+      ],
+      "raw_data_hex": "0dc65b4b3c849af7512e1b5e458a8a9fccde4d44e5bb9ea56097722a8bbc4ef5bf0b1aaeed1a"
+    },
+    {
+      "frame_counter": 5609,
+      "energy_values": [
+        {
+          "position": 32,
+          "value_kwh": 17259,
+          "value_hex": "436b",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 9,
+          "timestamp": 1675003227,
+          "datetime": "2023-01-29 15:40:27",
+          "hex": "63d6855b"
+        },
+        {
+          "position": 24,
+          "timestamp": 1873670735,
+          "datetime": "2029-05-17 02:05:35",
+          "hex": "6fadf24f"
+        },
+        {
+          "position": 33,
+          "timestamp": 1804263240,
+          "datetime": "2027-03-05 17:14:00",
+          "hex": "6b8adf48"
+        }
+      ],
+      "raw_data_hex": "d09b29da0893520f2d63d6855be08a325da0f413094ee5a06fadf24f5cc92eae436b8adf48acdb1c935a4df707bd2ed97b399063228b"
+    },
+    {
+      "frame_counter": 9709,
+      "energy_values": [],
+      "timestamps": [],
+      "raw_data_hex": "b0f6ce49f1c18c038a57a246887ab21e49b3df935802dbb6bb93"
+    },
+    {
+      "frame_counter": 30129,
+      "energy_values": [
+        {
+          "position": 3,
+          "value_kwh": 16532,
+          "value_hex": "4094",
+          "type": "16-bit"
+        },
+        {
+          "position": 43,
+          "value_kwh": 16837,
+          "value_hex": "0100ed0e",
+          "type": "32-bit"
+        },
+        {
+          "position": 44,
+          "value_kwh": 15535,
+          "value_hex": "00ed0e79",
+          "type": "32-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 25,
+          "timestamp": 1625119511,
+          "datetime": "2021-07-01 08:05:11",
+          "hex": "60dd5b17"
+        },
+        {
+          "position": 35,
+          "timestamp": 1817896729,
+          "datetime": "2027-08-10 13:18:49",
+          "hex": "6c5ae719"
+        }
+      ],
+      "raw_data_hex": "d2351d4094305cb29f9d5a0c747e91c08ed95cb20809ecae8d60dd5b179293e307347c6c5ae7198d1a59000100ed0e790f0428842a7394"
+    },
+    {
+      "frame_counter": 58713,
+      "energy_values": [
+        {
+          "position": 25,
+          "value_kwh": 17360,
+          "value_hex": "43d0",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 3,
+          "timestamp": 1890366397,
+          "datetime": "2029-11-26 06:46:37",
+          "hex": "70acb3bd"
+        },
+        {
+          "position": 15,
+          "timestamp": 1632589402,
+          "datetime": "2021-09-25 19:03:22",
+          "hex": "614f565a"
+        },
+        {
+          "position": 22,
+          "timestamp": 1841530179,
+          "datetime": "2028-05-10 02:09:39",
+          "hex": "6dc38543"
+        },
+        {
+          "position": 33,
+          "timestamp": 1694214955,
+          "datetime": "2023-09-09 01:15:55",
+          "hex": "64fbab2b"
+        },
+        {
+          "position": 44,
+          "timestamp": 1607965948,
+          "datetime": "2020-12-14 18:12:28",
+          "hex": "5fd79cfc"
+        }
+      ],
+      "raw_data_hex": "f8a48c70acb3bdc1dcd74dc39397a2614f565a50a1366dc38543d0987c5a91a61564fbab2b52bd08d83281ea5fd79cfc87512c2ddfff"
+    },
+    {
+      "frame_counter": 62929,
+      "energy_values": [
+        {
+          "position": 27,
+          "value_kwh": 16524,
+          "value_hex": "408c",
+          "type": "16-bit"
+        },
+        {
+          "position": 29,
+          "value_kwh": 16605,
+          "value_hex": "40dd",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 3,
+          "timestamp": 1817956002,
+          "datetime": "2027-08-11 05:46:42",
+          "hex": "6c5bcea2"
+        }
+      ],
+      "raw_data_hex": "abaea86c5bcea289ebd824a2aa1cdee7fe86a99576d877a14d859b408c40dd79174e267a957d867149de890723492af68f34ef535d"
+    },
+    {
+      "frame_counter": 42389,
+      "energy_values": [
+        {
+          "position": 4,
+          "value_kwh": 15729,
+          "value_hex": "3d71",
+          "type": "16-bit"
+        },
+        {
+          "position": 14,
+          "value_kwh": 15621,
+          "value_hex": "3d05",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 6,
+          "timestamp": 1878733260,
+          "datetime": "2029-07-14 16:21:00",
+          "hex": "6ffb31cc"
+        },
+        {
+          "position": 16,
+          "timestamp": 1815007854,
+          "datetime": "2027-07-08 02:50:54",
+          "hex": "6c2ed26e"
+        },
+        {
+          "position": 19,
+          "timestamp": 1861700062,
+          "datetime": "2028-12-29 11:54:22",
+          "hex": "6ef749de"
+        },
+        {
+          "position": 43,
+          "timestamp": 1731288558,
+          "datetime": "2024-11-11 02:29:18",
+          "hex": "67315dee"
+        }
+      ],
+      "raw_data_hex": "dca471343d716ffb31ccf85983333d056c2ed26ef749dee9dcc6c70b7adbb52207aaabe834c0a353d31b4967315deee9abd8792751c5c715"
+    },
+    {
+      "frame_counter": 46405,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 29,
+          "timestamp": 1697190393,
+          "datetime": "2023-10-13 11:46:33",
+          "hex": "652911f9"
+        },
+        {
+          "position": 33,
+          "timestamp": 1734975714,
+          "datetime": "2024-12-23 18:41:54",
+          "hex": "6769a0e2"
+        },
+        {
+          "position": 34,
+          "timestamp": 1772151469,
+          "datetime": "2026-02-27 01:17:49",
+          "hex": "69a0e2ad"
+        },
+        {
+          "position": 38,
+          "timestamp": 1633051002,
+          "datetime": "2021-10-01 03:16:42",
+          "hex": "6156617a"
+        },
+        {
+          "position": 40,
+          "timestamp": 1635422574,
+          "datetime": "2021-10-28 14:02:54",
+          "hex": "617a916e"
+        },
+        {
+          "position": 43,
+          "timestamp": 1846546415,
+          "datetime": "2028-07-07 03:33:35",
+          "hex": "6e100fef"
+        }
+      ],
+      "raw_data_hex": "0350319c36804f0a8dd0b2b82a98730035f73a96e9e7974a8076d307f6652911f96769a0e2ad6156617a916e100fefd1ce81bc0c9a7d"
+    },
+    {
+      "frame_counter": 1293,
+      "energy_values": [],
+      "timestamps": [
+        {
+          "position": 9,
+          "timestamp": 1644311445,
+          "datetime": "2022-02-08 10:10:45",
+          "hex": "62023395"
+        },
+        {
+          "position": 21,
+          "timestamp": 1857791919,
+          "datetime": "2028-11-14 06:18:39",
+          "hex": "6ebba7af"
+        },
+        {
+          "position": 25,
+          "timestamp": 1635672912,
+          "datetime": "2021-10-31 10:35:12",
+          "hex": "617e6350"
+        },
+        {
+          "position": 27,
+          "timestamp": 1666193334,
+          "datetime": "2022-10-19 17:28:54",
+          "hex": "635017b6"
+        }
+      ],
+      "raw_data_hex": "232c36841d564d94d562023395fc8ccb31879135f46ebba7af617e635017b67f3a80e7d8fad8b3d92b580f2635d4990d57f1be555baabd98"
+    },
+    {
+      "frame_counter": 5581,
+      "energy_values": [
+        {
+          "position": 24,
+          "value_kwh": 15784,
+          "value_hex": "3da8",
+          "type": "16-bit"
+        },
+        {
+          "position": 37,
+          "value_kwh": 15134,
+          "value_hex": "3b1e",
+          "type": "16-bit"
+        },
+        {
+          "position": 41,
+          "value_kwh": 17244,
+          "value_hex": "435c",
+          "type": "16-bit"
+        },
+        {
+          "position": 48,
+          "value_kwh": 16272,
+          "value_hex": "3f90",
+          "type": "16-bit"
+        },
+        {
+          "position": 50,
+          "value_kwh": 17759,
+          "value_hex": "455f",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 6,
+          "timestamp": 1872084417,
+          "datetime": "2029-04-28 17:26:57",
+          "hex": "6f95bdc1"
+        },
+        {
+          "position": 29,
+          "timestamp": 1756931913,
+          "datetime": "2025-09-03 22:38:33",
+          "hex": "68b8a749"
+        },
+        {
+          "position": 44,
+          "timestamp": 1819864954,
+          "datetime": "2027-09-02 08:02:34",
+          "hex": "6c78ef7a"
+        },
+        {
+          "position": 51,
+          "timestamp": 1608975949,
+          "datetime": "2020-12-26 10:45:49",
+          "hex": "5fe7064d"
+        }
+      ],
+      "raw_data_hex": "32a0d1d44cf46f95bdc14d589bb7ac81261e2a8e328e07523da8d8252968b8a749ce85dad53b1ee039435c126c78ef7a3f90455fe7064d67"
+    },
+    {
+      "frame_counter": 30109,
+      "energy_values": [
+        {
+          "position": 13,
+          "value_kwh": 17239,
+          "value_hex": "4357",
+          "type": "16-bit"
+        },
+        {
+          "position": 18,
+          "value_kwh": 16350,
+          "value_hex": "3fde",
+          "type": "16-bit"
+        },
+        {
+          "position": 44,
+          "value_kwh": 17253,
+          "value_hex": "4365",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 2,
+          "timestamp": 1780225981,
+          "datetime": "2026-05-31 13:13:01",
+          "hex": "6a1c17bd"
+        },
+        {
+          "position": 33,
+          "timestamp": 1651508648,
+          "datetime": "2022-05-02 18:24:08",
+          "hex": "627005a8"
+        },
+        {
+          "position": 34,
+          "timestamp": 1879418991,
+          "datetime": "2029-07-22 14:49:51",
+          "hex": "7005a86f"
+        },
+        {
+          "position": 37,
+          "timestamp": 1873600293,
+          "datetime": "2029-05-16 06:31:33",
+          "hex": "6facdf25"
+        },
+        {
+          "position": 45,
+          "timestamp": 1697873598,
+          "datetime": "2023-10-21 09:33:18",
+          "hex": "65337ebe"
+        }
+      ],
+      "raw_data_hex": "7f916a1c17bdf7d9c7b3078dac4357e2f21d3fde82aa75fa9a7f4aafd4b11949c0627005a86facdf258b21e94365337ebe2e10"
+    },
+    {
+      "frame_counter": 34293,
+      "energy_values": [
+        {
+          "position": 39,
+          "value_kwh": 16564,
+          "value_hex": "40b4",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 10,
+          "timestamp": 1860474857,
+          "datetime": "2028-12-15 07:34:17",
+          "hex": "6ee497e9"
+        },
+        {
+          "position": 33,
+          "timestamp": 1689915396,
+          "datetime": "2023-07-21 06:56:36",
+          "hex": "64ba1004"
+        },
+        {
+          "position": 45,
+          "timestamp": 1889567276,
+          "datetime": "2029-11-17 00:47:56",
+          "hex": "70a0822c"
+        }
+      ],
+      "raw_data_hex": "f4878b71caf872f08afb6ee497e9ee8513395bc607edabb8f201ea96b24a5a3a0a64ba1004349540b42bb65d3470a0822c9abe9f43"
+    },
+    {
+      "frame_counter": 58773,
+      "energy_values": [
+        {
+          "position": 9,
+          "value_kwh": 15461,
+          "value_hex": "3c65",
+          "type": "16-bit"
+        },
+        {
+          "position": 21,
+          "value_kwh": 17285,
+          "value_hex": "4385",
+          "type": "16-bit"
+        },
+        {
+          "position": 54,
+          "value_kwh": 15976,
+          "value_hex": "3e68",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 10,
+          "timestamp": 1704080101,
+          "datetime": "2024-01-01 04:35:01",
+          "hex": "659232e5"
+        },
+        {
+          "position": 23,
+          "timestamp": 1585718313,
+          "datetime": "2020-04-01 07:18:33",
+          "hex": "5e842429"
+        },
+        {
+          "position": 33,
+          "timestamp": 1860738351,
+          "datetime": "2028-12-18 08:45:51",
+          "hex": "6ee89d2f"
+        },
+        {
+          "position": 38,
+          "timestamp": 1728151732,
+          "datetime": "2024-10-05 20:08:52",
+          "hex": "670180b4"
+        },
+        {
+          "position": 50,
+          "timestamp": 1785066041,
+          "datetime": "2026-07-26 13:40:41",
+          "hex": "6a65f239"
+        },
+        {
+          "position": 51,
+          "timestamp": 1710373182,
+          "datetime": "2024-03-14 00:39:42",
+          "hex": "65f2393e"
+        }
+      ],
+      "raw_data_hex": "912a0c0c5dceb216173c659232e59a4bd776c610c043855e8424294c1352b8c1e56ee89d2fed670180b48c1851c10f77585b6a65f2393e68"
+    },
+    {
+      "frame_counter": 13569,
+      "energy_values": [
+        {
+          "position": 10,
+          "value_kwh": 16491,
+          "value_hex": "406b",
+          "type": "16-bit"
+        },
+        {
+          "position": 25,
+          "value_kwh": 17058,
+          "value_hex": "42a2",
+          "type": "16-bit"
+        },
+        {
+          "position": 35,
+          "value_kwh": 15929,
+          "value_hex": "3e39",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 4,
+          "timestamp": 1790941433,
+          "datetime": "2026-10-02 13:43:53",
+          "hex": "6abf98f9"
+        },
+        {
+          "position": 11,
+          "timestamp": 1811141495,
+          "datetime": "2027-05-24 08:51:35",
+          "hex": "6bf3d377"
+        },
+        {
+          "position": 16,
+          "timestamp": 1612835432,
+          "datetime": "2021-02-09 02:50:32",
+          "hex": "6021ea68"
+        },
+        {
+          "position": 19,
+          "timestamp": 1758862483,
+          "datetime": "2025-09-26 06:54:43",
+          "hex": "68d61c93"
+        }
+      ],
+      "raw_data_hex": "cda0bbd46abf98f91009406bf3d377d96021ea68d61c93470142a22c9316b2cc2fd0b63e3930788303c0adece3f7f65de1df9fa8e80f"
+    },
+    {
+      "frame_counter": 17761,
+      "energy_values": [
+        {
+          "position": 20,
+          "value_kwh": 16865,
+          "value_hex": "41e1",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 9,
+          "timestamp": 1640865686,
+          "datetime": "2021-12-30 13:01:26",
+          "hex": "61cd9f96"
+        },
+        {
+          "position": 33,
+          "timestamp": 1734212366,
+          "datetime": "2024-12-14 22:39:26",
+          "hex": "675dfb0e"
+        }
+      ],
+      "raw_data_hex": "47d8adf91e387cd5f061cd9f967cf183b957aa0b41e1b425a6defc51acad2f2084675dfb0e0e3681db1bcc9d93d71fc07397477e747dd41e38"
+    },
+    {
+      "frame_counter": 38165,
+      "energy_values": [
+        {
+          "position": 8,
+          "value_kwh": 17810,
+          "value_hex": "4592",
+          "type": "16-bit"
+        },
+        {
+          "position": 20,
+          "value_kwh": 15276,
+          "value_hex": "3bac",
+          "type": "16-bit"
+        },
+        {
+          "position": 25,
+          "value_kwh": 15082,
+          "value_hex": "3aea",
+          "type": "16-bit"
+        },
+        {
+          "position": 51,
+          "value_kwh": 15446,
+          "value_hex": "3c56",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 11,
+          "timestamp": 1687625003,
+          "datetime": "2023-06-24 18:43:23",
+          "hex": "64971d2b"
+        }
+      ],
+      "raw_data_hex": "e02c0bd800a3b0ee45929164971d2b7fe5a0b6123bac2dfe4c3aea46d2ed24fdb176979904babedadded12491c25a078e136293c56784a"
+    },
+    {
+      "frame_counter": 42357,
+      "energy_values": [
+        {
+          "position": 1,
+          "value_kwh": 16304,
+          "value_hex": "3fb0",
+          "type": "16-bit"
+        },
+        {
+          "position": 22,
+          "value_kwh": 15196,
+          "value_hex": "3b5c",
+          "type": "16-bit"
+        },
+        {
+          "position": 32,
+          "value_kwh": 17219,
+          "value_hex": "4343",
+          "type": "16-bit"
+        },
+        {
+          "position": 33,
+          "value_kwh": 17178,
+          "value_hex": "431a",
+          "type": "16-bit"
+        },
+        {
+          "position": 44,
+          "value_kwh": 17546,
+          "value_hex": "448a",
+          "type": "16-bit"
+        },
+        {
+          "position": 50,
+          "value_kwh": 15968,
+          "value_hex": "3e60",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 9,
+          "timestamp": 1837632167,
+          "datetime": "2028-03-25 22:22:47",
+          "hex": "6d880aa7"
+        },
+        {
+          "position": 30,
+          "timestamp": 1736459075,
+          "datetime": "2025-01-09 22:44:35",
+          "hex": "67804343"
+        },
+        {
+          "position": 37,
+          "timestamp": 1873697312,
+          "datetime": "2029-05-17 09:28:32",
+          "hex": "6fae5a20"
+        },
+        {
+          "position": 51,
+          "timestamp": 1620069710,
+          "datetime": "2021-05-03 21:21:50",
+          "hex": "60904d4e"
+        }
+      ],
+      "raw_data_hex": "1f3fb050cfb04f8f966d880aa7d34b5b122255d285573b5c1a87e429878e678043431ac2046fae5a20ab91cb448a97b1df2b3e60904d4e"
+    },
+    {
+      "frame_counter": 5412,
+      "energy_values": [
+        {
+          "position": 16,
+          "value_kwh": 15258,
+          "value_hex": "3b9a",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 5,
+          "timestamp": 1739550852,
+          "datetime": "2025-02-14 17:34:12",
+          "hex": "67af7084"
+        },
+        {
+          "position": 7,
+          "timestamp": 1887745933,
+          "datetime": "2029-10-26 23:52:13",
+          "hex": "7084b78d"
+        },
+        {
+          "position": 21,
+          "timestamp": 1884983316,
+          "datetime": "2029-09-25 00:28:36",
+          "hex": "705a9014"
+        },
+        {
+          "position": 25,
+          "timestamp": 1742084782,
+          "datetime": "2025-03-16 01:26:22",
+          "hex": "67d61aae"
+        },
+        {
+          "position": 31,
+          "timestamp": 1721024647,
+          "datetime": "2024-07-15 08:24:07",
+          "hex": "6694c087"
+        },
+        {
+          "position": 39,
+          "timestamp": 1760054225,
+          "datetime": "2025-10-10 01:57:05",
+          "hex": "68e84bd1"
+        }
+      ],
+      "raw_data_hex": "7e1d50b85967af7084b78dcfb131d7ef3b9a204939705a901467d61aae24e56694c0875ad772ae68e84bd1dc1c2fcc34a7"
+    },
+    {
+      "frame_counter": 54710,
+      "energy_values": [
+        {
+          "position": 27,
+          "value_kwh": 16040,
+          "value_hex": "3ea8",
+          "type": "16-bit"
+        }
+      ],
+      "timestamps": [
+        {
+          "position": 20,
+          "timestamp": 1702131619,
+          "datetime": "2023-12-09 15:20:19",
+          "hex": "657477a3"
+        }
+      ],
+      "raw_data_hex": "164d014dd3b9b1b523b6dcdd1cfc2abc8dd6eb2a657477a35117ea3ea8ea109e4f1423ac"
+    }
+  ]
+}
