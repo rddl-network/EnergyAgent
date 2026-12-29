@@ -2,7 +2,6 @@ import serial
 import meterbus
 import time
 
-
 # from app.helpers.logs import logger, log
 from mbus_frame import DLMSFrame
 

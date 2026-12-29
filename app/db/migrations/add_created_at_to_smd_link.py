@@ -14,8 +14,7 @@ def migrate_smd_store_cid_link_table(cursor):
         cursor.execute("ALTER TABLE smd_store_cid_link RENAME TO smd_store_cid_link_old;")
 
         # Create the new table with the updated structure
-        cursor.execute(
-            """
+        cursor.execute("""
         CREATE TABLE smd_store_cid_link (
             client_id TEXT,
             cid TEXT,
@@ -24,16 +23,13 @@ def migrate_smd_store_cid_link_table(cursor):
             FOREIGN KEY (client_id) REFERENCES smd_store(client_id),
             FOREIGN KEY (cid) REFERENCES key_value_store(cid)
         );
-        """
-        )
+        """)
 
         # Copy data from the old table to the new one
-        cursor.execute(
-            """
+        cursor.execute("""
             INSERT INTO smd_store_cid_link (client_id, cid)
             SELECT client_id, cid FROM smd_store_cid_link_old;
-        """
-        )
+        """)
 
         # Drop the old table
         cursor.execute("DROP TABLE smd_store_cid_link_old;")
