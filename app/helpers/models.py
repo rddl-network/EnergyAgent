@@ -37,6 +37,7 @@ class MQTTConfig(BaseModel):
     password: str = ""
     username: str = ""
     topic_prefix: str = ""
+    use_tls: bool = False
 
 
 class AdditionalInfo(BaseModel):
