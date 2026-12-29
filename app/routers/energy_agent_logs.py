@@ -6,7 +6,6 @@ from app.RddlInteraction.utils import table_pagination
 from app.dependencies import config
 from app.helpers.logs import logger, get_logs, clear_logs, LogFilter
 
-
 router = APIRouter(
     prefix="/logs",
     tags=["logs"],

@@ -202,7 +202,7 @@ class TrustWalletConnector(object):
             occ_message = self.occ_message_sender.send_message(msg)
             print(occ_message)
             wrapped_pubkey = occ_message.data[1]
-            (valid, pubKey) = self.unwrapPublicKey(wrapped_pubkey)
+            valid, pubKey = self.unwrapPublicKey(wrapped_pubkey)
             if not valid:
                 logger.error("Inject PlanetMintKey failed: No key found.")
             return pubKey

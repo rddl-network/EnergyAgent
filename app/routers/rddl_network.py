@@ -27,7 +27,6 @@ from app.RddlInteraction.planetmint_interaction import (
     pre_attest_slot,
 )
 
-
 router = APIRouter(
     prefix="/rddl",
     tags=["rddl"],
