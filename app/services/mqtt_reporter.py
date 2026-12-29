@@ -36,7 +36,10 @@ def publish_message(message: str):
         # Connect to the broker
         print("Connecting to broker...")
         if mqtt_config.username and mqtt_config.username != "":
-            client.username_pw_set(mqtt_config.username, mqtt_config.password)  # Add this line before client.connect()
+            client.username_pw_set(mqtt_config.username, mqtt_config.password)
+
+        if mqtt_config.use_tls:
+            client.tls_set()
 
         client.connect(mqtt_config.host, mqtt_config.port, keepalive=60)
 

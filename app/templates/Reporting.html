@@ -26,6 +26,12 @@
                     <label for="topic_prefix">Topic Prefix:</label>
                     <input type="text" id="topic_prefix" name="topic_prefix">
                 </div>
+                <div class="form-input">
+                    <label for="useTls">
+                        <input type="checkbox" id="useTls" name="use_tls">
+                        Enable TLS
+                    </label>
+                </div>
                 <div class="buttons">
                     <button type="button" class="btn" onclick="saveMqttConfig()">Save MQTT Configuration</button>
                     <button type="button" class="btn" onclick="resetMqttConfig()">Reset MQTT Configuration</button>
@@ -59,14 +65,20 @@
             document.getElementById('mqttUsername').value = currentMqttConfig.username || '';
             document.getElementById('mqttPassword').value = currentMqttConfig.password || '';
             document.getElementById('topic_prefix').value = currentMqttConfig.topic_prefix || '';
+            document.getElementById('useTls').checked = currentMqttConfig.use_tls || false;
         }
     }
 
 
     async function saveMqttConfig() {
-        const form = document.getElementById('mqttForm');
-        const formData = new FormData(form);
-        const config = Object.fromEntries(formData.entries());
+        const config = {
+            host: document.getElementById('mqttHost').value,
+            port: parseInt(document.getElementById('mqttPort').value) || 0,
+            username: document.getElementById('mqttUsername').value,
+            password: document.getElementById('mqttPassword').value,
+            topic_prefix: document.getElementById('topic_prefix').value,
+            use_tls: document.getElementById('useTls').checked,
+        };
 
         try {
             const response = await fetch('/config/smartmeter/mqtt', {
@@ -108,6 +120,7 @@
                     document.getElementById('mqttUsername').value = '';
                     document.getElementById('mqttPassword').value = '';
                     document.getElementById('topic_prefix').value = '';
+                    document.getElementById('useTls').checked = false;
                     // Fetch the updated (empty) configuration
                     fetchMqttConfig();
                 } else {
